@@ -1,7 +1,7 @@
 import sharp from "sharp";
 import { describe, expect, it } from "vitest";
 import type { AiProvider } from "../src/ai/provider.ts";
-import { buildSameFlatPrompt, contactSheet } from "../src/ai/same-flat.ts";
+import { buildSameFlatPrompt, contactSheet, pickPhotos } from "../src/ai/same-flat.ts";
 import { Db } from "../src/db/db.ts";
 import { emptyListing, type Listing } from "../src/domain/listing.ts";
 import { settleCopies } from "../src/pipeline/ai-step.ts";
@@ -55,10 +55,27 @@ describe("AI photo comparison input", () => {
     const sheet = (await contactSheet([...imgs, { bytes: new Uint8Array([1, 2, 3]), contentType: "image/jpeg" }]))!;
     expect(sheet.count).toBe(2);
     expect(await sharp(sheet.image.bytes).metadata()).toMatchObject({ width: 512 * 2 + 16, height: 512 });
+    const grid = (await contactSheet([...imgs, ...imgs]))!;
+    expect(await sharp(grid.image.bytes).metadata()).toMatchObject({ width: 512 * 3 + 32, height: 512 * 2 + 16 }); // 3 per row
     expect(await contactSheet([])).toBeNull();
     const l = emptyListing("x", "1");
     expect(buildSameFlatPrompt(l, l, 2, 1)).toContain("the FIRST image holds only listing A's photos, the SECOND only listing B's");
     expect(buildSameFlatPrompt(l, l, 0, 3)).toContain("one image, holding only listing B's photos");
+    expect(buildSameFlatPrompt(l, l, 6, 6, 2)).toContain("The first 2 photos of A and of B are in the same order");
+  });
+
+  it("shows the most alike photos first, side by side, and fills up with the rest of the gallery", async () => {
+    const h = await Promise.all([1, 2, 3, 4, 5, 6, 7, 8, 9].map(async (s) => hashOf(await photo(s))));
+    const p = (name: string, hash: PhotoHash | null) => ({ name, hash });
+    // A's gallery: own rooms first, the shared kitchen (7) and bathroom (8) later; B starts with the bathroom.
+    const a = [p("a1", h[0]!), p("a2", h[1]!), p("a2-again", h[1]!), p("a-kitchen", h[6]!), p("a-bath", h[7]!), p("a-blank", null)];
+    const b = [p("b-bath", h[7]!), p("b1", h[2]!), p("b2", h[3]!), p("b-kitchen", h[6]!), p("b3", h[4]!), p("b4", h[5]!), p("b5", h[8]!)];
+    const r = pickPhotos(a, b, 4);
+    expect(r.pairs).toBe(2);
+    expect(r.a.slice(0, 2).map((x) => x.hash)).toEqual(r.b.slice(0, 2).map((x) => x.hash)); // aligned pairs
+    expect(r.a.map((x) => x.name)).toEqual([...r.a.slice(0, 2).map((x) => x.name), "a1", "a2"]); // the repeated a2 is left out
+    expect(r.b).toHaveLength(4);
+    expect(pickPhotos(a.slice(0, 2), b.slice(1, 3), 6)).toMatchObject({ pairs: 0 });
   });
 });
 
