@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseEvents } from "../src/ai/codex.ts";
+import { parseEvents, promptArg } from "../src/ai/codex.ts";
 import { buildPrompt, draftWithSignature } from "../src/ai/judge.ts";
 import { AiError, classifyAiError, type AiProvider } from "../src/ai/provider.ts";
 import { AiResultSchema, JSON_SCHEMA, type AiResult } from "../src/ai/schema.ts";
@@ -35,6 +35,9 @@ describe("codex events", () => {
     ].join("\n");
     expect(parseEvents(out)).toEqual({ usage: { inputTokens: 19000, cachedInputTokens: 15000, outputTokens: 500 } });
     expect(parseEvents('{"type":"turn.failed","error":{"message":"You\'ve hit your usage limit."}}').error).toContain("usage limit");
+  });
+  it("drops NUL from the prompt, which a process argument cannot hold", () => {
+    expect(promptArg("Byt\0 2+kk\0")).toBe("Byt 2+kk");
   });
   it("classifies provider errors", () => {
     expect(classifyAiError("You've hit your usage limit. Try again later")).toBe("usage_limit");

@@ -91,6 +91,7 @@ export async function completeFromPage(l: Listing, ctx: SourceContext): Promise<
   try {
     if (isPrivateHost(new URL(l.url).hostname)) return l;
     const html = await ctx.http.text(l.url, { timeoutMs: 20_000 });
+    if (html.includes("\0")) throw new Error("not a web page (binary content)");
     const page = readPage(html);
     return {
       ...l,

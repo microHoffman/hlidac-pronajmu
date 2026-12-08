@@ -42,7 +42,7 @@ export function codexProvider(o: CodexOptions): AiProvider {
           "-c", `model_reasoning_effort=${o.effort}`, "-c", "approval_policy=never", "-c", "web_search=disabled",
           ...DISABLED_FEATURES.flatMap((f) => ["--disable", f]),
           "--output-schema", join(dir, "schema.json"), "-o", join(dir, "out.json"),
-          ...imageArgs, "--", req.prompt,
+          ...imageArgs, "--", promptArg(req.prompt),
         ];
         const started = Date.now();
         const { code, stdout, stderr, timedOut } = await run(o.bin, args, {
@@ -76,6 +76,11 @@ export function codexProvider(o: CodexOptions): AiProvider {
       }
     },
   };
+}
+
+/** A process argument cannot hold NUL; some e-mailed or scraped listing texts contain it, so drop it. */
+export function promptArg(prompt: string): string {
+  return prompt.replaceAll("\0", "");
 }
 
 function run(bin: string, args: string[], env: NodeJS.ProcessEnv, timeoutMs: number): Promise<{ code: number | null; stdout: string; stderr: string; timedOut: boolean }> {

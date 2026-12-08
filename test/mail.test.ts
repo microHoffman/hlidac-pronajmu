@@ -1,8 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { mailMessage, mailtoUrl, newPart, replySubject } from "../src/mail/forward.ts";
+import { emptyListing } from "../src/domain/listing.ts";
 import type { Mail } from "../src/mail/imap.ts";
 import { cleanUrl, extractListings, isAlertSender, isPrivateHost, listingKey, looksLikeListing, senderVerified } from "../src/mail/links.ts";
-import { readPage, toListing } from "../src/sources/email.ts";
+import { completeFromPage, readPage, toListing } from "../src/sources/email.ts";
+import type { SourceContext } from "../src/sources/types.ts";
 
 const ALERT_HTML = `<html><body><table>
 <tr><td><a href="https://www.realitnipes.cz/x/abc"><img src="https://img.example.com/1.jpg"></a>
@@ -69,6 +71,8 @@ describe("alert e-mails", () => {
     expect(looksLikeListing("http://10.0.0.1/detail/123456")).toBe(false);
     expect(looksLikeListing("https://www.grento.cz/odhlaseni/123456")).toBe(false);
     expect(looksLikeListing("https://realitni-pes.cz/email-verification/6b17e0c652751704d840bb72_6b17e0c652751704d840bb73")).toBe(false);
+    expect(looksLikeListing("https://photo.ulovdomov.cz/1c/CEYgkUGSNR24398051")).toBe(false);
+    expect(looksLikeListing("https://www.ulovdomov.cz/inzerat/pronajem-bytu-2-1-zidlochovice/5551234")).toBe(true);
     expect(cleanUrl("https://a.cz/x?id=5&utm_source=y#top")).toBe("https://a.cz/x?id=5");
   });
 
@@ -77,6 +81,12 @@ describe("alert e-mails", () => {
     expect(p).toMatchObject({ title: "Byt 2+kk, 60 m²", images: ["https://i.cz/a.jpg"] });
     expect(p.text).toContain("Nájem 20 000 Kč");
     expect(p.text).not.toContain("menu");
+  });
+
+  it("keeps the e-mail text when the link serves a file instead of a page", async () => {
+    const l = { ...emptyListing("email", "url:x.cz/1"), url: "https://x.cz/123456", description: "z e-mailu" };
+    const ctx = { http: { text: async () => "\x89PNG\r\n\x1a\n\0\0\0\rIHDR", json: async () => ({}) }, log: { info: () => {} } } as unknown as SourceContext;
+    expect((await completeFromPage(l, ctx)).description).toBe("z e-mailu");
   });
 });
 

@@ -79,6 +79,8 @@ export function cleanUrl(url: string): string {
 
 /** Links in alert e-mails that are not listings: settings, unsubscribe, logins, social profiles, app stores. */
 const NOT_LISTING = /unsubscribe|odhlas|verif|confirm|potvr|aktivac|activat|reset|token=|nastaven|settings|preferen|login|prihlas|registr|heslo|password|facebook\.com|instagram\.com|twitter\.com|x\.com\/|linkedin|youtube|play\.google|apps\.apple|mailto:|tel:|\/gdpr|podminky|obchodni|ochrana|privacy|napoveda|help|kontakt|faq|\.(png|jpe?g|gif|svg|css)(\?|$)/i;
+/** Hosts that serve photos and files, not pages (e.g. photo.ulovdomov.cz/1c/CEYgkUGSNR24398051, which has no extension). */
+const FILE_HOST = /^(photos?|img|images?|static|cdn|media|files?)\d*\./i;
 /** Something in the path that looks like a single listing. */
 const LISTING_HINT = /\/(detail|inzerat|nemovitost|byt|pronajem|nabidka|listing|property|offer|estate|r)\b|\d{5,}/i;
 
@@ -86,7 +88,7 @@ export function looksLikeListing(url: string): boolean {
   if (!/^https?:\/\//i.test(url) || NOT_LISTING.test(url)) return false;
   try {
     const u = new URL(url);
-    if (isPrivateHost(u.hostname)) return false;
+    if (isPrivateHost(u.hostname) || FILE_HOST.test(u.hostname)) return false;
     return listingKey(url) !== null || LISTING_HINT.test(u.pathname + u.search);
   } catch {
     return false;
