@@ -97,6 +97,25 @@ describe("feedback in the prompt", () => {
     expect(prompt).toContain("👎 disliked: 2+kk, 52 m²");
     expect(buildPrompt(emptyListing("x", "2"), profile, [], 0, new Date(), [])).not.toContain("recent ratings");
   });
+
+  it("leaves out ratings you said the AI shouldn't learn from", async () => {
+    const { db, id } = seed();
+    const app = createApp(db, profile);
+    const post = (path: string, body: Record<string, string>) => app.request(path, { method: "POST", body: new URLSearchParams(body), headers: { "content-type": "application/x-www-form-urlencoded" } });
+    expect(await (await app.request(`/l/${id}`)).text()).toContain('name="teach" value="1" form="interest" checked');
+    await post(`/l/${id}/interest`, { v: "down", teach_shown: "1" }); // checkbox unticked
+    expect(db.recentFeedback()).toHaveLength(0);
+    expect(await (await app.request("/rows?status=notinterested")).text()).toContain(`href="/l/${id}"`); // still filed as not interesting
+    expect(await (await app.request(`/l/${id}`)).text()).toContain("Učit AI");
+    await post(`/l/${id}/teach`, { v: "1" });
+    expect(db.recentFeedback()).toHaveLength(1);
+    await post(`/l/${id}/teach`, { v: "0" });
+    await post(`/l/${id}/interest`, { v: "up" }); // switching keeps the choice
+    expect(db.recentFeedback()).toHaveLength(0);
+    await post(`/l/${id}/interest`, { v: "clear" });
+    db.setFeedback(id, "up"); // Telegram 👍 on a fresh rating teaches
+    expect(db.recentFeedback()).toHaveLength(1);
+  });
 });
 
 describe("telegram texts", async () => {

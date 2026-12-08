@@ -1,6 +1,7 @@
 import sharp from "sharp";
 import { describe, expect, it } from "vitest";
 import type { AiProvider } from "../src/ai/provider.ts";
+import { buildSameFlatPrompt, contactSheet } from "../src/ai/same-flat.ts";
 import { Db } from "../src/db/db.ts";
 import { emptyListing, type Listing } from "../src/domain/listing.ts";
 import { settleCopies } from "../src/pipeline/ai-step.ts";
@@ -46,6 +47,19 @@ const flat = (source: string, id: string, patch: Partial<Listing> = {}): Listing
   areaM2: 47,
   rentCzk: 19500,
   ...patch,
+});
+
+describe("AI photo comparison input", () => {
+  it("puts each listing's photos into one picture, so the AI can't mix up whose photo is whose", async () => {
+    const imgs = await Promise.all([1, 2].map(async (s) => ({ bytes: new Uint8Array(await photo(s, 750, 1000)), contentType: "image/jpeg" })));
+    const sheet = (await contactSheet([...imgs, { bytes: new Uint8Array([1, 2, 3]), contentType: "image/jpeg" }]))!;
+    expect(sheet.count).toBe(2);
+    expect(await sharp(sheet.image.bytes).metadata()).toMatchObject({ width: 512 * 2 + 16, height: 512 });
+    expect(await contactSheet([])).toBeNull();
+    const l = emptyListing("x", "1");
+    expect(buildSameFlatPrompt(l, l, 2, 1)).toContain("the FIRST image holds only listing A's photos, the SECOND only listing B's");
+    expect(buildSameFlatPrompt(l, l, 0, 3)).toContain("one image, holding only listing B's photos");
+  });
 });
 
 describe("compareFlats with missing details", () => {

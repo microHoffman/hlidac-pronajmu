@@ -88,7 +88,7 @@ Details are fetched only for new listings that pass the pre-filter. Every reques
 With `AI_PROVIDER=codex` every listing that passes the pre-filter is read by `gpt-6-luna` (medium effort) through the **Codex CLI on your ChatGPT subscription**, with no API key. One call per listing reads the description and up to 3 photos and returns a verdict, a fit score, the monthly cost read from the text, deposit and commission, move-in date, floor, lift, balcony, parking, cellar, bathtub, pets, permanent residence, minimum lease, pros, cons, warnings and a Czech message draft.
 
 - Listings judged `no` are not sent; `/rejected` shows them with reasons.
-- Your 👍/👎 on alerts are shown to the AI as calibration examples for later listings.
+- Your 👍/👎 on alerts are shown to the AI as calibration examples for later listings, unless you mark a rating on the dashboard as one the AI shouldn't learn from (rejected for a reason other than taste).
 - If the AI is unavailable (subscription limit, expired login, errors), alerts go out without AI and the ops chat is told once.
 
 The bot has **its own Codex login** in `data/codex`, separate from yours:
@@ -120,7 +120,7 @@ Alert buttons: open the listing, map, ✉️ message draft, 💬 SMS, WhatsApp, 
 Port 8787, published only on the address in `DASHBOARD_BIND` (`.env`, e.g. your Tailscale address), never on the public interface. `PUBLIC_URL` is the address your phone opens.
 
 - **Nabídky:** all stored listings with filters, search and sorting by score or price. **Poslané** is your inbox of alerts not yet marked; **Zajímavé**, **Kontaktované**, **Prohlídky** (by date) and **Nezajímavé** follow your own markers; then pending, rejected, duplicates…
-- **Detail:** photo gallery, costs, price history, AI result, message draft, other copies, SMS / WhatsApp links, and **Můj stav**: interesting / not interesting (the same 👍/👎 the AI learns from), "I contacted them", and the viewing date with a note
+- **Detail:** photo gallery, costs, price history, AI result, message draft, other copies, SMS / WhatsApp links, and **Můj stav**: interesting / not interesting (the same 👍/👎; a switch decides whether the AI learns from it), "I contacted them", and the viewing date with a note
 - **Mapa:** sent and pending listings of the last 30 days
 - **Zdroje:** source health, recent runs and AI usage
 - **Hodnocení AI:** blind labelling for the AI check above

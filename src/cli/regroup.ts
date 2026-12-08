@@ -166,10 +166,11 @@ for (const members of components.values()) {
       for (const m of demote) {
         db.sql
           .prepare(
-            `UPDATE listings SET feedback = COALESCE(feedback, (SELECT feedback FROM listings WHERE id = ?)), contacted_at = COALESCE(contacted_at, (SELECT contacted_at FROM listings WHERE id = ?)),
+            `UPDATE listings SET feedback_teach = CASE WHEN feedback IS NULL THEN (SELECT feedback_teach FROM listings WHERE id = ?) ELSE feedback_teach END,
+               feedback = COALESCE(feedback, (SELECT feedback FROM listings WHERE id = ?)), contacted_at = COALESCE(contacted_at, (SELECT contacted_at FROM listings WHERE id = ?)),
                viewing_at = COALESCE(viewing_at, (SELECT viewing_at FROM listings WHERE id = ?)), viewing_note = COALESCE(viewing_note, (SELECT viewing_note FROM listings WHERE id = ?)) WHERE id = ?`,
           )
-          .run(m.id, m.id, m.id, m.id, keep!.id);
+          .run(m.id, m.id, m.id, m.id, m.id, keep!.id);
       }
       db.sql.exec("COMMIT");
     } catch (e) {

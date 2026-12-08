@@ -134,6 +134,8 @@ const MIGRATIONS: string[] = [
   `ALTER TABLE listings ADD COLUMN contacted_at TEXT`,
   `ALTER TABLE listings ADD COLUMN viewing_at TEXT`,
   `ALTER TABLE listings ADD COLUMN viewing_note TEXT`,
+  // Whether a 👍/👎 is shown to the AI as an example (0: rated for a reason that says nothing about your taste).
+  `ALTER TABLE listings ADD COLUMN feedback_teach INTEGER NOT NULL DEFAULT 1`,
 ];
 
 export type Label = "good" | "maybe" | "bad";
@@ -475,8 +477,16 @@ export class Db {
     return rows.map((r) => ({ id: r.id, label: r.label, note: r.label_note, aiVerdict: r.v, aiScore: r.s, reasons: JSON.parse(r.verdict_reasons_json) as string[], title: r.title, url: r.url }));
   }
 
-  setFeedback(id: number, value: "up" | "down" | null): void {
-    this.sql.prepare("UPDATE listings SET feedback = ?, feedback_at = ? WHERE id = ?").run(value, value ? new Date().toISOString() : null, id);
+  /** Rate a listing (null clears). teach: whether the AI may learn from it; omitted keeps the current choice. */
+  setFeedback(id: number, value: "up" | "down" | null, teach?: boolean): void {
+    this.sql
+      .prepare("UPDATE listings SET feedback = ?, feedback_at = ?, feedback_teach = CASE WHEN ? IS NULL THEN 1 ELSE COALESCE(?, feedback_teach) END WHERE id = ?")
+      .run(value, value ? new Date().toISOString() : null, value, teach == null ? null : Number(teach), id);
+  }
+
+  /** Let the AI learn from a rating, or not. */
+  setFeedbackTeach(id: number, teach: boolean): void {
+    this.sql.prepare("UPDATE listings SET feedback_teach = ? WHERE id = ?").run(Number(teach), id);
   }
 
   /** Mark that you contacted the landlord (or undo it). Contacting implies interest. */
@@ -493,10 +503,10 @@ export class Db {
     else this.sql.prepare("UPDATE listings SET viewing_at = NULL, viewing_note = NULL WHERE id = ?").run(id);
   }
 
-  /** Latest rated listings, for the AI prompt. */
+  /** Latest rated listings the AI may learn from, for the AI prompt. */
   recentFeedback(limit = 12): Array<{ value: "up" | "down"; listing: Listing; ai: AiResult | null }> {
     const rows = this.sql
-      .prepare("SELECT * FROM listings WHERE feedback IS NOT NULL ORDER BY feedback_at DESC LIMIT ?")
+      .prepare("SELECT * FROM listings WHERE feedback IS NOT NULL AND feedback_teach = 1 ORDER BY feedback_at DESC LIMIT ?")
       .all(limit) as Array<Record<string, unknown>>;
     return rows.map((r) => ({ value: r.feedback as "up" | "down", listing: rowToListing(r), ai: r.ai_json ? (JSON.parse(r.ai_json as string) as AiResult) : null }));
   }

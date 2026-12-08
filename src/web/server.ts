@@ -254,15 +254,24 @@ export function createApp(db: Db, profile: Profile): Hono {
       v == null ? html`<span class="tag" title="Neuvedeno">${label} ?</span>` : v ? html`<span class="tag yes">${ICON.check}${label}</span>` : html`<span class="tag no" title="Ne">${label}</span>`;
     const contact = [l.contact?.kind === "private" ? "soukromník" : l.contact?.agency, l.contact?.name].filter(Boolean).join(" · ");
     const long = (l.description?.length ?? 0) > 900;
-    const my = db.sql.prepare("SELECT feedback, contacted_at, viewing_at, viewing_note FROM listings WHERE id = ?").get(id) as Pick<Row, "feedback" | "contacted_at" | "viewing_at" | "viewing_note">;
+    const my = db.sql.prepare("SELECT feedback, feedback_teach, contacted_at, viewing_at, viewing_note FROM listings WHERE id = ?").get(id) as Pick<Row, "feedback" | "contacted_at" | "viewing_at" | "viewing_note"> & { feedback_teach: number };
     const act = (path: string, name: string, value: string, label: H | string, cls = "") =>
       html`<form method="post" action="/l/${id}/${path}" style="display:inline"><button class="btn ${cls}" name="${name}" value="${value}">${label}</button></form>`;
     const myCard = html`<section class="card"><h2>Můj stav</h2>
       <div class="btns">
-        ${my.feedback === "up" ? act("interest", "v", "clear", html`${ICON.check}Zajímavý`, "ok") : act("interest", "v", "up", "Zajímavý")}
-        ${my.feedback === "down" ? act("interest", "v", "clear", html`${ICON.x}Nezajímavý`, "bad") : act("interest", "v", "down", "Nezajímavý")}
+        <form method="post" action="/l/${id}/interest" id="interest" style="display:inline">
+          ${my.feedback === "up" ? html`<button class="btn ok" name="v" value="clear">${ICON.check}Zajímavý</button>` : html`<button class="btn" name="v" value="up">Zajímavý</button>`}
+          ${my.feedback === "down" ? html`<button class="btn bad" name="v" value="clear">${ICON.x}Nezajímavý</button>` : html`<button class="btn" name="v" value="down">Nezajímavý</button>`}
+          ${my.feedback ? "" : html`<input type="hidden" name="teach_shown" value="1">`}
+        </form>
         ${my.contacted_at ? act("contacted", "v", "0", html`${ICON.check}Kontaktováno ${formatDateTime(my.contacted_at)}`, "ok") : act("contacted", "v", "1", html`${ICON.mail}Kontaktoval jsem`)}
       </div>
+      ${
+        my.feedback
+          ? html`<form method="post" action="/l/${id}/teach" class="mut" style="margin-top:8px;font-size:13px">${my.feedback_teach ? "🧠 AI se z tohoto hodnocení učí." : "AI se z tohoto hodnocení neučí (jiný důvod než vkus)."}
+              <button class="btn" style="margin-left:6px" name="v" value="${my.feedback_teach ? "0" : "1"}">${my.feedback_teach ? "Neučit AI" : "Učit AI"}</button></form>`
+          : html`<label class="check" style="display:flex;margin-top:10px;font-size:13px"><input type="checkbox" name="teach" value="1" form="interest" checked>Ať se z hodnocení učí AI (odškrtni, když jde o jiný důvod, např. termín nebo už pronajato)</label>`
+      }
       <form method="post" action="/l/${id}/viewing" style="margin-top:14px">
         <h3>Prohlídka</h3>
         <div class="btns" style="margin-top:6px"><input type="datetime-local" name="at" value="${my.viewing_at ?? ""}" aria-label="Datum a čas prohlídky" required>
@@ -520,9 +529,18 @@ export function createApp(db: Db, profile: Profile): Hono {
   app.post("/l/:id/interest", async (c) => {
     if (!sameOrigin(c)) return c.text("forbidden", 403);
     const id = Number(c.req.param("id"));
-    const v = String((await c.req.parseBody()).v ?? "");
+    const body = await c.req.parseBody();
+    const v = String(body.v ?? "");
     if (v !== "up" && v !== "down" && v !== "clear") return c.text("bad value", 400);
-    db.setFeedback(id, v === "clear" ? null : v);
+    // The "learn from it" checkbox is on the form only before the first rating; later the choice is kept.
+    db.setFeedback(id, v === "clear" ? null : v, body.teach_shown ? body.teach === "1" : undefined);
+    return c.redirect(`/l/${id}`, 303);
+  });
+
+  app.post("/l/:id/teach", async (c) => {
+    if (!sameOrigin(c)) return c.text("forbidden", 403);
+    const id = Number(c.req.param("id"));
+    db.setFeedbackTeach(id, String((await c.req.parseBody()).v ?? "") === "1");
     return c.redirect(`/l/${id}`, 303);
   });
 
