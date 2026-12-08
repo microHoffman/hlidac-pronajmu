@@ -11,6 +11,7 @@ import { setStops } from "./geo/stops.ts";
 import { refreshTimetables, setTransit } from "./geo/timetables.ts";
 import { processAiQueue } from "./pipeline/ai-step.ts";
 import { recheckAlerted } from "./pipeline/recheck.ts";
+import { hashBacklog } from "./pipeline/photo-backfill.ts";
 import type { Notifier } from "./notify/notifier.ts";
 import { consoleNotifier, createTelegram, dailySummaryText } from "./notify/telegram.ts";
 import { Scheduler } from "./scheduler.ts";
@@ -120,6 +121,9 @@ function scheduleRecheck(): void {
       if (!db.getMeta("paused")) {
         const r = await recheckAlerted(db, sources, { http, profile, log, state });
         if (r.checked || r.removed || r.drops) log.info(r, "recheck");
+        // Photo fingerprints for listings that have none (first loads, replaced photos), for duplicate matching.
+        const hashed = await hashBacklog(db, 15);
+        if (hashed) log.info({ hashed }, "photo fingerprints");
         await flush();
       }
     } catch (err) {

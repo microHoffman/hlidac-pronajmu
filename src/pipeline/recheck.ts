@@ -27,6 +27,8 @@ export async function recheckAlerted(db: Db, sources: Source[], ctx: SourceConte
       const fresh = await source.fetchDetail(s.listing, ctx);
       out.checked++;
       db.markChecked(s.id, iso);
+      // Portals swap photos; the old links start returning 404.
+      if (fresh.images.length && JSON.stringify(fresh.images) !== JSON.stringify(s.listing.images)) db.setImages(s.id, fresh.images);
       const prev = db.updatePrice(s.id, fresh.rentCzk, knownFees(fresh.fees), iso);
       if (prev?.rent != null && fresh.rentCzk != null && isMeaningfulDrop(prev.rent, fresh.rentCzk)) {
         queuePriceDrop(db, s.id, fresh, prev.rent, fresh.rentCzk);

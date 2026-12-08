@@ -1,6 +1,7 @@
 import type { Db } from "../db/db.ts";
 import { knownFees, type Listing } from "../domain/listing.ts";
-import { findDuplicate } from "./dedupe.ts";
+import { findCopies } from "./dedupe.ts";
+import { hashPhotos, type PhotoHash } from "./photos.ts";
 import { isMeaningfulDrop, queuePriceDrop } from "./price.ts";
 import type { HealthChange, RunResult } from "../health/health.ts";
 import { recordRun } from "../health/health.ts";
@@ -26,6 +27,8 @@ export interface IngestStats {
 export interface IngestOptions {
   /** Queue new non-rejected listings for the AI before alerting. */
   ai?: boolean;
+  /** Fingerprint photos for duplicate matching (default on; tests turn it off to stay offline). */
+  photos?: boolean;
 }
 
 export async function ingest(source: Source, ctx: SourceContext, db: Db, now = new Date(), opts: IngestOptions = {}): Promise<IngestStats> {
@@ -65,8 +68,10 @@ export async function ingest(source: Source, ctx: SourceContext, db: Db, now = n
         ctx.log.warn({ source: source.id, id: item.sourceId, err: (err as Error).message }, "detail fetch failed; keeping list data");
       }
     }
+    // Photos of listings that may be alerted, to recognise the same flat on other portals.
+    const hashes: PhotoHash[] | null = !seeding && verdict.verdict !== "rejected" && opts.photos !== false && listing.images.length ? await hashPhotos(listing.images) : null;
     // Another copy of a flat you were already alerted about: keep it in the group, don't alert twice.
-    const dup = findDuplicate(db, listing, now);
+    const dup = findCopies(db, listing, now, { hashes: hashes ?? undefined }).match;
     let notifyStatus: "seeded" | "skipped" | "pending" | "duplicate" = seeding ? "seeded" : verdict.verdict === "rejected" ? "skipped" : "pending";
     if (notifyStatus === "pending" && dup?.alerted) {
       notifyStatus = "duplicate";
@@ -89,7 +94,10 @@ export async function ingest(source: Source, ctx: SourceContext, db: Db, now = n
     }
     if (notifyStatus === "pending") stats.alerts++;
     const aiStatus = notifyStatus === "pending" ? (opts.ai ? "pending" : "off") : null;
-    db.insertListing(listing, { verdict: verdict.verdict, reasons: verdict.reasons, notifyStatus, hasDetail, now: iso, aiStatus, groupId: dup?.groupId ?? null });
+    const groupId = dup ? db.mergeGroups(dup.groupIds) : null;
+    const id = db.insertListing(listing, { verdict: verdict.verdict, reasons: verdict.reasons, notifyStatus, hasDetail, now: iso, aiStatus, groupId });
+    if (hashes) db.savePhotoHashes(id, hashes, iso);
+    if (dup) ctx.log.info({ id, source: source.id, group: groupId, why: dup.why, status: notifyStatus }, "same flat as an earlier listing");
   }
 
   if (seeding) db.updateSourceState(source.id, { seeded_at: iso });

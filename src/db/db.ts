@@ -5,6 +5,7 @@ import { knownFees, type Geo, type Listing } from "../domain/listing.ts";
 import type { AiResult } from "../ai/schema.ts";
 import type { AlertContext } from "../pipeline/context.ts";
 import type { Outcome } from "../http/classify.ts";
+import { fromHex, toHex, type PhotoHash } from "../pipeline/photos.ts";
 
 const MIGRATIONS: string[] = [
   `CREATE TABLE listings (
@@ -117,6 +118,22 @@ const MIGRATIONS: string[] = [
   // Approximate location looked up from the address text (OpenStreetMap), kept apart from the source's GPS.
   `ALTER TABLE listings ADD COLUMN geo_json TEXT`,
   `CREATE TABLE geocode_cache (query TEXT PRIMARY KEY, result_json TEXT, at TEXT NOT NULL)`,
+  // Photo fingerprints for duplicate matching (two 64-bit dHashes per photo, hex).
+  `CREATE TABLE photo_hashes (listing_id INTEGER NOT NULL, idx INTEGER NOT NULL, full_hash TEXT NOT NULL, centre_hash TEXT NOT NULL, PRIMARY KEY (listing_id, idx))`,
+  // Listings whose photos were fingerprinted (also those with no usable photo), so they aren't downloaded again.
+  `ALTER TABLE listings ADD COLUMN photos_hashed_at TEXT`,
+  // The AI's answer to "are these two listings the same flat?", asked once per pair (a < b).
+  `CREATE TABLE dupe_checks (a INTEGER NOT NULL, b INTEGER NOT NULL, same INTEGER NOT NULL, confidence INTEGER NOT NULL, reason TEXT, at TEXT NOT NULL, PRIMARY KEY (a, b))`,
+  // Sreality photos stored on the first day lack the resize filter the CDN requires (401 without it).
+  `UPDATE listings SET images_json = (
+     SELECT json_group_array(CASE WHEN value LIKE '%sdn.cz/%' AND instr(value, '?') = 0 THEN value || '?fl=res,749,562,3|shr,,20|jpg,90' ELSE value END)
+     FROM json_each(listings.images_json))
+   WHERE source = 'sreality' AND images_json LIKE '%sdn.cz/%' AND images_json NOT LIKE '%?fl=%'`,
+  // Your own progress with a flat (dashboard): when you contacted the landlord, the viewing (Prague local time
+  // "YYYY-MM-DDTHH:MM") and a note. Interesting / not interesting is the existing feedback (👍/👎).
+  `ALTER TABLE listings ADD COLUMN contacted_at TEXT`,
+  `ALTER TABLE listings ADD COLUMN viewing_at TEXT`,
+  `ALTER TABLE listings ADD COLUMN viewing_note TEXT`,
 ];
 
 export type Label = "good" | "maybe" | "bad";
@@ -191,7 +208,8 @@ export class Db {
   constructor(path: string) {
     if (path !== ":memory:") mkdirSync(dirname(path), { recursive: true });
     this.sql = new DatabaseSync(path);
-    this.sql.exec("PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON;");
+    // busy_timeout: the bot and one-off commands (regroup, eval) write to the same file; wait instead of failing.
+    this.sql.exec("PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 10000;");
     this.migrate();
   }
 
@@ -304,12 +322,69 @@ export class Db {
     }>;
   }
 
-  /** Listings of one layout first seen since a date: candidates for duplicate matching. */
-  dupeCandidates(disposition: string, sinceIso: string): StoredListing[] {
-    const rows = this.sql
-      .prepare("SELECT * FROM listings WHERE disposition = ? AND first_seen_at >= ? ORDER BY id")
-      .all(disposition, sinceIso) as Array<Record<string, unknown>>;
+  /** Listings of the same layout (or with none known) first seen since a date: candidates for duplicate matching. */
+  dupeCandidates(disposition: string | null, sinceIso: string): StoredListing[] {
+    const rows = (
+      disposition
+        ? this.sql.prepare("SELECT * FROM listings WHERE (disposition = ? OR disposition IS NULL) AND first_seen_at >= ? ORDER BY id").all(disposition, sinceIso)
+        : this.sql.prepare("SELECT * FROM listings WHERE first_seen_at >= ? ORDER BY id").all(sinceIso)
+    ) as Array<Record<string, unknown>>;
     return rows.map(toStored);
+  }
+
+  savePhotoHashes(id: number, hashes: PhotoHash[], now: string): void {
+    this.sql.prepare("DELETE FROM photo_hashes WHERE listing_id = ?").run(id);
+    const ins = this.sql.prepare("INSERT INTO photo_hashes (listing_id, idx, full_hash, centre_hash) VALUES (?, ?, ?, ?)");
+    hashes.forEach((h, i) => ins.run(id, i, toHex(h.full), toHex(h.centre)));
+    this.sql.prepare("UPDATE listings SET photos_hashed_at = ? WHERE id = ?").run(now, id);
+  }
+
+  photoHashes(ids: number[]): Map<number, PhotoHash[]> {
+    const out = new Map<number, PhotoHash[]>();
+    if (!ids.length) return out;
+    const rows = this.sql
+      .prepare("SELECT listing_id, full_hash, centre_hash FROM photo_hashes WHERE listing_id IN (SELECT value FROM json_each(?)) ORDER BY listing_id, idx")
+      .all(JSON.stringify(ids)) as Array<{ listing_id: number; full_hash: string; centre_hash: string }>;
+    for (const r of rows) {
+      const list = out.get(r.listing_id) ?? out.set(r.listing_id, []).get(r.listing_id)!;
+      list.push({ full: fromHex(r.full_hash), centre: fromHex(r.centre_hash) });
+    }
+    return out;
+  }
+
+  /** Listings since a date whose photos were never fingerprinted, newest first. */
+  unhashed(sinceIso: string, limit: number): StoredListing[] {
+    return (
+      this.sql
+        .prepare("SELECT * FROM listings WHERE photos_hashed_at IS NULL AND images_json != '[]' AND first_seen_at >= ? ORDER BY id DESC LIMIT ?")
+        .all(sinceIso, limit) as Array<Record<string, unknown>>
+    ).map(toStored);
+  }
+
+  /** Put the listings of several groups into one (the lowest group id). Returns that id. */
+  mergeGroups(groupIds: number[]): number {
+    const target = Math.min(...groupIds);
+    const others = groupIds.filter((g) => g !== target);
+    if (others.length) this.sql.prepare("UPDATE listings SET group_id = ? WHERE group_id IN (SELECT value FROM json_each(?))").run(target, JSON.stringify(others));
+    return target;
+  }
+
+  getDupeCheck(x: number, y: number): { same: boolean; confidence: number; reason: string | null } | undefined {
+    const r = this.sql.prepare("SELECT same, confidence, reason FROM dupe_checks WHERE a = ? AND b = ?").get(Math.min(x, y), Math.max(x, y)) as
+      | { same: number; confidence: number; reason: string | null }
+      | undefined;
+    return r ? { same: !!r.same, confidence: r.confidence, reason: r.reason } : undefined;
+  }
+
+  saveDupeCheck(x: number, y: number, r: { same: boolean; confidence: number; reason: string | null }): void {
+    this.sql
+      .prepare("INSERT OR REPLACE INTO dupe_checks (a, b, same, confidence, reason, at) VALUES (?, ?, ?, ?, ?, ?)")
+      .run(Math.min(x, y), Math.max(x, y), Number(r.same), r.confidence, r.reason, new Date().toISOString());
+  }
+
+  /** Replace a listing's photos (portals swap them; old links start returning 404). */
+  setImages(id: number, images: string[]): void {
+    this.sql.prepare("UPDATE listings SET images_json = ?, photos_hashed_at = NULL WHERE id = ?").run(JSON.stringify(images), id);
   }
 
   groupMembers(groupId: number): StoredListing[] {
@@ -402,6 +477,20 @@ export class Db {
 
   setFeedback(id: number, value: "up" | "down" | null): void {
     this.sql.prepare("UPDATE listings SET feedback = ?, feedback_at = ? WHERE id = ?").run(value, value ? new Date().toISOString() : null, id);
+  }
+
+  /** Mark that you contacted the landlord (or undo it). Contacting implies interest. */
+  setContacted(id: number, on: boolean): void {
+    const now = new Date().toISOString();
+    if (on) this.sql.prepare("UPDATE listings SET contacted_at = COALESCE(contacted_at, ?), feedback = COALESCE(feedback, 'up'), feedback_at = COALESCE(feedback_at, ?) WHERE id = ?").run(now, now, id);
+    else this.sql.prepare("UPDATE listings SET contacted_at = NULL WHERE id = ?").run(id);
+  }
+
+  /** Schedule a viewing (local time "YYYY-MM-DDTHH:MM") with a note, or clear it with null. Implies interest. */
+  setViewing(id: number, at: string | null, note: string | null): void {
+    const now = new Date().toISOString();
+    if (at) this.sql.prepare("UPDATE listings SET viewing_at = ?, viewing_note = ?, feedback = COALESCE(feedback, 'up'), feedback_at = COALESCE(feedback_at, ?) WHERE id = ?").run(at, note, now, id);
+    else this.sql.prepare("UPDATE listings SET viewing_at = NULL, viewing_note = NULL WHERE id = ?").run(id);
   }
 
   /** Latest rated listings, for the AI prompt. */

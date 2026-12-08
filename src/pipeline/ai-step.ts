@@ -8,6 +8,10 @@ import type { Db } from "../db/db.ts";
 import type { Geocoder } from "../geo/geocode.ts";
 import type { Logger } from "../log.ts";
 import { esc } from "../notify/format.ts";
+import { compareWithAi, SAME_FLAT_MIN_CONFIDENCE } from "../ai/same-flat.ts";
+import type { PendingNotification } from "../db/db.ts";
+import { describeGroups, findCopies, groupsConflict } from "./dedupe.ts";
+import { isMeaningfulDrop, queuePriceDrop } from "./price.ts";
 import type { Notifier } from "../notify/notifier.ts";
 
 export interface AiStepDeps {
@@ -38,6 +42,8 @@ export async function processAiQueue(d: AiStepDeps, batch = 3): Promise<number> 
       db.saveAi(p.id, { status: "skipped" });
       continue;
     }
+    // Last look for other copies (they may have arrived meanwhile from another portal): no second alert.
+    if (await settleCopies(d, p)) continue;
     // No GPS: look up the address the source gives, so the AI sees travel times.
     if (d.geocoder && !p.listing.gps && !p.listing.geo) {
       const geo = await d.geocoder.locate({ street: p.listing.address, area: p.listing.district, town: p.listing.city }).catch(() => null);
@@ -80,6 +86,63 @@ export async function processAiQueue(d: AiStepDeps, batch = 3): Promise<number> 
     }
   }
   return done;
+}
+
+/** At most this many uncertain copies are compared by the AI per listing. */
+const AI_COMPARISONS = 2;
+
+/**
+ * Before judging a listing, match it again against everything stored: copies that arrived from other portals
+ * while it waited, and plausible copies the rules can't decide, which the AI compares (answers are kept per pair).
+ * The AI is asked only when the answer matters: the other copy was alerted or turned down.
+ * Returns true when the listing turned out to be a copy and won't be alerted.
+ */
+export async function settleCopies(d: Pick<AiStepDeps, "db" | "provider" | "log">, p: PendingNotification): Promise<boolean> {
+  const { db, log } = d;
+  const { match, uncertain } = findCopies(db, p.listing, new Date(), { selfId: p.id });
+  const groups = match ? [...match.groupIds] : [];
+  let why = match?.why ?? "";
+  for (const u of uncertain.slice(0, AI_COMPARISONS)) {
+    const other = describeGroups(db, [u.stored.groupId], p.id, u.why);
+    if (!other.alerted && !other.aiRejected) continue;
+    let check = db.getDupeCheck(p.id, u.stored.id);
+    if (!check) {
+      const started = Date.now();
+      try {
+        const r = await compareWithAi(d.provider, p.listing, u.stored.listing);
+        db.recordAiCall({ listingId: p.id, provider: `${d.provider.name}:same-flat`, ms: r.response.ms, inputTokens: r.response.inputTokens, cachedInputTokens: r.response.cachedInputTokens, outputTokens: r.response.outputTokens, images: r.images, ok: true });
+        check = { same: r.result.same_flat, confidence: r.result.confidence, reason: r.result.reason_cs };
+        db.saveDupeCheck(p.id, u.stored.id, check);
+        log.info({ id: p.id, other: u.stored.id, ...check, hint: u.why }, "AI compared possible copies");
+      } catch (err) {
+        db.recordAiCall({ listingId: p.id, provider: `${d.provider.name}:same-flat`, ms: Date.now() - started, ok: false, error: (err as Error).message.slice(0, 1000) });
+        log.warn({ id: p.id, other: u.stored.id, err: (err as Error).message }, "AI comparison failed");
+        break;
+      }
+    }
+    if (check.same && check.confidence >= SAME_FLAT_MIN_CONFIDENCE) {
+      const mine = [p.groupId ?? p.id, ...groups].flatMap((g) => db.groupMembers(g));
+      if (groupsConflict(db, mine, db.groupMembers(u.stored.groupId))) continue;
+      groups.push(u.stored.groupId);
+      why = `AI: ${check.reason ?? "stejný byt"}`;
+    }
+  }
+  if (!groups.length) return false;
+  const groupId = db.mergeGroups([p.groupId ?? p.id, ...groups]);
+  const dup = describeGroups(db, [groupId], p.id, why);
+  const rent = p.listing.rentCzk;
+  let duplicate = false;
+  if (dup.alerted) {
+    duplicate = true;
+    const alertedRents = dup.members.filter((m) => m.notifyStatus === "sent" && m.listing.rentCzk != null).map((m) => m.listing.rentCzk as number);
+    const cheapest = alertedRents.length ? Math.min(...alertedRents) : null;
+    if (cheapest != null && rent != null && isMeaningfulDrop(cheapest, rent)) queuePriceDrop(db, groupId, p.listing, cheapest, rent, `Stejný byt se objevil znovu (${p.listing.source}) s nižší cenou.`);
+  } else if (dup.aiRejected) {
+    duplicate = !(dup.aiRejectedRent != null && rent != null && isMeaningfulDrop(dup.aiRejectedRent, rent));
+  }
+  if (duplicate) db.saveAi(p.id, { status: "skipped", notifyStatus: "duplicate" });
+  log.info({ id: p.id, group: groupId, why, duplicate }, "same flat as another listing");
+  return duplicate;
 }
 
 /**

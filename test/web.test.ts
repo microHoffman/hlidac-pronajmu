@@ -50,6 +50,30 @@ describe("dashboard", () => {
     expect(await (await app.request("/map")).text()).toContain('"id":' + id);
     expect(await (await app.request("/sources")).text()).toContain("Sreality");
   });
+  it("tracks your own progress: interest, contact, viewing, and filters on it", async () => {
+    const { db, id } = seed();
+    const app = createApp(db, profile);
+    const post = (path: string, body: Record<string, string>) => app.request(path, { method: "POST", body: new URLSearchParams(body), headers: { "content-type": "application/x-www-form-urlencoded" } });
+    const inbox = async () => (await app.request("/rows?status=sent")).text();
+    expect(await inbox()).toContain(`href="/l/${id}"`);
+    expect((await post(`/l/${id}/interest`, { v: "down" })).status).toBe(303);
+    expect(await inbox()).not.toContain(`href="/l/${id}"`); // moved out of "Poslané"
+    expect(await (await app.request("/rows?status=notinterested")).text()).toContain(`href="/l/${id}"`);
+    await post(`/l/${id}/interest`, { v: "clear" });
+    await post(`/l/${id}/contacted`, { v: "1" });
+    expect(await (await app.request("/rows?status=interesting")).text()).toContain(`href="/l/${id}"`); // contacting implies interest
+    await post(`/l/${id}/viewing`, { v: "save", at: "2026-12-11T17:30", note: "zazvonit u Nováků" });
+    const viewing = await (await app.request("/rows?status=viewing")).text();
+    expect(viewing).toContain("prohlídka pá 11. 12. 17:30");
+    expect(viewing).toContain("kontaktováno");
+    const detail = await (await app.request(`/l/${id}`)).text();
+    expect(detail).toContain('value="2026-12-11T17:30"');
+    expect(detail).toContain("zazvonit u Nováků");
+    expect((await post(`/l/${id}/viewing`, { v: "save", at: "zítra" })).status).toBe(400);
+    await post(`/l/${id}/viewing`, { v: "clear" });
+    expect(await (await app.request("/rows?status=viewing")).text()).not.toContain(`href="/l/${id}"`);
+    expect((await app.request(`/l/${id}/interest`, { method: "POST", headers: { origin: "https://evil.example", host: "localhost" } })).status).toBe(403);
+  });
   it("redirects to SMS and WhatsApp with the signed draft", async () => {
     const { db, id } = seed();
     const app = createApp(db, profile);

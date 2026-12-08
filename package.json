@@ -19,7 +19,8 @@
     "raw": "node src/cli/raw.ts",
     "eval": "node src/cli/eval.ts",
     "fb-survey": "node src/cli/fb-survey.ts",
-    "backlog": "node src/cli/backlog.ts"
+    "backlog": "node src/cli/backlog.ts",
+    "regroup": "node src/cli/regroup.ts"
   },
   "dependencies": {
     "@grammyjs/auto-retry": "^2.0.2",
@@ -31,6 +32,7 @@
     "imapflow": "^2.12.2",
     "mailparser": "^3.15.2",
     "pino": "^10.4.0",
+    "sharp": "^0.34.5",
     "yaml": "^2.9.1",
     "zod": "^4.6.7"
   },

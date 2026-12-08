@@ -21,7 +21,7 @@ A self-hosted tool for one person or household looking for a flat. Good flats ar
 
 1. Each portal is polled at random intervals (e.g. every 8–12 min by day for the big ones), one request at a time.
 2. New listings go through a cautious pre-filter that rejects only clear misses (layout, size, price, distance, all with a margin).
-3. Copies of a flat already known are grouped with it.
+3. Copies of a flat already known are grouped with it, so you get one alert per flat. Copies are recognised by their photos (fingerprints that survive resizing and recompression), the same description text, or the same street or phone with matching layout, area and rent. Clear contradictions (another layout or street, area or rent far apart) keep flats apart even when they share a photo. When the evidence is unclear and the other copy was already alerted or turned down, the AI compares the two listings and their photos.
 4. The AI judges the rest, with travel times and night connections computed by the bot as extra facts.
 5. Matches and maybes arrive on Telegram; everything is stored in SQLite and shown on the dashboard.
 
@@ -119,8 +119,8 @@ Alert buttons: open the listing, map, ✉️ message draft, 💬 SMS, WhatsApp, 
 
 Port 8787, published only on the address in `DASHBOARD_BIND` (`.env`, e.g. your Tailscale address), never on the public interface. `PUBLIC_URL` is the address your phone opens.
 
-- **Nabídky:** all stored listings with filters (sent, pending, rejected, duplicates…), search and sorting by score or price
-- **Detail:** photo gallery, costs, price history, AI result, message draft, other copies, SMS / WhatsApp links
+- **Nabídky:** all stored listings with filters, search and sorting by score or price. **Poslané** is your inbox of alerts not yet marked; **Zajímavé**, **Kontaktované**, **Prohlídky** (by date) and **Nezajímavé** follow your own markers; then pending, rejected, duplicates…
+- **Detail:** photo gallery, costs, price history, AI result, message draft, other copies, SMS / WhatsApp links, and **Můj stav**: interesting / not interesting (the same 👍/👎 the AI learns from), "I contacted them", and the viewing date with a note
 - **Mapa:** sent and pending listings of the last 30 days
 - **Zdroje:** source health, recent runs and AI usage
 - **Hodnocení AI:** blind labelling for the AI check above
@@ -157,6 +157,7 @@ npm test                      # parser tests on saved real portal responses (con
 npm run check                 # typecheck + lint + tests
 npm run dry -- sreality       # one live fetch printed to the console (no DB, no alerts)
 npm run raw -- <url>          # save one page from a known portal to tmp/raw/
+npm run regroup [-- --apply]  # re-match stored listings with the current duplicate rules (report; --apply saves)
 npm start                     # run locally (Node 24 runs the TypeScript directly)
 ```
 

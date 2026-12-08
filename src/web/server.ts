@@ -69,6 +69,26 @@ interface Row {
   removed_at: string | null;
   lat: number | null;
   lng: number | null;
+  /** Other stored copies of the same flat (other portals). */
+  copies?: number;
+  feedback: string | null;
+  contacted_at: string | null;
+  viewing_at: string | null;
+  viewing_note: string | null;
+}
+
+const DAYS = ["ne", "po", "út", "st", "čt", "pá", "so"];
+/** "2026-12-12T17:00" (Prague local time, as entered) → "pá 12. 12. 17:00". */
+export function viewingText(at: string): string {
+  const m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(at);
+  if (!m) return at;
+  const day = DAYS[new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]))).getUTCDay()];
+  return `${day} ${Number(m[3])}. ${Number(m[2])}. ${m[4]}:${m[5]}`;
+}
+
+/** Your own markers on a listing: interest, contact, viewing. */
+function mine(r: Pick<Row, "feedback" | "contacted_at" | "viewing_at">): H {
+  return html`${r.feedback === "up" ? html`<span class="chip ok">zajímavý</span>` : r.feedback === "down" ? html`<span class="chip bad">nezajímavý</span>` : ""}${r.contacted_at ? html`<span class="chip plain">✉️ kontaktováno</span>` : ""}${r.viewing_at ? html`<span class="chip plain warn">🗓 prohlídka ${viewingText(r.viewing_at)}</span>` : ""}`;
 }
 
 /** Monthly all-in cost: the portal's figure when it lists any fees, otherwise the AI's total. */
@@ -83,6 +103,17 @@ function total(r: Row): number | null {
   const fees = JSON.parse(r.fees_json) as Listing["fees"];
   return monthlyTotal({ rentCzk: r.rent_czk, fees }, r.ai_json ? (JSON.parse(r.ai_json) as AiResult) : null);
 }
+
+/**
+ * List filters on your own markers. "Poslané" is the inbox: alerts you haven't marked interesting or not yet.
+ */
+const MINE_FILTERS: Record<string, string> = {
+  sent: "notify_status = 'sent' AND feedback IS NULL",
+  interesting: "feedback = 'up'",
+  contacted: "contacted_at IS NOT NULL",
+  viewing: "viewing_at IS NOT NULL",
+  notinterested: "feedback = 'down'",
+};
 
 /** Shown in the page title: "Pronájmy <city>" (set from the profile in createApp). */
 let siteName = "Pronájmy";
@@ -123,7 +154,9 @@ export function createApp(db: Db, profile: Profile): Hono {
     const where: string[] = [];
     const args: Array<string | number> = [];
     const status = q.status ?? "sent";
-    if (status !== "all") {
+    const mineWhere = MINE_FILTERS[status];
+    if (mineWhere) where.push(mineWhere);
+    else if (status !== "all") {
       where.push("notify_status = ?");
       args.push(status);
     }
@@ -136,9 +169,9 @@ export function createApp(db: Db, profile: Profile): Hono {
       args.push(`%${q.q}%`, `%${q.q}%`, `%${q.q}%`);
     }
     if (q.active === "1") where.push("removed_at IS NULL");
-    const order = q.sort === "score" ? "CAST(json_extract(ai_json, '$.fit_score') AS INTEGER) DESC NULLS LAST, id DESC" : q.sort === "price" ? "rent_czk IS NULL, rent_czk" : "id DESC";
+    const order = status === "viewing" && !q.sort ? "viewing_at" : q.sort === "score" ? "CAST(json_extract(ai_json, '$.fit_score') AS INTEGER) DESC NULLS LAST, id DESC" : q.sort === "price" ? "rent_czk IS NULL, rent_czk" : "id DESC";
     const offset = Number(q.offset ?? 0) || 0;
-    const sql = `SELECT * FROM listings ${where.length ? `WHERE ${where.join(" AND ")}` : ""} ORDER BY ${order} LIMIT 101 OFFSET ${offset}`;
+    const sql = `SELECT *, (SELECT COUNT(*) - 1 FROM listings c WHERE c.group_id = listings.group_id) AS copies FROM listings ${where.length ? `WHERE ${where.join(" AND ")}` : ""} ORDER BY ${order} LIMIT 101 OFFSET ${offset}`;
     return { list: db.sql.prepare(sql).all(...args) as unknown as Row[], offset };
   };
 
@@ -152,11 +185,11 @@ export function createApp(db: Db, profile: Profile): Hono {
       const head = [r.disposition, r.area_m2 ? `${r.area_m2} m²` : null].filter(Boolean).join(" · ") || r.title || "Bez názvu";
       const sum = total(r);
       return html`<article class="item${r.removed_at ? " gone" : ""}">
-        <div class="thumb">${img ? html`<img loading="lazy" src="${img}" alt="">` : ICON.photo}</div>
+        <div class="thumb">${img ? html`<img loading="lazy" src="${img}" alt="" onerror="this.replaceWith(this.nextElementSibling.content.cloneNode(true))"><template>${ICON.photo}</template>` : ICON.photo}</div>
         <div class="body">
           <div class="t"><a href="/l/${r.id}">${head}</a><span class="loc">${r.district ?? r.city ?? ""}</span></div>
           ${ai?.headline_cs ? html`<div class="hl">${ai.headline_cs}</div>` : html`<div class="hl faint">${r.title}</div>`}
-          <div class="meta">${badge(r)}<span>${sourceLabel(r.source)}</span><span>${formatDateTime(r.first_seen_at)}</span></div>
+          <div class="meta">${badge(r)}${mine(r)}<span>${sourceLabel(r.source)}${r.copies ? html` <span class="faint" title="Stejný byt na dalších portálech">+${r.copies}</span>` : ""}</span><span>${formatDateTime(r.first_seen_at)}</span></div>
         </div>
         <div class="side">
           <div><div class="price">${sum != null ? czk(sum) : html`<span class="faint">cena neuvedena</span>`}</div>
@@ -174,6 +207,7 @@ export function createApp(db: Db, profile: Profile): Hono {
     const opt = (v: string, label: string, cur: string | undefined) => html`<option value="${v}" ${cur === v ? "selected" : ""}>${label}</option>`;
     const counts = db.sql.prepare("SELECT notify_status AS s, COUNT(*) AS n FROM listings GROUP BY 1").all() as Array<{ s: string; n: number }>;
     const n = (s: string) => counts.find((x) => x.s === s)?.n ?? 0;
+    const m = (s: string) => (db.sql.prepare(`SELECT COUNT(*) AS n FROM listings WHERE ${MINE_FILTERS[s]}`).get() as { n: number }).n;
     const status = q.status ?? "sent";
     const seg = (v: string, label: string, count: number | null) =>
       html`<label><input type="radio" name="status" value="${v}" ${status === v ? "checked" : ""}><span>${label}${count != null ? html`<em>${count.toLocaleString("cs-CZ")}</em>` : ""}</span></label>`;
@@ -181,7 +215,7 @@ export function createApp(db: Db, profile: Profile): Hono {
       layout("Nabídky", "/", html`
         <div class="ph"><div><h1>Nabídky</h1><p>Nové pronájmy z ${sources.length} zdrojů, ohodnocené AI.</p></div></div>
         <form class="filters" hx-get="/rows" hx-target="#rows" hx-trigger="change, input delay:400ms from:input[name=q]" hx-push-url="false" onsubmit="return false">
-          <div class="seg" role="radiogroup" aria-label="Stav">${seg("sent", "Poslané", n("sent"))}${seg("pending", "Čekající", n("pending"))}${seg("skipped", "Zamítnuté", n("skipped"))}${seg("duplicate", "Duplicity", n("duplicate"))}${seg("seeded", "První načtení", n("seeded"))}${seg("all", "Vše", null)}</div>
+          <div class="seg" role="radiogroup" aria-label="Stav">${seg("sent", "Poslané", m("sent"))}${seg("interesting", "Zajímavé", m("interesting"))}${seg("contacted", "Kontaktované", m("contacted"))}${seg("viewing", "Prohlídky", m("viewing"))}${seg("notinterested", "Nezajímavé", m("notinterested"))}${seg("pending", "Čekající", n("pending"))}${seg("skipped", "Zamítnuté", n("skipped"))}${seg("duplicate", "Duplicity", n("duplicate"))}${seg("seeded", "První načtení", n("seeded"))}${seg("all", "Vše", null)}</div>
           <div class="br"></div>
           <div class="field grow">${ICON.search}<input type="search" name="q" placeholder="Hledat ulici, text…" value="${q.q ?? ""}" aria-label="Hledat"></div>
           <select name="source" aria-label="Zdroj"><option value="">Všechny zdroje</option>${sources.map((s) => opt(s, sourceLabel(s), q.source))}</select>
@@ -220,6 +254,21 @@ export function createApp(db: Db, profile: Profile): Hono {
       v == null ? html`<span class="tag" title="Neuvedeno">${label} ?</span>` : v ? html`<span class="tag yes">${ICON.check}${label}</span>` : html`<span class="tag no" title="Ne">${label}</span>`;
     const contact = [l.contact?.kind === "private" ? "soukromník" : l.contact?.agency, l.contact?.name].filter(Boolean).join(" · ");
     const long = (l.description?.length ?? 0) > 900;
+    const my = db.sql.prepare("SELECT feedback, contacted_at, viewing_at, viewing_note FROM listings WHERE id = ?").get(id) as Pick<Row, "feedback" | "contacted_at" | "viewing_at" | "viewing_note">;
+    const act = (path: string, name: string, value: string, label: H | string, cls = "") =>
+      html`<form method="post" action="/l/${id}/${path}" style="display:inline"><button class="btn ${cls}" name="${name}" value="${value}">${label}</button></form>`;
+    const myCard = html`<section class="card"><h2>Můj stav</h2>
+      <div class="btns">
+        ${my.feedback === "up" ? act("interest", "v", "clear", html`${ICON.check}Zajímavý`, "ok") : act("interest", "v", "up", "Zajímavý")}
+        ${my.feedback === "down" ? act("interest", "v", "clear", html`${ICON.x}Nezajímavý`, "bad") : act("interest", "v", "down", "Nezajímavý")}
+        ${my.contacted_at ? act("contacted", "v", "0", html`${ICON.check}Kontaktováno ${formatDateTime(my.contacted_at)}`, "ok") : act("contacted", "v", "1", html`${ICON.mail}Kontaktoval jsem`)}
+      </div>
+      <form method="post" action="/l/${id}/viewing" style="margin-top:14px">
+        <h3>Prohlídka</h3>
+        <div class="btns" style="margin-top:6px"><input type="datetime-local" name="at" value="${my.viewing_at ?? ""}" aria-label="Datum a čas prohlídky" required>
+          <button class="btn pri" name="v" value="save">${my.viewing_at ? "Změnit" : "Uložit"}</button>${my.viewing_at ? html`<button class="btn" name="v" value="clear" formnovalidate>Zrušit</button>` : ""}</div>
+        <input name="note" class="full" style="margin-top:8px" placeholder="Poznámka (adresa, s kým, co se zeptat…)" value="${my.viewing_note ?? ""}" maxlength="500">
+      </form></section>`;
 
     const stats = html`<div class="stats">
       <div class="stat"><span>Měsíčně celkem</span><b>${czk(sum)}</b><small>${sum == null ? "neuvedeno" : sum === portal ? "dle portálu" : ai?.monthly_costs.fees_estimated ? "odhad AI" : "dle AI"}</small></div>
@@ -253,13 +302,13 @@ export function createApp(db: Db, profile: Profile): Hono {
         <a class="back" href="/">${ICON.back}Nabídky</a>
         <div class="hero"><div>
           <h1>${[l.disposition, l.areaM2 ? `${l.areaM2} m²` : null, l.district ?? l.city].filter(Boolean).join(" · ") || l.title || "Nabídka"}</h1>
-          <div class="sub">${badge({ notify_status: s.notifyStatus, verdict: p.verdict, removed_at: s.removedAt })}<span class="sep"></span>${sourceLabel(l.source)}<span class="sep">·</span>nalezeno ${formatDateTime(s.firstSeenAt)}</div>
+          <div class="sub">${badge({ notify_status: s.notifyStatus, verdict: p.verdict, removed_at: s.removedAt })}${mine(my)}<span class="sep"></span>${sourceLabel(l.source)}<span class="sep">·</span>nalezeno ${formatDateTime(s.firstSeenAt)}</div>
           <div class="orig-t">${l.title}</div>
         </div><div class="btns">
           ${maps ? html`<a class="btn" href="${maps}" target="_blank" rel="noopener">${ICON.pin}Mapa</a>` : ""}
           <a class="btn pri" href="${l.url}" target="_blank" rel="noopener">Otevřít inzerát${ICON.ext}</a>
         </div></div>
-        ${l.images.length ? html`<div class="photos">${l.images.slice(0, 60).map((u) => html`<img loading="lazy" src="${u}" alt="">`)}</div>` : ""}
+        ${l.images.length ? html`<div class="photos">${l.images.slice(0, 60).map((u) => html`<img loading="lazy" src="${u}" alt="" onerror="this.remove()">`)}</div>` : html`<p class="mut">Inzerát je bez fotek.</p>`}
         ${stats}
         <div class="cols">
           <div class="stack">
@@ -269,6 +318,7 @@ export function createApp(db: Db, profile: Profile): Hono {
             ${p.reasons.length ? html`<div class="reasons">Pre-filtr / AI: ${p.reasons.join(", ")}</div>` : ""}
           </div>
           <aside class="stack">
+            ${myCard}
             <section class="card"><h2>Cena</h2><dl class="kv">
               ${row("Nájem", czk(l.rentCzk))}${row("Poplatky", portalFees != null ? czk(portalFees) : null)}
               ${row("Celkem (portál)", portal != null && portal !== l.rentCzk ? czk(portal) : null)}${row("Celkem (AI)", ai?.monthly_costs.total_czk != null ? `${czk(ai.monthly_costs.total_czk)}${ai.monthly_costs.fees_estimated ? " (odhad)" : ""}` : null)}
@@ -431,7 +481,7 @@ export function createApp(db: Db, profile: Profile): Hono {
         <div style="font-weight:550">${l.title}</div>
         <div class="mut">${l.address ?? l.district ?? l.city ?? ""}${l.gps ? ` · ${distanceKm(l.gps, profile.area.center).toFixed(1)} km od centra` : ""}</div>
         ${ctx.stops.length ? html`<ul class="stops" style="margin-top:10px">${ctx.stops.map((s) => html`<li><b>${s.name}</b> <span class="mut">· ${s.walkMin} min pěšky</span><div>${linesText(s.lines)}</div></li>`)}</ul>` : ""}
-        ${l.images.length ? html`<div class="photos" style="margin-top:14px">${l.images.slice(0, 60).map((u) => html`<img loading="lazy" src="${u}" alt="">`)}</div>` : ""}
+        ${l.images.length ? html`<div class="photos" style="margin-top:14px">${l.images.slice(0, 60).map((u) => html`<img loading="lazy" src="${u}" alt="" onerror="this.remove()">`)}</div>` : ""}
         ${l.description ? html`<div class="clip" style="max-height:340px"><p class="desc">${l.description.slice(0, 4000)}</p></div>
           <button type="button" class="btn" style="margin-top:8px" onclick="this.previousElementSibling.classList.remove('clip');this.previousElementSibling.style.maxHeight='none';this.remove()">Zobrazit celý popis</button>` : ""}
         <form method="post" action="/eval/${p.id}" style="margin-top:20px;padding-top:18px;border-top:1px solid var(--bd)">
@@ -466,6 +516,33 @@ export function createApp(db: Db, profile: Profile): Hono {
     const origin = c.req.header("origin");
     return !origin || new URL(origin).host === c.req.header("host");
   };
+
+  app.post("/l/:id/interest", async (c) => {
+    if (!sameOrigin(c)) return c.text("forbidden", 403);
+    const id = Number(c.req.param("id"));
+    const v = String((await c.req.parseBody()).v ?? "");
+    if (v !== "up" && v !== "down" && v !== "clear") return c.text("bad value", 400);
+    db.setFeedback(id, v === "clear" ? null : v);
+    return c.redirect(`/l/${id}`, 303);
+  });
+
+  app.post("/l/:id/contacted", async (c) => {
+    if (!sameOrigin(c)) return c.text("forbidden", 403);
+    const id = Number(c.req.param("id"));
+    db.setContacted(id, String((await c.req.parseBody()).v ?? "") === "1");
+    return c.redirect(`/l/${id}`, 303);
+  });
+
+  app.post("/l/:id/viewing", async (c) => {
+    if (!sameOrigin(c)) return c.text("forbidden", 403);
+    const id = Number(c.req.param("id"));
+    const body = await c.req.parseBody();
+    const at = String(body.at ?? "");
+    if (body.v === "clear") db.setViewing(id, null, null);
+    else if (/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(at)) db.setViewing(id, at, String(body.note ?? "").trim().slice(0, 500) || null);
+    else return c.text("Neplatné datum.", 400);
+    return c.redirect(`/l/${id}`, 303);
+  });
 
   app.post("/eval/more", (c) => {
     if (!sameOrigin(c)) return c.text("forbidden", 403);
