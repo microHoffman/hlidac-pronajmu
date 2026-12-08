@@ -1,0 +1,19 @@
+name: hlidac-pronajmu
+
+services:
+  rentals:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATA_DIR: /data
+      PROFILE_PATH: /config/profile.yaml
+    volumes:
+      - ./data:/data
+      - ./config/profile.yaml:/config/profile.yaml:ro
+    ports:
+      # Dashboard only on the Tailscale address (not the public internet). Set DASHBOARD_BIND in .env.
+      - "${DASHBOARD_BIND:-127.0.0.1}:8787:8080"
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "3" }

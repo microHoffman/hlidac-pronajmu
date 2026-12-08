@@ -1,0 +1,263 @@
+{
+ "data": {
+  "searchOffer": {
+   "total": 991,
+   "items": [
+    {
+     "id": "24818537",
+     "url": "/pronajem/byt-2+kk-komarovska-brno-komarov/24818537",
+     "category": "FLAT2_KK",
+     "createdAt": "2026-12-05T09:02:36.740Z",
+     "reserved": false,
+     "isLocked": false,
+     "photosCount": 10,
+     "price": {
+      "type": "FIXED",
+      "total": 21500,
+      "canonical": 21500,
+      "currency": "CZK"
+     },
+     "area": {
+      "main": 54
+     },
+     "photos": {
+      "main": "offer/cve/cvetqx1nup-1333x1000xd0b090",
+      "list": [
+       "offer/9ac/9acmrc2z3p-1498x1000x909090",
+       "offer/gqc/gqcjh6b83z-1498x1000x909090",
+       "offer/yu8/yu83zz8kaj-1498x1000xd0d0d0",
+       "offer/f8f/f8fjs1ba6m-1498x1000xd0d0d0",
+       "offer/cff/cff5x5p934-1498x1000xb0b0b0",
+       "offer/u8t/u8tantbhsj-1333x1000xf0f0f0",
+       "offer/uuq/uuqftprrj4-1498x1000xb0b0b0",
+       "offer/v47/v47gb12nz5-1498x1000xd0d0d0",
+       "offer/83b/83ba8h1x13-1498x1000x909090"
+      ]
+     },
+     "location": {
+      "address": "Komárovská, Brno - Komárov",
+      "addressUrl": "Komárovská,Brno",
+      "locationPrecision": "STREET",
+      "latitude": 49.180376292473184,
+      "longitude": 16.619284962166873
+     }
+    },
+    {
+     "id": "24818286",
+     "url": "/pronajem/byt-1+1-stredni-brno-ponava/24818286",
+     "category": "FLAT11",
+     "createdAt": "2026-12-05T01:04:23.502Z",
+     "reserved": false,
+     "isLocked": false,
+     "photosCount": 9,
+     "price": {
+      "type": "FIXED",
+      "total": 17000,
+      "canonical": 17000,
+      "currency": "CZK"
+     },
+     "area": {
+      "main": 30
+     },
+     "photos": {
+      "main": "offer/r4e/r4eu7h3195-1333x1000xd0b0b0",
+      "list": [
+       "offer/gm2/gm2x4tbzmj-750x1000xd0d0b0",
+       "offer/2th/2th88t5qac-1333x1000xd0d0d0",
+       "offer/867/867gq9u7mu-750x1000xb0b090",
+       "offer/b1g/b1gr2v9mzc-750x1000x909090",
+       "offer/hm4/hm464srzy2-750x1000xd0d0d0",
+       "offer/7xc/7xct8vuhpq-1333x1000xd0d0d0",
+       "offer/t1m/t1mj2du284-750x1000xb0b0b0",
+       "offer/c81/c81j5f2x5e-1198x846xf0f0f0"
+      ]
+     },
+     "location": {
+      "address": "Střední, Brno - Ponava",
+      "addressUrl": "Střední,Brno",
+      "locationPrecision": "STREET",
+      "latitude": 49.2101865616,
+      "longitude": 16.6063856728
+     }
+    },
+    {
+     "id": "24818181",
+     "url": "/pronajem/byt-2+kk-boreticka-brno-zidenice/24818181",
+     "category": "FLAT2_KK",
+     "createdAt": "2026-12-04T22:21:53.417Z",
+     "reserved": false,
+     "isLocked": false,
+     "photosCount": 14,
+     "price": {
+      "type": "FIXED",
+      "total": 16500,
+      "canonical": 16500,
+      "currency": "CZK"
+     },
+     "area": {
+      "main": 39
+     },
+     "photos": {
+      "main": "offer/xu7/xu7u35uz3y-1600x1064xb0b090",
+      "list": [
+       "offer/a1g/a1g5yatcy6-1600x1064xb0b0b0",
+       "offer/fuc/fuc6ssck1c-1600x1067xb0b0b0",
+       "offer/s9k/s9kt3dskm9-1600x1064xb0b0b0",
+       "offer/pzh/pzhxet9m8j-1600x1067xb0b0b0",
+       "offer/jxt/jxt58mxx7g-1600x1067xb0b0b0",
+       "offer/upy/upydhranbv-1600x1067xb0b0b0",
+       "offer/f7z/f7z2jsxsap-1600x1064xd0b0b0",
+       "offer/8nq/8nqf3zy1j8-1600x1067xb0b0b0",
+       "offer/8bm/8bm53vgg57-1600x1067xb0b090",
+       "offer/3zt/3ztefbfbt6-1600x1067xb0b0b0",
+       "offer/ey3/ey3rcmnf7y-1600x1067xb0b0b0",
+       "offer/hd9/hd98sv9qkd-1600x1064xb0b0d0",
+       "offer/hj1/hj1cbenaf5-1600x1200xf0f0f0"
+      ]
+     },
+     "location": {
+      "address": "Bořetická 4090, Brno Židenice",
+      "addressUrl": "Bořetická,Brno",
+      "locationPrecision": "STREET",
+      "latitude": 49.202387222222,
+      "longitude": 16.659769444444
+     }
+    },
+    {
+     "id": "24817752",
+     "url": "/pronajem/byt-ostatni-byty-691-68-breclav/24817752",
+     "category": "OTHERS_FLAT",
+     "createdAt": "2026-12-04T13:13:47.154Z",
+     "reserved": false,
+     "isLocked": false,
+     "photosCount": 6,
+     "price": {
+      "type": "FIXED",
+      "total": 27500,
+      "canonical": 27500,
+      "currency": "CZK"
+     },
+     "area": {
+      "main": null
+     },
+     "photos": {
+      "main": "offer/fp9/fp9g9uvyhb-1200x900xd0d0d0",
+      "list": [
+       "offer/wwr/wwrrnbypjh-900x1200x707070",
+       "offer/jbz/jbz9uxzfnx-1200x900xb09090",
+       "offer/yj2/yj2yhe95b8-1200x900x909090",
+       "offer/dke/dkevkdw4pj-900x1200x505050",
+       "offer/mj5/mj5d1wg5zx-1200x900xd0d0d0"
+      ]
+     },
+     "location": {
+      "address": "691 68, Břeclav",
+      "addressUrl": "Starovičky",
+      "locationPrecision": "TOWN",
+      "latitude": 48.907554,
+      "longitude": 16.775655
+     }
+    },
+    {
+     "id": "24817619",
+     "url": "/pronajem/byt-1+kk-draha-telnice-okres-brno-venkov/24817619",
+     "category": "FLAT1_KK",
+     "createdAt": "2026-12-04T11:54:04.763Z",
+     "reserved": false,
+     "isLocked": false,
+     "photosCount": 11,
+     "price": {
+      "type": "FIXED",
+      "total": 15900,
+      "canonical": 15900,
+      "currency": "CZK"
+     },
+     "area": {
+      "main": 54
+     },
+     "photos": {
+      "main": "offer/d9r/d9r443n5kr-1533x1000xb0b0b0",
+      "list": [
+       "offer/ncv/ncvkn9m488-1534x1000xb0b090",
+       "offer/w9x/w9x4t8hmat-1630x1000x90b0f0",
+       "offer/nfs/nfszfa8ma7-1497x1000x909090",
+       "offer/1wq/1wqwj3c3kj-1526x1000xd0b0b0",
+       "offer/1y8/1y8wv9exmz-1569x999xb0b0b0",
+       "offer/jxv/jxvcshx9xc-1534x1000xd0d0d0",
+       "offer/1w9/1w9qkryz79-1626x1000xb0b0b0",
+       "offer/r4s/r4sq3b6bwz-649x1000xd0d0d0",
+       "offer/kyz/kyzf68w1dn-1507x1000xd0d0b0",
+       "offer/eba/eba755r5ps-1475x1000xb0b090"
+      ]
+     },
+     "location": {
+      "address": "Draha, Telnice, okres Brno-venkov",
+      "addressUrl": "Draha,Telnice",
+      "locationPrecision": "STREET",
+      "latitude": 49.09986822469683,
+      "longitude": 16.718083183021076
+     }
+    },
+    {
+     "id": "24817375",
+     "url": "/pronajem/byt-3+1-u-humpolky-tisnov-okres-brno-venkov/24817375",
+     "category": "FLAT31",
+     "createdAt": "2026-12-04T09:54:13.446Z",
+     "reserved": false,
+     "isLocked": false,
+     "photosCount": 30,
+     "price": {
+      "type": "FIXED",
+      "total": 19900,
+      "canonical": 19900,
+      "currency": "CZK"
+     },
+     "area": {
+      "main": 69
+     },
+     "photos": {
+      "main": "offer/26s/26s6s47m32-1498x1000xb0b0b0",
+      "list": [
+       "offer/ra5/ra5nezzjnq-1498x1000xb0b0b0",
+       "offer/ptm/ptmcq3wb34-1498x1000xd0d0d0",
+       "offer/dqx/dqxpd8rt5h-1498x1000xd0d0d0",
+       "offer/3jd/3jdetq9ruu-1498x1000xd0d0d0",
+       "offer/cmf/cmf98ya94d-1498x1000xd0d0d0",
+       "offer/xss/xssyetdmug-1498x1000xd0d0d0",
+       "offer/sba/sbacwfux62-1498x1000x707070",
+       "offer/2wt/2wtfqzxyyv-1498x1000x909090",
+       "offer/bmg/bmg2zw47ym-1498x1000xd0d0d0",
+       "offer/wqa/wqam2z3ftt-1498x1000xd0d0d0",
+       "offer/y2b/y2bmsqk22s-1498x1000x909090",
+       "offer/sjd/sjd9xgj2s3-1498x1000xd0d0d0",
+       "offer/95r/95ranvchpr-1498x1000xd0d0d0",
+       "offer/mx7/mx7be7e2nj-1498x1000xd0d0d0",
+       "offer/t6s/t6sz1tw9ft-1498x1000xf0f0f0",
+       "offer/3a8/3a87hf8h3r-1498x1000x303010",
+       "offer/j3y/j3ypkmn3y6-1498x1000xf0f0f0",
+       "offer/9u5/9u5r97nze8-1498x1000xd0d0d0",
+       "offer/x1c/x1czvyrz1x-1498x1000xd0d0d0",
+       "offer/nhy/nhyezkvbyy-1498x1000xb0b0b0",
+       "offer/sz4/sz4rf9gtka-1498x1000xd0d0d0",
+       "offer/npt/npt4g8jz2h-1498x1000xb0b0b0",
+       "offer/bwr/bwr7wxr7wv-1498x1000xd0d0d0",
+       "offer/pm9/pm9ptcy828-1498x1000x707070",
+       "offer/wjz/wjzssdbqt9-1498x1000xb0b0b0",
+       "offer/dfy/dfy6huxkk7-1498x1000xd0d0d0",
+       "offer/a6m/a6md9ef5ee-1498x1000xf0f0f0",
+       "offer/tdv/tdv93e3qzd-1498x1000x707030",
+       "offer/8eq/8eq4mzvy2y-1498x1000x907050"
+      ]
+     },
+     "location": {
+      "address": "U Humpolky, Tišnov, okres Brno-venkov",
+      "addressUrl": "U_Humpolky,Tišnov",
+      "locationPrecision": "STREET",
+      "latitude": 49.344712,
+      "longitude": 16.424692
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "jsonrpc": "2.0",
+ "id": 3,
+ "result": {
+  "content": [
+   {
+    "type": "text",
+    "text": "No active listings for 'Brno'. Try one of: Brno Try one of: Brno. Or drop disposition/max_price and search the parent city."
+   }
+  ],
+  "isError": true
+ }
+}

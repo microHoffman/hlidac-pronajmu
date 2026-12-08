@@ -1,0 +1,859 @@
+{
+ "meta_description": "672 bytů v aktuální nabídce Byty k pronájmu Brno ✓ Parametry hledání: Byty, Brno ✓ Největší nabídka nemovitostí v Česku (108 715 inzerátů) s hledáním na mapě a filtrováním s desítkami parametrů ✓",
+ "meta_title": "Pronájem bytu Brno • Sreality.cz",
+ "pagination": {
+  "limit": 5,
+  "offset": 0,
+  "total": 672
+ },
+ "results": [
+  {
+   "advert_images": [
+    "//d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TkUyxE1RBIT5rab/5c96.jpeg",
+    "//d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TkUyxE1RdIT5rau/1b7c.jpeg",
+    "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkC4TclFLYmIT5rbJ/52c7.jpeg"
+   ],
+   "advert_images_all": [
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TkUyxE1RBIT5rab/5c96.jpeg",
+     "restb_room_type": 5,
+     "room_type_confidence": 0.9222403764724731
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TkUyxE1RdIT5rau/1b7c.jpeg",
+     "restb_room_type": 22,
+     "room_type_confidence": 0.9997381567955017
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkC4TclFLYmIT5rbJ/52c7.jpeg",
+     "restb_room_type": 5,
+     "room_type_confidence": 0.9999855756759644
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkDyuEmNMKKIT5rbm/e9cf.jpeg",
+     "restb_room_type": 6,
+     "room_type_confidence": 0.9998037219047546
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TCEwoKBdyFIT5rcU/5941.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TDrngKBfjNIT5rcw/a6ab.jpeg",
+     "restb_room_type": 5,
+     "room_type_confidence": 0.850501537322998
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkCfcGaFCJmIT5rdR/20c8.jpeg",
+     "restb_room_type": 6,
+     "room_type_confidence": 0.9998325109481812
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkBQkMFJ7NqIT5rdp/1d3e.jpeg",
+     "restb_room_type": 10,
+     "room_type_confidence": 0.9963244795799255
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TnJSEEzYOIT5reM/70f9.jpeg",
+     "restb_room_type": 28,
+     "room_type_confidence": 0.9438350796699524
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TDhsIbM7mqIT5rex/6435.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkbxLFFPgGIT5rfM/d30a.jpeg",
+     "restb_room_type": 5,
+     "room_type_confidence": 0.9999452829360962
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdk3whEOhTsIT5rf8/971f.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdk3RI9E0DxIT5rgY/e692.jpeg",
+     "restb_room_type": 10,
+     "room_type_confidence": 0.9269886016845703
+    }
+   ],
+   "advert_name": "Pronájem bytu 1+kk 43 m²",
+   "category_main_cb": {
+    "name": "Byty",
+    "value": 1
+   },
+   "category_sub_cb": {
+    "name": "1+kk",
+    "value": 2
+   },
+   "category_type_cb": {
+    "name": "Pronájem",
+    "value": 2
+   },
+   "discount_show": false,
+   "has_matterport_url": false,
+   "has_video": false,
+   "hash_id": 3752489036,
+   "locality": {
+    "city": "Brno",
+    "city_seo_name": "brno",
+    "citypart": "Zábrdovice",
+    "citypart_seo_name": "zabrdovice",
+    "country": "Česká republika",
+    "country_id": 112,
+    "country_seo_name": "ceska-republika",
+    "district": "Brno-město",
+    "district_id": 72,
+    "district_seo_name": "brno-mesto",
+    "entity_type": "address",
+    "geohash": "u2ezfhw2dj",
+    "gps_lat": 49.1996388883815,
+    "gps_lon": 16.6200073575448,
+    "housenumber": null,
+    "inaccuracy_type": "street",
+    "municipality": null,
+    "municipality_id": 5740,
+    "municipality_seo_name": null,
+    "quarter": "Brno-sever",
+    "quarter_id": 14,
+    "quarter_seo_name": "brno-sever",
+    "region": "Jihomoravský kraj",
+    "region_id": 14,
+    "region_seo_name": "jihomoravsky-kraj",
+    "street": "Bratislavská",
+    "street_id": 79013,
+    "street_seo_name": "bratislavska",
+    "streetnumber": null,
+    "ward": null,
+    "ward_id": 14985,
+    "ward_seo_name": null
+   },
+   "poi_atm_distance": 166,
+   "poi_bus_public_transport_distance": 522,
+   "poi_kindergarten_distance": 320,
+   "poi_medic_distance": 387,
+   "poi_metro_distance": 100000,
+   "poi_parcel_locker_distance": 63,
+   "poi_playground_distance": 277,
+   "poi_post_office_distance": 1062,
+   "poi_restaurant_distance": 297,
+   "poi_school_distance": 198,
+   "poi_shop_distance": 245,
+   "poi_small_shop_distance": 143,
+   "poi_train_distance": 929,
+   "poi_vet_distance": 846,
+   "premise": {
+    "city_seo_name": "brno",
+    "quarter_seo_name": "brno-stred",
+    "seo_name": "stoix",
+    "ward_seo_name": "trnita"
+   },
+   "premise_id": 76294,
+   "premise_logo": "https://d48-a.sdn.cz/d_48/c_img_oe_A/nO1Ur3YPjBNlDMFftEtJcZE/7ba1.png",
+   "price": 17500.0,
+   "price_currency_cb": {
+    "name": "Kč",
+    "value": 1
+   },
+   "price_czk": 17500.0,
+   "price_czk_m2": 407,
+   "price_summary": 17500.0,
+   "price_summary_czk": 17500.0,
+   "price_summary_unit_cb": {
+    "name": "za měsíc",
+    "value": 2
+   },
+   "price_unit_cb": {
+    "name": "za měsíc",
+    "value": 2
+   },
+   "user_id": 319105
+  },
+  {
+   "advert_images": [
+    "//d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86TDzG4UDc2cIRk4pA/eb03.jpeg",
+    "//d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86TDhsIbJJXDIRk4pn/50ce.jpeg",
+    "//d18-a.sdn.cz/d_18/c_img_qH_A/kb4JgeTdkDyuEmJrBqIRk4qX/7a47.jpeg"
+   ],
+   "advert_images_all": [
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86TDzG4UDc2cIRk4pA/eb03.jpeg",
+     "restb_room_type": 4,
+     "room_type_confidence": 0.9690111875534058
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86TDhsIbJJXDIRk4pn/50ce.jpeg",
+     "restb_room_type": 17,
+     "room_type_confidence": 0.9516744613647461
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/kb4JgeTdkDyuEmJrBqIRk4qX/7a47.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86Tw5RPJk8mIRk4qy/7b11.jpeg",
+     "restb_room_type": 22,
+     "room_type_confidence": 0.9682444930076599
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/kb4JgeTdk3whEKJHeIRk4rb/4d30.jpeg",
+     "restb_room_type": 14,
+     "room_type_confidence": 0.943150520324707
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86TDzG4UDc2cIRk4sd/dc72.jpeg",
+     "restb_room_type": 4,
+     "room_type_confidence": 0.9523841738700867
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86TkUyxDbEXIRk4tB/6bf9.jpeg",
+     "restb_room_type": 6,
+     "room_type_confidence": 0.9485347270965576
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86TBgJSgDjpRIRk4ts/8090.jpeg",
+     "restb_room_type": 7,
+     "room_type_confidence": 0.8959130048751831
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86TBctrNJfvyIRk4uU/c106.jpeg",
+     "restb_room_type": 6,
+     "room_type_confidence": 0.8935080170631409
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86TkUyxDaQRIRk4vB/6d4a.jpeg",
+     "restb_room_type": 5,
+     "room_type_confidence": 0.8728590607643127
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86Tw5RPJk9AIRk4vp/791b.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/kb4JgeTdkBcInfDl6EIRk4wZ/998b.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/kb4JgeTdkbxLFDt83IRk4xR/373d.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/kb4JgeTdkBQkMFGEOjIRk4x0/0c7e.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/kb4JgeTdkC4TclDxNbIRk4ya/5ac7.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86TBSHZcDiloIRk4zF/c4e6.jpeg",
+     "restb_room_type": 4,
+     "room_type_confidence": 0.8776792287826538
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86Tw5RPJk8mIRk4zx/227a.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/kb4JgeTdkC4TclDxNPIRk40Y/682d.jpeg",
+     "restb_room_type": 8,
+     "room_type_confidence": 0.912700355052948
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_A/nQO0xPd86TDzG4UDc2UIRk41K/86c7.jpeg",
+     "restb_room_type": 10,
+     "room_type_confidence": 0.944585382938385
+    }
+   ],
+   "advert_name": "Pronájem bytu 1+kk 24 m²",
+   "category_main_cb": {
+    "name": "Byty",
+    "value": 1
+   },
+   "category_sub_cb": {
+    "name": "1+kk",
+    "value": 2
+   },
+   "category_type_cb": {
+    "name": "Pronájem",
+    "value": 2
+   },
+   "discount_show": false,
+   "has_matterport_url": false,
+   "has_video": false,
+   "hash_id": 1242832972,
+   "locality": {
+    "city": "Brno",
+    "city_seo_name": "brno",
+    "citypart": "Trnitá",
+    "citypart_seo_name": "trnita",
+    "country": "Česká republika",
+    "country_id": 112,
+    "country_seo_name": "ceska-republika",
+    "district": "Brno-město",
+    "district_id": 72,
+    "district_seo_name": "brno-mesto",
+    "entity_type": "address",
+    "geohash": "u2ezf3b8d1",
+    "gps_lat": 49.1845131,
+    "gps_lon": 16.6230957,
+    "housenumber": "519",
+    "inaccuracy_type": "gps",
+    "municipality": null,
+    "municipality_id": 5740,
+    "municipality_seo_name": null,
+    "quarter": "Brno-jih",
+    "quarter_id": 17,
+    "quarter_seo_name": "brno-jih",
+    "region": "Jihomoravský kraj",
+    "region_id": 14,
+    "region_seo_name": "jihomoravsky-kraj",
+    "street": "Dornych",
+    "street_id": 79126,
+    "street_seo_name": "dornych",
+    "streetnumber": "47e",
+    "ward": null,
+    "ward_id": 14984,
+    "ward_seo_name": null
+   },
+   "poi_atm_distance": 380,
+   "poi_bus_public_transport_distance": 271,
+   "poi_kindergarten_distance": 579,
+   "poi_medic_distance": 609,
+   "poi_metro_distance": 100000,
+   "poi_parcel_locker_distance": 141,
+   "poi_playground_distance": 427,
+   "poi_post_office_distance": 598,
+   "poi_restaurant_distance": 215,
+   "poi_school_distance": 534,
+   "poi_shop_distance": 714,
+   "poi_small_shop_distance": 683,
+   "poi_train_distance": 532,
+   "poi_vet_distance": 434,
+   "premise": {
+    "city_seo_name": "brno",
+    "quarter_seo_name": "brno-stred",
+    "seo_name": "bravis-reality-s-r-o",
+    "ward_seo_name": "styrice"
+   },
+   "premise_id": 2291,
+   "premise_logo": "https://d48-a.sdn.cz/d_48/c_img_oY_A/kBkJRwehYDi8gR7CDCl4JF/d1e2.png",
+   "price": 17490.0,
+   "price_currency_cb": {
+    "name": "Kč",
+    "value": 1
+   },
+   "price_czk": 17490.0,
+   "price_czk_m2": 729,
+   "price_summary": 17490.0,
+   "price_summary_czk": 17490.0,
+   "price_summary_unit_cb": {
+    "name": "za měsíc",
+    "value": 2
+   },
+   "price_unit_cb": {
+    "name": "za měsíc",
+    "value": 2
+   },
+   "user_id": 311090
+  },
+  {
+   "advert_images": [
+    "//d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapBZlqzefIiFhQ5/0d5b.jpeg",
+    "//d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkBvRVLGQIiFhRs/1fcd.jpeg",
+    "//d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XC1eTiDmnIiFhSY/6697.jpeg"
+   ],
+   "advert_images_all": [
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapBZlqzefIiFhQ5/0d5b.jpeg",
+     "restb_room_type": 4,
+     "room_type_confidence": 0.9975426197052002
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkBvRVLGQIiFhRs/1fcd.jpeg",
+     "restb_room_type": 1,
+     "room_type_confidence": 0.9982147216796875
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XC1eTiDmnIiFhSY/6697.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XC1eTiDcDIiFhTL/15aa.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XCEr2aDiZIiFhT8/175f.jpeg",
+     "restb_room_type": 6,
+     "room_type_confidence": 0.998731791973114
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkC3TSsGMIiFhUq/e41c.jpeg",
+     "restb_room_type": 6,
+     "room_type_confidence": 0.9069497585296631
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkD9XNhGQIiFhW2/6dbd.jpeg",
+     "restb_room_type": 10,
+     "room_type_confidence": 0.9348048567771912
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkC3TSsGNIiFhZX/0f3a.jpeg",
+     "restb_room_type": 28,
+     "room_type_confidence": 0.9992151260375977
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapQVacjpIiFha7/5456.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCFb0NLDIiFhbj/8153.jpeg",
+     "restb_room_type": 16,
+     "room_type_confidence": 0.943583071231842
+    }
+   ],
+   "advert_name": "Pronájem bytu 2+1 52 m²",
+   "category_main_cb": {
+    "name": "Byty",
+    "value": 1
+   },
+   "category_sub_cb": {
+    "name": "2+1",
+    "value": 5
+   },
+   "category_type_cb": {
+    "name": "Pronájem",
+    "value": 2
+   },
+   "discount_show": false,
+   "has_matterport_url": false,
+   "has_video": false,
+   "hash_id": 3368837196,
+   "locality": {
+    "city": "Brno",
+    "city_seo_name": "brno",
+    "citypart": "Černovice",
+    "citypart_seo_name": "cernovice",
+    "country": "Česká republika",
+    "country_id": 112,
+    "country_seo_name": "ceska-republika",
+    "district": "Brno-město",
+    "district_id": 72,
+    "district_seo_name": "brno-mesto",
+    "entity_type": "address",
+    "geohash": "u2ezfdp835",
+    "gps_lat": 49.1858527526456,
+    "gps_lon": 16.6436498750807,
+    "housenumber": null,
+    "inaccuracy_type": "street",
+    "municipality": null,
+    "municipality_id": 5740,
+    "municipality_seo_name": null,
+    "quarter": "Brno-Černovice",
+    "quarter_id": 16,
+    "quarter_seo_name": "brno-cernovice",
+    "region": "Jihomoravský kraj",
+    "region_id": 14,
+    "region_seo_name": "jihomoravsky-kraj",
+    "street": "Kneslova",
+    "street_id": 79415,
+    "street_seo_name": "kneslova",
+    "streetnumber": null,
+    "ward": null,
+    "ward_id": 14646,
+    "ward_seo_name": null
+   },
+   "poi_atm_distance": 100000,
+   "poi_bus_public_transport_distance": 100000,
+   "poi_kindergarten_distance": 100000,
+   "poi_medic_distance": 100000,
+   "poi_metro_distance": 100000,
+   "poi_parcel_locker_distance": 100000,
+   "poi_playground_distance": 100000,
+   "poi_post_office_distance": 100000,
+   "poi_restaurant_distance": 100000,
+   "poi_school_distance": 100000,
+   "poi_shop_distance": 100000,
+   "poi_small_shop_distance": 100000,
+   "poi_train_distance": 100000,
+   "poi_vet_distance": 100000,
+   "premise": {
+    "city_seo_name": "brno",
+    "quarter_seo_name": "brno-bystrc",
+    "seo_name": "century-21-all-inclusive",
+    "ward_seo_name": "bystrc"
+   },
+   "premise_id": 8285,
+   "premise_logo": "https://d48-a.sdn.cz/d_48/c_img_oY_A/kb9Yg2GWeBsG3YejCwnAlq/75ee.png",
+   "price": 22000.0,
+   "price_currency_cb": {
+    "name": "Kč",
+    "value": 1
+   },
+   "price_czk": 22000.0,
+   "price_czk_m2": 423,
+   "price_summary": 22000.0,
+   "price_summary_czk": 22000.0,
+   "price_summary_unit_cb": {
+    "name": "za měsíc",
+    "value": 2
+   },
+   "price_unit_cb": {
+    "name": "za měsíc",
+    "value": 2
+   },
+   "user_id": 308909
+  },
+  {
+   "advert_images": [
+    "//d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XBJJGeMuzIjwhWw/0857.jpeg",
+    "//d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XBXPVcJ4bIjwhXS/721c.jpeg",
+    "//d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9Xv5GINbeIjwhX4/979c.jpeg"
+   ],
+   "advert_images_all": [
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XBJJGeMuzIjwhWw/0857.jpeg",
+     "restb_room_type": 5,
+     "room_type_confidence": 0.957609236240387
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XBXPVcJ4bIjwhXS/721c.jpeg",
+     "restb_room_type": 15,
+     "room_type_confidence": 0.936600387096405
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9Xv5GINbeIjwhX4/979c.jpeg",
+     "restb_room_type": 28,
+     "room_type_confidence": 0.9210062623023987
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9Xv5GINbeIjwhYc/4568.jpeg",
+     "restb_room_type": 5,
+     "room_type_confidence": 0.9524636268615723
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkDnKFtNkKIjwhY2/49ec.jpeg",
+     "restb_room_type": 5,
+     "room_type_confidence": 0.9637918472290039
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XCEr2aNh2IjwhZV/b5ea.jpeg",
+     "restb_room_type": 15,
+     "room_type_confidence": 0.929476261138916
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9X4WaKPPuIjwhZ5/0130.jpeg",
+     "restb_room_type": 15,
+     "room_type_confidence": 0.9195445775985718
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkDnKFtNaSIjwhaY/d9c4.jpeg",
+     "restb_room_type": 6,
+     "room_type_confidence": 0.9475618600845337
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCeXV2LwaIjwha7/1a43.jpeg",
+     "restb_room_type": 6,
+     "room_type_confidence": 0.956559956073761
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkD9XNhK55IjwhbZ/16d2.jpeg",
+     "restb_room_type": 6,
+     "room_type_confidence": 0.9667642116546631
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkBvRVLKUyIjwhbw/44a2.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkP4pDLU7Ijwhcb/2ecd.jpeg",
+     "restb_room_type": 28,
+     "room_type_confidence": 0.9654733538627625
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCLGEXJPHIjwhdF/35cb.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapDnGE9I11Ijwhdp/2e5d.jpeg",
+     "restb_room_type": 28,
+     "room_type_confidence": 0.9559348821640015
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XBXPVcKMFIjwheT/6a18.jpeg",
+     "restb_room_type": 17,
+     "room_type_confidence": 0.9795852899551392
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkB3Uh3NJjIjwhe5/fd7c.jpeg",
+     "restb_room_type": 28,
+     "room_type_confidence": 0.9115519523620605
+    }
+   ],
+   "advert_name": "Pronájem bytu 1+1 40 m²",
+   "category_main_cb": {
+    "name": "Byty",
+    "value": 1
+   },
+   "category_sub_cb": {
+    "name": "1+1",
+    "value": 3
+   },
+   "category_type_cb": {
+    "name": "Pronájem",
+    "value": 2
+   },
+   "discount_show": false,
+   "has_matterport_url": false,
+   "has_video": false,
+   "hash_id": 1562533964,
+   "locality": {
+    "city": "Brno",
+    "city_seo_name": "brno",
+    "citypart": "Zábrdovice",
+    "citypart_seo_name": "zabrdovice",
+    "country": "Česká republika",
+    "country_id": 112,
+    "country_seo_name": "ceska-republika",
+    "district": "Brno-město",
+    "district_id": 72,
+    "district_seo_name": "brno-mesto",
+    "entity_type": "address",
+    "geohash": "u2ezfkmd3t",
+    "gps_lat": 49.1985659571469,
+    "gps_lon": 16.629933504184,
+    "housenumber": null,
+    "inaccuracy_type": "street",
+    "municipality": null,
+    "municipality_id": 5740,
+    "municipality_seo_name": null,
+    "quarter": "Brno-Židenice",
+    "quarter_id": 15,
+    "quarter_seo_name": "brno-zidenice",
+    "region": "Jihomoravský kraj",
+    "region_id": 14,
+    "region_seo_name": "jihomoravsky-kraj",
+    "street": "Pastrnkova",
+    "street_id": 79782,
+    "street_seo_name": "pastrnkova",
+    "streetnumber": null,
+    "ward": null,
+    "ward_id": 14985,
+    "ward_seo_name": null
+   },
+   "poi_atm_distance": 264,
+   "poi_bus_public_transport_distance": 172,
+   "poi_kindergarten_distance": 393,
+   "poi_medic_distance": 434,
+   "poi_metro_distance": 100000,
+   "poi_parcel_locker_distance": 235,
+   "poi_playground_distance": 610,
+   "poi_post_office_distance": 898,
+   "poi_restaurant_distance": 184,
+   "poi_school_distance": 292,
+   "poi_shop_distance": 277,
+   "poi_small_shop_distance": 335,
+   "poi_train_distance": 842,
+   "poi_vet_distance": 882,
+   "premise": {
+    "city_seo_name": "brno",
+    "quarter_seo_name": "brno-stred",
+    "seo_name": "bydli-v-novem",
+    "ward_seo_name": "styrice"
+   },
+   "premise_id": 62872,
+   "premise_logo": "",
+   "price": 16000.0,
+   "price_currency_cb": {
+    "name": "Kč",
+    "value": 1
+   },
+   "price_czk": 16000.0,
+   "price_czk_m2": 400,
+   "price_summary": 16000.0,
+   "price_summary_czk": 16000.0,
+   "price_summary_unit_cb": {
+    "name": "za měsíc",
+    "value": 2
+   },
+   "price_unit_cb": {
+    "name": "za měsíc",
+    "value": 2
+   },
+   "user_id": 290675
+  },
+  {
+   "advert_images": [
+    "//d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8BEqULBTOxIfuzEI/52af.jpeg",
+    "//d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8ClOypBZLYIfuzEz/cf28.jpeg",
+    "//d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrCswbMBCtAIfuzFZ/d22b.jpeg"
+   ],
+   "advert_images_all": [
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8BEqULBTOxIfuzEI/52af.jpeg",
+     "restb_room_type": 5,
+     "room_type_confidence": 0.9999797344207764
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8ClOypBZLYIfuzEz/cf28.jpeg",
+     "restb_room_type": 5,
+     "room_type_confidence": 0.9665756821632385
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrCswbMBCtAIfuzFZ/d22b.jpeg",
+     "restb_room_type": 5,
+     "room_type_confidence": 0.8609021306037903
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrDgKF218VIfuzGC/647a.jpeg",
+     "restb_room_type": 15,
+     "room_type_confidence": 0.9988436698913574
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrDo0pqBQ9LIfuzGq/d823.jpeg",
+     "restb_room_type": 6,
+     "room_type_confidence": 0.9996963739395142
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8ClOypBZoqIfuzHP/8a0c.jpeg",
+     "restb_room_type": 6,
+     "room_type_confidence": 0.9995286464691162
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8BboYFBPPHIfuzH3/6219.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrBH1sbBJeVIfuzIj/b6c9.jpeg",
+     "restb_room_type": 0,
+     "room_type_confidence": 0.699999988079071
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8CJY3HBcwGIfuzJX/d326.jpeg",
+     "restb_room_type": 17,
+     "room_type_confidence": 0.8053202033042908
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_D/nPx0D3Tir8CYNsrBWpOIfuzKQ/79ac.jpeg",
+     "restb_room_type": 28,
+     "room_type_confidence": 0.9444250464439392
+    },
+    {
+     "advert_image_sdn_url": "//d18-a.sdn.cz/d_18/c_img_qH_D/kPXU1fy4LrDgKF218ZIfuzK6/26af.jpeg",
+     "restb_room_type": 28,
+     "room_type_confidence": 0.9440456032752991
+    }
+   ],
+   "advert_name": "Pronájem bytu 1+kk 28 m²",
+   "category_main_cb": {
+    "name": "Byty",
+    "value": 1
+   },
+   "category_sub_cb": {
+    "name": "1+kk",
+    "value": 2
+   },
+   "category_type_cb": {
+    "name": "Pronájem",
+    "value": 2
+   },
+   "discount_show": false,
+   "has_matterport_url": false,
+   "has_video": false,
+   "hash_id": 1544908876,
+   "locality": {
+    "city": "Brno",
+    "city_seo_name": "brno",
+    "citypart": "Černovice",
+    "citypart_seo_name": "cernovice",
+    "country": "Česká republika",
+    "country_id": 112,
+    "country_seo_name": "ceska-republika",
+    "district": "Brno-město",
+    "district_id": 72,
+    "district_seo_name": "brno-mesto",
+    "entity_type": "address",
+    "geohash": "u2ezf8hz6v",
+    "gps_lat": 49.1760796006326,
+    "gps_lon": 16.6399466583077,
+    "housenumber": null,
+    "inaccuracy_type": "street",
+    "municipality": null,
+    "municipality_id": 5740,
+    "municipality_seo_name": null,
+    "quarter": "Brno-Černovice",
+    "quarter_id": 16,
+    "quarter_seo_name": "brno-cernovice",
+    "region": "Jihomoravský kraj",
+    "region_id": 14,
+    "region_seo_name": "jihomoravsky-kraj",
+    "street": "Faměrovo náměstí",
+    "street_id": 153596,
+    "street_seo_name": "famerovo-namesti",
+    "streetnumber": null,
+    "ward": null,
+    "ward_id": 14646,
+    "ward_seo_name": null
+   },
+   "poi_atm_distance": 942,
+   "poi_bus_public_transport_distance": 198,
+   "poi_kindergarten_distance": 862,
+   "poi_medic_distance": 981,
+   "poi_metro_distance": 100000,
+   "poi_parcel_locker_distance": 253,
+   "poi_playground_distance": 192,
+   "poi_post_office_distance": 1254,
+   "poi_restaurant_distance": 66,
+   "poi_school_distance": 857,
+   "poi_shop_distance": 1557,
+   "poi_small_shop_distance": 250,
+   "poi_train_distance": 1495,
+   "poi_vet_distance": 1167,
+   "premise": {
+    "city_seo_name": "trebic",
+    "quarter_seo_name": "",
+    "seo_name": "stelar-reality",
+    "ward_seo_name": "jejkov"
+   },
+   "premise_id": 74318,
+   "premise_logo": "",
+   "price": 16000.0,
+   "price_currency_cb": {
+    "name": "Kč",
+    "value": 1
+   },
+   "price_czk": 16000.0,
+   "price_czk_m2": 571,
+   "price_summary": 16000.0,
+   "price_summary_czk": 16000.0,
+   "price_summary_unit_cb": {
+    "name": "za měsíc",
+    "value": 2
+   },
+   "price_unit_cb": {
+    "name": "za měsíc",
+    "value": 2
+   },
+   "user_id": 309825
+  }
+ ],
+ "search_title": "Byty k pronájmu Brno",
+ "status_code": 200,
+ "status_message": "OK"
+}

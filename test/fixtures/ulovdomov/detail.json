@@ -1,0 +1,371 @@
+{
+ "success": true,
+ "data": {
+  "id": 5689360,
+  "offerTypeId": "rent",
+  "title": "Pronájem bytu 2+kk 35 m2",
+  "description": "V zastoupení majitele nabízíme k pronájmu příjemný byt o dispozici 2+kk a výměře cca 35 m², situovaný v 1NP cihlového nájemního domu na ulici Štefánikova 76 v Brně.\nByt se nachází v žádané lokalitě s výbornou dostupností ke všem běžným službám, obchodům, restauracím i veřejné dopravě. Veškerá občanská vybavenost je v pohodlné docházkové vzdálenosti přibližně do 5 minut.\nByt prošel kompletní rekonstrukcí a pronajímá se jako nevybavený.\nZ prostorné předsíně je vstup do obytné kuchyně, která je vybavena kuchyňskou linkou a plynovým sporákem. Dále je z předsíně přístupný další samostatný pokoj situovaný do klidného vnitrobloku. Pokoj má renovované parkety, které bytu dodávají příjemný charakter.\nSoučástí bytu je koupelna s vanou, skříňkou s umyvadlem a přípravou na pračku. WC je samostatné.\nVytápění je řešeno plynovým podokenním topidlem (vafky). Ohřev teplé vody je řešen elektrickým bojlerem umístěným v koupelně.\nMěsíční nájemné činí 16.900 Kč.\nZáloha na služby je 900 Kč / 1 osoba / měsíc, každá další osoba + 500 Kč.\nV zálohách jsou zahrnuty náklady na studenou vodu, osvětlení společných prostor, úklid a správu domu.\nSpotřebu elektrické energie a plynu si nájemce hradí samostatně na základě vlastní smlouvy s dodavatelem.\nByt je volný ihned.\ntrvalé bydliště, rezidentní parkování,\ninfo a prohlídka na: agency@example.com  nebo 777 80 5959",
+  "street": {
+   "id": 6535,
+   "name": "Štefánikova"
+  },
+  "village": {
+   "id": 347,
+   "name": "Brno"
+  },
+  "villagePart": {
+   "id": 826,
+   "name": "Veveří"
+  },
+  "district": {
+   "id": 10,
+   "name": "Brno-město"
+  },
+  "region": {
+   "id": 3,
+   "name": "Jihomoravský kraj"
+  },
+  "geoCoordinates": {
+   "lat": 49.21687,
+   "lng": 16.5993
+  },
+  "dispositionId": 4,
+  "seo": "pronajem-brno-veveri-stefanikova-2-kk",
+  "nearby": [
+   {
+    "name": "BILLA Brno, Srbská",
+    "type": "mall",
+    "value": "17 offer.parameter.minute.minutes.title (offer.transport.onFoot.title)"
+   },
+   {
+    "name": "Lidl Brno-Královo Pole",
+    "type": "mall",
+    "value": "17 offer.parameter.minute.minutes.title (offer.transport.onFoot.title)"
+   },
+   {
+    "name": "uzel MHD Česká (Joštova)",
+    "type": "travelPoint",
+    "value": "10 offer.parameter.minute.minutes.title (offer.transport.publicTransport.title)"
+   },
+   {
+    "name": "uzel MHD Hlavní nádraží",
+    "type": "travelPoint",
+    "value": "13 offer.parameter.minute.minutes.title (offer.transport.publicTransport.title)"
+   }
+  ],
+  "priceMedian": {
+   "value": 17500,
+   "currency": "CZK"
+  },
+  "rentalPrice": {
+   "value": 16900,
+   "currency": "CZK"
+  },
+  "monthlyFeePrice": null,
+  "depositPrice": null,
+  "priceUnit": "perMonth",
+  "isNoCommission": false,
+  "priceNote": null,
+  "absoluteUrl": "https://www.ulovdomov.cz/inzerat/pronajem-brno-veveri-stefanikova-2-kk/5689360",
+  "publishedAt": "2026-12-01T17:56:22",
+  "adminUrl": "https://www.ulovdomov.cz/xadmin/offer/detail/5689360",
+  "status": "ACTIVE",
+  "owner": {
+   "id": 1517007,
+   "type": "Petra Testová",
+   "firstName": "Petra",
+   "surname": "Testová",
+   "photo": null,
+   "phone": "+420 608 111 222",
+   "email": "agent@example.com",
+   "isIn": false
+  },
+  "showScamWarning": false,
+  "isLocked": false,
+  "isContacted": false,
+  "photos": [
+   {
+    "id": 24364138,
+    "path": "https://photo.ulovdomov.cz/8d/dHum3hjKF924364138",
+    "alt": "Pronájem bytu 2+kk 35 m2"
+   },
+   {
+    "id": 24364139,
+    "path": "https://photo.ulovdomov.cz/9z/zcNAMRUEXW24364139",
+    "alt": "Pronájem bytu 2+kk 35 m2"
+   },
+   {
+    "id": 24364140,
+    "path": "https://photo.ulovdomov.cz/0i/iJnGVaw4J124364140",
+    "alt": "Pronájem bytu 2+kk 35 m2"
+   },
+   {
+    "id": 24364141,
+    "path": "https://photo.ulovdomov.cz/1k/kHEXn02nfm24364141",
+    "alt": "Pronájem bytu 2+kk 35 m2"
+   },
+   {
+    "id": 24364142,
+    "path": "https://photo.ulovdomov.cz/2v/v7nn0aDaWi24364142",
+    "alt": "Pronájem bytu 2+kk 35 m2"
+   },
+   {
+    "id": 24364143,
+    "path": "https://photo.ulovdomov.cz/3k/KmE7zcxifQ24364143",
+    "alt": "Pronájem bytu 2+kk 35 m2"
+   },
+   {
+    "id": 24364144,
+    "path": "https://photo.ulovdomov.cz/4r/RGL2zhIebM24364144",
+    "alt": "Pronájem bytu 2+kk 35 m2"
+   },
+   {
+    "id": 24364145,
+    "path": "https://photo.ulovdomov.cz/5v/V6jLA2tMZF24364145",
+    "alt": "Pronájem bytu 2+kk 35 m2"
+   },
+   {
+    "id": 24364146,
+    "path": "https://photo.ulovdomov.cz/6j/JK2xLHgU2c24364146",
+    "alt": "Pronájem bytu 2+kk 35 m2"
+   }
+  ],
+  "matterportUrl": null,
+  "priceParameters": [],
+  "parameters": {
+   "offerFunction": {
+    "title": "Typ nabídky",
+    "options": [
+     {
+      "title": "pronájem",
+      "id": "rent"
+     }
+    ]
+   },
+   "propertyType": {
+    "title": "Typ nemovitosti",
+    "options": [
+     {
+      "title": "byt",
+      "id": "flat"
+     }
+    ]
+   },
+   "roomCount": {
+    "title": "Počet pokojů",
+    "seo": "poet-pokoj",
+    "options": [
+     {
+      "title": "2 pokoje",
+      "seo": "2-pokoje",
+      "id": "twoRooms"
+     }
+    ]
+   },
+   "disposition": {
+    "title": "Dispozice",
+    "seo": "dispozice",
+    "options": [
+     {
+      "title": "2+kk",
+      "seo": "2kk",
+      "id": "twoPlusKk"
+     }
+    ]
+   },
+   "houseType": null,
+   "balcony": {
+    "title": "Balkon",
+    "seo": "balkon",
+    "value": "Ne"
+   },
+   "pool": {
+    "title": "Bazén",
+    "seo": "bazn",
+    "value": "Ne"
+   },
+   "buildingCondition": {
+    "title": "Stav objektu",
+    "seo": "stav-objektu",
+    "options": [
+     {
+      "title": "velmi dobrý",
+      "seo": "velmi-dobr",
+      "id": "veryGood"
+     }
+    ]
+   },
+   "buildingType": null,
+   "cellar": {
+    "title": "Sklep",
+    "seo": "sklep",
+    "value": "Ne"
+   },
+   "estateArea": {
+    "title": "Plocha pozemku",
+    "seo": "plocha-pozemku",
+    "value": "0 m2"
+   },
+   "floorNumber": {
+    "title": "Patro",
+    "seo": "patro",
+    "value": 1
+   },
+   "garage": {
+    "title": "Garáž",
+    "seo": "gar",
+    "value": "Ne"
+   },
+   "loggia": {
+    "title": "Lodžie",
+    "seo": "lodie",
+    "value": "Ne"
+   },
+   "objectType": {
+    "title": "Typ budovy",
+    "seo": "typ-budovy",
+    "options": [
+     {
+      "title": "samostatný",
+      "seo": "samostatn",
+      "id": "detached"
+     }
+    ]
+   },
+   "ownership": {
+    "title": "Vlastnictví",
+    "seo": "vlastnictv",
+    "options": [
+     {
+      "title": "osobní",
+      "seo": "osobn",
+      "id": "personal"
+     }
+    ]
+   },
+   "parkingLots": {
+    "title": "Parkování",
+    "seo": "parkovn",
+    "value": "Ne"
+   },
+   "terrace": {
+    "title": "Terasa",
+    "seo": "terasa",
+    "value": "Ne"
+   },
+   "usableArea": {
+    "title": "Užitná plocha",
+    "seo": "uitn-plocha",
+    "value": "35 m2"
+   },
+   "acceptanceYear": null,
+   "lowEnergy": null,
+   "priceNegotiation": {
+    "title": "Cena k jednání",
+    "seo": "cena-k-jednn",
+    "value": "Ne"
+   },
+   "energyEfficiencyRating": null,
+   "finishDate": null,
+   "firstTourDate": null,
+   "firstTourDateTo": null,
+   "flatType": {
+    "title": "Typ bytu",
+    "seo": "typ-bytu",
+    "options": [
+     {
+      "title": "offer.parameter.flatType.singleLevel.title",
+      "seo": "offerparameterflattypesingleleveltitle",
+      "id": "singleLevel"
+     }
+    ]
+   },
+   "floorArea": {
+    "title": "Podlahová plocha",
+    "seo": "podlahov-plocha",
+    "value": "35 m2"
+   },
+   "floors": {
+    "title": "Počet podlaží",
+    "seo": "poet-podla",
+    "value": 6
+   },
+   "furnished": {
+    "title": "Vybavení",
+    "seo": "vybaven",
+    "options": [
+     {
+      "title": "nevybavené",
+      "seo": "nevybaven",
+      "id": "no"
+     }
+    ]
+   },
+   "loft": null,
+   "gas": null,
+   "gully": null,
+   "heating": {
+    "title": "Vytápění",
+    "options": [
+     {
+      "title": "lokální plynové",
+      "id": "localGas"
+     }
+    ]
+   },
+   "objectAge": null,
+   "material": {
+    "title": "Stavba",
+    "seo": "stavba",
+    "options": [
+     {
+      "title": "cihlová",
+      "seo": "cihlov",
+      "id": "brick"
+     }
+    ]
+   },
+   "objectLocation": null,
+   "personal": null,
+   "protection": null,
+   "readyDate": {
+    "title": "Datum nastěhování",
+    "value": "15.11.2026"
+   },
+   "reconstructionYear": null,
+   "roadType": null,
+   "surroundingType": {
+    "title": "Typ okolí",
+    "options": [
+     {
+      "title": "obchodní a obytná",
+      "id": "businessResidential"
+     }
+    ]
+   },
+   "telecommunication": null,
+   "transport": null,
+   "water": {
+    "title": "Vodní zdroj",
+    "options": [
+     {
+      "title": "vodovod",
+      "id": "districtWaterSupply"
+     }
+    ]
+   },
+   "lift": {
+    "title": "Výtah",
+    "value": "ano"
+   },
+   "wheelchairAccessible": {
+    "title": "Bezbarierový přístup",
+    "value": "ne"
+   },
+   "gardenArea": {
+    "title": "Plocha pozemku",
+    "value": "0 m2"
+   }
+  }
+ }
+}

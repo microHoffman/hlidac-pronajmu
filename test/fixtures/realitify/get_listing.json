@@ -1,0 +1,42 @@
+{
+ "jsonrpc": "2.0",
+ "id": 4,
+ "result": {
+  "content": [
+   {
+    "type": "text",
+    "text": "{\"id\":3816855,\"listing_key\":\"url:sreality.cz/detail/pronajem/byt/2+kk/brno-zebetin-senticka/3134349388\",\"title\":\"Pronájem bytu 2+kk 49 m2\",\"price_czk\":20500,\"price_label\":\"20 500 Kč/měsíc\",\"price_per_m2\":418.37,\"price_per_m2_czk\":418.37,\"price_vs_locality_pct\":null,\"disposition\":\"2+kk\",\"area_m2\":49,\"locality\":\"Sentická, Brno\",\"floor\":null,\"first_seen\":\"2026-12-07T09:52:33.668659+00:00\",\"portal\":\"Sreality · UlovDomov\",\"image_url\":\"https://photo.ulovdomov.cz/3q/qP4qfX8U2O24389613\",\"offer\":\"pronajem\",\"source_url\":\"https://www.sreality.cz/detail/pronajem/byt/2+kk/brno-zebetin-senticka/3134349388\",\"realitify_url\":\"https://realitify.cz/nabidka?listing_key=url:sreality.cz/detail/pronajem/byt/2+kk/brno-zebetin-senticka/3134349388\",\"description\":\"Najděte bydlení bezkontaktně díky virtuální prohlídce a elektronickým podpisům..\\n\\nZavázali jsme se, že budeme z pronajímání dělat bezstarostnou záležitost, a svému slibu chceme dostát i v této nelehké situaci. Proto vám nyní nabízíme možnost najít bydlení bezpečně a bezkontaktně – virtuální prohlídku si rezervujete online, bytem vás provedeme prostřednictvím videohovoru a potřebné dokumenty podepíšeme elektronicky. S jakýmkoliv dotazem vám pomůže naše posílené oddělení klientské podpory.\\n\\n-------------------------------------------------------------------\\n\\nProhlídky\\nPro registraci na prohlídk…\",\"data_as_of\":\"2026-12-07T10:32:12.141943+00:00\",\"units\":{\"currency\":\"CZK\",\"area\":\"m2\",\"price_per_area\":\"CZK/m2\"},\"source\":\"Realitify catalog\",\"realitify_tip\":\"Realitify paid plans send alerts when a new listing matches your filters (Start 149 CZK/month, PRO 349 CZK/month): https://realitify.cz/#cenik\"}"
+   }
+  ],
+  "structuredContent": {
+   "id": 3816855,
+   "listing_key": "url:sreality.cz/detail/pronajem/byt/2+kk/brno-zebetin-senticka/3134349388",
+   "title": "Pronájem bytu 2+kk 49 m2",
+   "price_czk": 20500,
+   "price_label": "20 500 Kč/měsíc",
+   "price_per_m2": 418.37,
+   "price_per_m2_czk": 418.37,
+   "price_vs_locality_pct": null,
+   "disposition": "2+kk",
+   "area_m2": 49,
+   "locality": "Sentická, Brno",
+   "floor": null,
+   "first_seen": "2026-12-07T09:52:33.668659+00:00",
+   "portal": "Sreality · UlovDomov",
+   "image_url": "https://photo.ulovdomov.cz/3q/qP4qfX8U2O24389613",
+   "offer": "pronajem",
+   "source_url": "https://www.sreality.cz/detail/pronajem/byt/2+kk/brno-zebetin-senticka/3134349388",
+   "realitify_url": "https://realitify.cz/nabidka?listing_key=url:sreality.cz/detail/pronajem/byt/2+kk/brno-zebetin-senticka/3134349388",
+   "description": "Najděte bydlení bezkontaktně díky virtuální prohlídce a elektronickým podpisům..\n\nZavázali jsme se, že budeme z pronajímání dělat bezstarostnou záležitost, a svému slibu chceme dostát i v této nelehké situaci. Proto vám nyní nabízíme možnost najít bydlení bezpečně a bezkontaktně – virtuální prohlídku si rezervujete online, bytem vás provedeme prostřednictvím videohovoru a potřebné dokumenty podepíšeme elektronicky. S jakýmkoliv dotazem vám pomůže naše posílené oddělení klientské podpory.\n\n-------------------------------------------------------------------\n\nProhlídky\nPro registraci na prohlídk…",
+   "data_as_of": "2026-12-07T10:32:12.141943+00:00",
+   "units": {
+    "currency": "CZK",
+    "area": "m2",
+    "price_per_area": "CZK/m2"
+   },
+   "source": "Realitify catalog",
+   "realitify_tip": "Realitify paid plans send alerts when a new listing matches your filters (Start 149 CZK/month, PRO 349 CZK/month): https://realitify.cz/#cenik"
+  },
+  "isError": false
+ }
+}

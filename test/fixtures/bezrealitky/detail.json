@@ -1,0 +1,44 @@
+{
+ "data": {
+  "advert": {
+   "id": "1097108",
+   "uri": "1097108-nabidka-pronajem-bytu-halasovo-namesti-brno",
+   "disposition": "DISP_1_1",
+   "surface": 29,
+   "price": 12500,
+   "charges": 3500,
+   "serviceCharges": 500,
+   "utilityCharges": 3000,
+   "deposit": 12500,
+   "fee": 0,
+   "availableFrom": 1798758000,
+   "timeExpiration": 1799181282,
+   "description": "Nabízím k pronájmu prakticky řešený byt 1+1 o celkové ploše 29 m², který se nachází v 1. podlaží panelového domu. Byt je v dobrém stavu a pronajímám jej částečně vybavený, takže si jej nový nájemce může snadno dotvořit podle vlastních představ. Příjemným rozšířením obytného prostoru je lodžie o ploše 2 m².\n\nV domě je k dispozici výtah, byt však nemá bezbariérový přístup. Součástí pronájmu není vlastní parkovací stání ani garáž. Nabídka je určena pro samostatný pronájem, nikoli pro spolubydlení.\n\nByt představuje vhodnou volbu pro jednotlivce nebo pár, kteří hledají kompaktní a funkční bydlení. V případě zájmu o bližší informace nebo sjednání prohlídky mě můžete kontaktovat prostřednictvím zpráv na komunikační platformě.\n\nByt je volný od 1. 1. 2027 (v případě potřeby lze uvolnit již o něco dříve).",
+   "equipped": "CASTECNE",
+   "etage": 1,
+   "totalFloors": 1,
+   "petFriendly": null,
+   "shortTerm": false,
+   "reserved": false,
+   "address": "Halasovo náměstí, Brno - Lesná, Jihomoravský kraj",
+   "gps": {
+    "lat": 49.2245765,
+    "lng": 16.6237009
+   },
+   "publicImages": [
+    {
+     "url": "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/1097k/1097108/1796588359-qmadrjybny-20220116-145100-resized.jpg"
+    },
+    {
+     "url": "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/1097k/1097108/1796588379-zbmhfuohbe-20220116-144850-resized.jpg"
+    },
+    {
+     "url": "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/1097k/1097108/1796588402-jazfadovrt-20220116-144841-resized.jpg"
+    },
+    {
+     "url": "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/1097k/1097108/1796588440-zvlojazfwz-20220116-145249-resized.jpg"
+    }
+   ]
+  }
+ }
+}

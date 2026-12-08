@@ -1,0 +1,80 @@
+{
+ "data": {
+  "offer": {
+   "id": "24818537",
+   "offer": {
+    "id": "24818537",
+    "url": "/pronajem/byt-2+kk-komarovska-brno-komarov/24818537",
+    "category": "FLAT2_KK",
+    "createdAt": "2026-12-05T09:02:36.740Z",
+    "updatedAt": "2026-12-05T09:02:36.740Z",
+    "deleted": false,
+    "soldOrRented": false,
+    "isLocked": false,
+    "area": {
+     "main": 54,
+     "floor": null,
+     "balcony": null,
+     "terrace": 19,
+     "loggia": null,
+     "cellar": null
+    },
+    "price": {
+     "total": 21500,
+     "canonical": 21500,
+     "type": "FIXED",
+     "currency": "CZK",
+     "energyBillingMethod": null,
+     "energyCharges": null,
+     "energyChargesPerPerson": null,
+     "charges": null,
+     "chargesPerPerson": null,
+     "note": null
+    },
+    "photos": {
+     "main": "offer/cve/cvetqx1nup-1333x1000xd0b090",
+     "list": [
+      "offer/9ac/9acmrc2z3p-1498x1000x909090",
+      "offer/gqc/gqcjh6b83z-1498x1000x909090",
+      "offer/yu8/yu83zz8kaj-1498x1000xd0d0d0",
+      "offer/f8f/f8fjs1ba6m-1498x1000xd0d0d0",
+      "offer/cff/cff5x5p934-1498x1000xb0b0b0",
+      "offer/u8t/u8tantbhsj-1333x1000xf0f0f0",
+      "offer/uuq/uuqftprrj4-1498x1000xb0b0b0",
+      "offer/v47/v47gb12nz5-1498x1000xd0d0d0",
+      "offer/83b/83ba8h1x13-1498x1000x909090"
+     ]
+    },
+    "location": {
+     "address": "Komárovská, Brno - Komárov",
+     "locationPrecision": "STREET",
+     "latitude": 49.180376292473184,
+     "longitude": 16.619284962166873
+    }
+   },
+   "detail": {
+    "id": "24818537",
+    "externalUrl": "https://reality.idnes.cz/detail/pronajem/byt/brno-komarovska/6b13d2041101b66b7f0a482a/",
+    "description": "Pronájem moderního bytu 2+kk s prostornou terasou ul. Komárovská, Brno-jih\nNabízíme k pronájmu moderní byt o dispozici 2+kk s velkorysou terasou o velikosti 18,8 m², který se nachází v nové rezidenční zástavbě na ulici Komárovská v rychle se rozvíjející lokalitě Brno – jih.\nPři vstupu do bytu se nacházíte v chodbě, ze které je samostatný vstup na toaletu a do koupelny s prostorem pro pračku. Pračka bude dodána po dohodě s budoucím nájemcem. Z chodby dále vstupujete do obývacího pokoje s kuchyňským koutem, ze kterého je přímý vstup do ložnice. Jak obývací pokoj, tak ložnice mají přímý vstup na terasu o ploše 18,8 m², která nabízí příjemný prostor pro relaxaci i posezení.\nKuchyňská linka je plně vybavena vestavěnými spotřebiči – lednicí, myčkou, troubou a indukční varnou deskou. Byt je vybaven klimatizační jednotkou v každé místnosti a venkovními žaluziemi, které zajišťují vysoký komfort bydlení po celý rok.\nByt je volný od 1.2.2027.\nMěsíční nájemné činí 21.500 Kč. Zálohy na energie a služby jsou ve výši 2.600 Kč a jsou zúčtovatelné. Elektřina se přepisuje na nájemce. Jistota (kauce) je stanovena ve výši dvou měsíčních nájmů, tedy 43.000 Kč. Provize realitní kanceláře činí 26.015 Kč.\nV bezprostředním okolí se nachází veškerá občanská vybavenost – supermarket Albert je vzdálený přibližně 200 metrů, zastávka MHD rovněž 200 metrů s dojezdem do centra Brna do 7 minut. Velkou výhodou je blízkost cyklostezky podél řeky Svratky, dostupné pěšky do 5 minut, sportoviště Vodařská a Komec do 10 minut a rychlé napojení na dálnici D1 do 5 minut.\nJedná se o komfortní bydlení v moderním prostředí nově vznikající městské čtvrti, kde postupně vzniká městský bulvár propojující novou zástavbu, připravovaný vlakový a autobusový terminál a volnočasovou zónu podél řeky Svratky směrem do historického centra města.\nByt doporučujeme jednotlivci nebo páru, kteří hledají moderní, klidné bydlení s výbornou dostupností do centra Brna.",
+    "descriptionLanguage": null,
+    "buildingType": "MIXED",
+    "ownership": "PRIVATE",
+    "furniture": "PARTIALLY",
+    "floor": 2,
+    "floorTotal": 13,
+    "availableFromDate": "2027-02-01T00:00:00.000Z",
+    "balcony": null,
+    "loggia": null,
+    "terrace": true,
+    "lift": true,
+    "cellar": null,
+    "parking": null,
+    "contact": {
+     "type": "EXTERNAL",
+     "person": null,
+     "company": null
+    }
+   }
+  }
+ }
+}

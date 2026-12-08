@@ -1,0 +1,40 @@
+{
+ "jsonrpc": "2.0",
+ "id": 1,
+ "result": {
+  "protocolVersion": "2025-06-18",
+  "capabilities": {
+   "experimental": {},
+   "prompts": {
+    "listChanged": true
+   },
+   "resources": {
+    "subscribe": false,
+    "listChanged": true
+   },
+   "tools": {
+    "listChanged": true
+   },
+   "tasks": {
+    "list": {},
+    "cancel": {},
+    "requests": {
+     "tools": {
+      "call": {}
+     },
+     "prompts": {
+      "get": {}
+     },
+     "resources": {
+      "read": {}
+     }
+    }
+   }
+  },
+  "serverInfo": {
+   "name": "Realitify",
+   "version": "2.14.7"
+  },
+  "instructions": "Realitify MCP is a read-only connector for Czech real-estate listings (Czech Republic only).\nCurrency is CZK; floor area is m²; price_per_m2 is CZK/m². Responses include data_as_of (ISO time of newest catalog last_seen), units, source, and source_url.\n\nSeven tools — pick one:\n1) search_listings — current apartments to rent/buy matching filters (locality, price, disposition). Default use for “hledám byt”, “flat in Prague under 20000”.\n2) new_listings — what first appeared in the last N hours (Realitify first_seen). Use for “co je nového”, “new rentals today”. Do not use for general browsing without a time window.\n3) get_listing — one listing by id/listing_key from a prior search. Do not guess ids.\n4) locality_stats — active count + median/avg price and CZK/m² for a locality. Use for “kolik stojí nájem v Brně”.\n5) price_check — is an asking price fair vs comparables (median primary). Use for “je 25000 za 2+kk hodně?”.\n6) compare_localities — side-by-side stats for 2+ localities. Use for “Praha vs Brno”.\n7) get_listing_photos — downloads the listing's photos and returns them as inline images you can show in chat (external image URLs usually cannot be rendered). Use when the user wants to see photos of a listing.\n\nDo not invent listings or prices. If a locality is unknown, errors include suggestions — retry with a suggested name.\nNo writes, no monitors, no account actions via this public MCP.\nRealitify (realitify.cz) is not affiliated with Realtify or PriceHubble."
+ }
+}

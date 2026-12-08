@@ -1,0 +1,3508 @@
+{
+ "result": {
+  "acceptance_year": null,
+  "advert_code": "00010",
+  "advert_description": "Hledáte stylové bydlení v těsné blízkosti centra Brna, které propojuje hotelový komfort, soukromí klubové rezidence a klidné prostředí plné zeleně? Pekárenský dvůr nabízí nadstandardní způsob bydlení inspirovaný úspěšnými londýnskými rezidenčními projekty.\r\n\r\nK pronájmu nabízíme moderní, částečně vybavený byt 1+kk o podlahové ploše 38,2m². Byt se nachází v 4. nadzemním podlaží nově postaveného objektu Karlův dům v rámci rezidenčního areálu Pekárenský dvůr a disponuje balkonem o velikosti 4,3m².\r\n\r\nDispozice a vybavení: \r\n\r\n Interiér bytu je navržen s důrazem na funkčnost, komfort a čistý design. Dominantou je světlý obytný prostor s kuchyňským koutem, který je vybaven kuchyňskou linkou na míru a vestavnými spotřebiči – elektrickou troubou, indukční varnou deskou, myčkou, lednicí s mrazákem. Obývací prostor také disponuje velkými vestavěnými skříněmi pro dostatek úložného prostoru a elektrickými předokenními žaluziemi.\r\nV předsíni se nachází praktická vestavěná skříň s botníkem, která nabízí další úložný prostor.\r\nKoupelna je doplněna zrcadlem a skřínkou pod umyvadlem pro úložný prostor.\r\n\r\n\r\nFinanční podmínky:\r\n\r\nNájemné: 17 500 Kč / měsíc\r\nZálohy na služby: 3 437 Kč / měsíc\r\nZáloha na elektřinu: 1200 Kč / měsíc\r\nKauce: 2× měsíční nájem + energie\r\nProvize RK: 1× měsíční nájem + DPH\r\n\r\nMožnost pronájmu parkovacího stání v podzemních garážích za 2 500,-/měsíc.\r\n\r\nVýhody rezidenčního areálu:\r\nRezidentům je k dispozici široká škála exkluzivních klubových služeb – wellness se saunou, masérna, fitness centrum, 24/7 concierge servis a další nadstandardní zázemí.\r\nSoučástí projektu jsou rovněž sdílené terasy o celkové rozloze 725 m², ideální pro práci, odpočinek i společenská setkání.\r\nSrdcem celého areálu je rozsáhlý semiprivátní park o ploše přes 2 600 m², navržený renomovaným ateliérem Krejčiříkovi, který stojí například za zahradami vily Tugendhat.\r\nArchitektonické řešení citlivě propojuje industriální charakter Zábrdovic s moderní estetikou. Kvalitní materiály, jako jsou dřevěné podlahy, cihlové fasády a hliníková okna, podtrhují nadčasový charakter bydlení. Projekt splňuje přísná ekologická kritéria certifikace BREEAM.\r\n\r\nLokalita:\r\n\r\nPekárenský dvůr se nachází v dynamicky se rozvíjející části Brna. Historické centrum města je dostupné přibližně do deseti minut chůze. V okolí najdete širokou nabídku kaváren, restaurací a oblíbených podniků pro každodenní život i volný čas.\r\n\r\nV případě zájmu o více informací nebo domluvení prohlídky mě neváhejte kontaktovat.",
+  "advert_images": [
+   {
+    "ai_edited": false,
+    "alt": "",
+    "height": 1280,
+    "id": 1019701898,
+    "kind": 2,
+    "order": 1,
+    "url": "//d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TkUyxE1RBIT5rab/5c96.jpeg",
+    "width": 1920
+   },
+   {
+    "ai_edited": false,
+    "alt": "",
+    "height": 842,
+    "id": 1019701901,
+    "kind": 4,
+    "order": 4,
+    "url": "//d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TkUyxE1RdIT5rau/1b7c.jpeg",
+    "width": 595
+   },
+   {
+    "ai_edited": false,
+    "alt": "",
+    "height": 1280,
+    "id": 1019701904,
+    "kind": 2,
+    "order": 5,
+    "url": "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkC4TclFLYmIT5rbJ/52c7.jpeg",
+    "width": 1920
+   },
+   {
+    "ai_edited": false,
+    "alt": "",
+    "height": 1280,
+    "id": 1019701907,
+    "kind": 2,
+    "order": 6,
+    "url": "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkDyuEmNMKKIT5rbm/e9cf.jpeg",
+    "width": 1920
+   },
+   {
+    "ai_edited": false,
+    "alt": "",
+    "height": 1280,
+    "id": 1019701910,
+    "kind": 2,
+    "order": 7,
+    "url": "//d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TCEwoKBdyFIT5rcU/5941.jpeg",
+    "width": 1920
+   },
+   {
+    "ai_edited": false,
+    "alt": "",
+    "height": 1280,
+    "id": 1019701913,
+    "kind": 2,
+    "order": 8,
+    "url": "//d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TDrngKBfjNIT5rcw/a6ab.jpeg",
+    "width": 1920
+   },
+   {
+    "ai_edited": false,
+    "alt": "",
+    "height": 1280,
+    "id": 1019701916,
+    "kind": 2,
+    "order": 9,
+    "url": "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkCfcGaFCJmIT5rdR/20c8.jpeg",
+    "width": 1920
+   },
+   {
+    "ai_edited": false,
+    "alt": "",
+    "height": 1280,
+    "id": 1019701919,
+    "kind": 2,
+    "order": 10,
+    "url": "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkBQkMFJ7NqIT5rdp/1d3e.jpeg",
+    "width": 1920
+   },
+   {
+    "ai_edited": false,
+    "alt": "",
+    "height": 1280,
+    "id": 1019701922,
+    "kind": 2,
+    "order": 11,
+    "url": "//d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TnJSEEzYOIT5reM/70f9.jpeg",
+    "width": 1920
+   },
+   {
+    "ai_edited": false,
+    "alt": "",
+    "height": 1280,
+    "id": 1019701925,
+    "kind": 2,
+    "order": 12,
+    "url": "//d18-a.sdn.cz/d_18/c_img_qH_B/nQO0xPd86TDhsIbM7mqIT5rex/6435.jpeg",
+    "width": 1920
+   },
+   {
+    "ai_edited": false,
+    "alt": "",
+    "height": 1280,
+    "id": 1019701928,
+    "kind": 2,
+    "order": 13,
+    "url": "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdkbxLFFPgGIT5rfM/d30a.jpeg",
+    "width": 1920
+   },
+   {
+    "ai_edited": false,
+    "alt": "",
+    "height": 1280,
+    "id": 1019701931,
+    "kind": 2,
+    "order": 14,
+    "url": "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdk3whEOhTsIT5rf8/971f.jpeg",
+    "width": 1920
+   },
+   {
+    "ai_edited": false,
+    "alt": "",
+    "height": 1280,
+    "id": 1019701934,
+    "kind": 2,
+    "order": 15,
+    "url": "//d18-a.sdn.cz/d_18/c_img_qH_B/kb4JgeTdk3RI9E0DxIT5rgY/e692.jpeg",
+    "width": 1920
+   }
+  ],
+  "advert_name": "Pronájem bytu 1+kk 43 m²",
+  "balcony": true,
+  "balcony_area": 4,
+  "basin": false,
+  "basin_area": null,
+  "beginning_date": null,
+  "building_area": null,
+  "building_condition": {
+   "name": "Novostavba",
+   "value": 6
+  },
+  "building_type": {
+   "name": "Cihlová",
+   "value": 2
+  },
+  "category_main_cb": {
+   "name": "Byty",
+   "value": 1
+  },
+  "category_sub_cb": {
+   "name": "1+kk",
+   "value": 2
+  },
+  "category_type_cb": {
+   "name": "Pronájem",
+   "value": 2
+  },
+  "cellar": true,
+  "cellar_area": 2,
+  "circuit_breaker_cb": null,
+  "commission": 0.0,
+  "cost_of_living": "",
+  "discount_show": false,
+  "easy_access": {
+   "name": "Ano",
+   "value": 1
+  },
+  "edited": "2026-12-07",
+  "electricity_set": [],
+  "elevator": {
+   "name": "Ano",
+   "value": 1
+  },
+  "energy_efficiency_rating_cb": {
+   "name": "B - Velmi úsporná",
+   "value": 2
+  },
+  "energy_performance_certificate": {
+   "name": "č. 78/2013 Sb.",
+   "value": 2
+  },
+  "energy_performance_summary": 56.0,
+  "exclusively_at_rk": false,
+  "finish_date": null,
+  "first_tour_date": null,
+  "first_tour_date_to": null,
+  "flat_class": {
+   "name": "Jednopodlažní",
+   "value": 4
+  },
+  "floor_area": null,
+  "floor_number": 4,
+  "floors": null,
+  "furnished": {
+   "name": "Částečně",
+   "value": 3
+  },
+  "garage": false,
+  "garage_count": null,
+  "garden_area": null,
+  "garret": false,
+  "gas_set": [],
+  "gully_set": [],
+  "hash_id": 3752489036,
+  "heating_element_set": [],
+  "heating_set": [],
+  "heating_source_set": [],
+  "internet_connection_provider": null,
+  "internet_connection_speed": null,
+  "internet_connection_type_set": [],
+  "keywords": [],
+  "labels": [
+   {
+    "description": "Eso Market - Pavel Hendrych",
+    "distance": 143.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/423",
+    "lat": 49.200645446777344,
+    "lines": [],
+    "lon": 16.62259864807129,
+    "name": "small_shop",
+    "photo_url": "https://d48-a.sdn.cz/d_48/c_img_oV_A/naUHOyYNpCBT5UWKCFj0tm/1943.jpeg",
+    "rating": -1,
+    "review_count": 0,
+    "source": "firm",
+    "source_id": 12853202,
+    "url": "https://www.firmy.cz/detail/12853202-eso-market-pavel-hendrych-brno-zabrdovice.html"
+   },
+   {
+    "description": "Divadlo Neslyším",
+    "distance": 109.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/39",
+    "lat": 49.199562072753906,
+    "lines": [],
+    "lon": 16.624935150146484,
+    "name": "theater",
+    "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapDoIoZC5nIiS4Ho/05a0.jpeg",
+    "rating": 4,
+    "review_count": 1,
+    "source": "firm",
+    "source_id": 406578,
+    "url": "https://www.firmy.cz/detail/406578-divadlo-neslysim-brno-zabrdovice.html"
+   },
+   {
+    "description": "Kavárna BENG",
+    "distance": 86.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/38",
+    "lat": 49.200584411621094,
+    "lines": [],
+    "lon": 16.623376846313477,
+    "name": "candy_shop",
+    "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCeXV2BO7Ii3AQ5/243c.jpeg",
+    "rating": -1,
+    "review_count": 0,
+    "source": "firm",
+    "source_id": 13123597,
+    "url": "https://www.firmy.cz/detail/13123597-kavarna-beng-brno-zabrdovice.html"
+   },
+   {
+    "description": "Hostinec Zábrdovice",
+    "distance": 402.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/362",
+    "lat": 49.20368194580078,
+    "lines": [],
+    "lon": 16.621910095214844,
+    "name": "tavern",
+    "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XBJJGeC0PIiS3zt/6e17.jpeg",
+    "rating": -1,
+    "review_count": 0,
+    "source": "firm",
+    "source_id": 13137003,
+    "url": "https://www.firmy.cz/detail/13137003-hostinec-zabrdovice-brno-zabrdovice.html"
+   },
+   {
+    "description": "Katedrála sv. Petra a Pavla",
+    "distance": 1629.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/66",
+    "lat": 49.1910068565234,
+    "lines": [],
+    "lon": 16.6074955073544,
+    "name": "sightseeing",
+    "photo_url": "https://d34-a.sdn.cz/d_34/c_img_of_A/kPRtHkVQLlTJ3VBVcE2hPIv/cc8d.jpeg",
+    "rating": -1,
+    "review_count": 0,
+    "source": "base",
+    "source_id": 1702832,
+    "url": "https://mapy.cz/zakladni?x=16.6074955073544&y=49.1910068565234&z=17&source=base&id=1702832"
+   },
+   {
+    "description": "MVDr. Zdeněk Haluza",
+    "distance": 846.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/164",
+    "lat": 49.20779037475586,
+    "lines": [],
+    "lon": 16.627925872802734,
+    "name": "vet",
+    "photo_url": "https://d48-a.sdn.cz/d_48/c_img_G_C/yGqOem.jpeg",
+    "rating": 4,
+    "review_count": 9,
+    "source": "firm",
+    "source_id": 477110,
+    "url": "https://www.firmy.cz/detail/477110-mvdr-zdenek-haluza-brno-husovice.html"
+   },
+   {
+    "description": "Dětské hřiště Hvězdička",
+    "distance": 277.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/204",
+    "lat": 49.2013022514,
+    "lines": [],
+    "lon": 16.6209389214,
+    "name": "playground",
+    "photo_url": "https://d34-a.sdn.cz/d_34/c_img_oV_A/kO7h3dRn21B5HqzU8CFjpop/2795.jpeg",
+    "rating": -1,
+    "review_count": 0,
+    "source": "base",
+    "source_id": 2110249,
+    "url": "https://mapy.cz/zakladni?x=16.6209389214&y=49.2013022514&z=17&source=base&id=2110249"
+   },
+   {
+    "description": "Letní kino Brno na Dvoře MdB",
+    "distance": 1213.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/62",
+    "lat": 49.20112228393555,
+    "lines": [],
+    "lon": 16.607885360717773,
+    "name": "movies",
+    "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkD9XNhBKGIiSTgA/4d39.jpeg",
+    "rating": 1,
+    "review_count": 1,
+    "source": "firm",
+    "source_id": 13308736,
+    "url": "https://www.firmy.cz/detail/13308736-letni-kino-brno-na-dvore-mdb-brno-cerna-pole.html"
+   },
+   {
+    "description": "Cesta rákosím",
+    "distance": 3947.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/368",
+    "lat": 49.2165883333,
+    "lines": [],
+    "lon": 16.6729975,
+    "name": "natural_attraction",
+    "photo_url": "https://d34-a.sdn.cz/d_34/c_img_qH_A/nQO0xPd86TDi9WNClJKIPZMtZ/fb9e.jpeg",
+    "rating": -1,
+    "review_count": 0,
+    "source": "base",
+    "source_id": 2112597,
+    "url": "https://mapy.cz/zakladni?x=16.6729975&y=49.2165883333&z=17&source=base&id=2112597"
+   },
+   {
+    "description": "Bankomat České spořitelny",
+    "distance": 166.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/28",
+    "lat": 49.201690673828125,
+    "lines": [],
+    "lon": 16.625961303710938,
+    "name": "atm",
+    "photo_url": "https://d48-a.sdn.cz/d_48/c_img_QN_7/ICIK2K.jpeg",
+    "rating": 4,
+    "review_count": 3,
+    "source": "firm",
+    "source_id": 591582,
+    "time": 211,
+    "url": "https://www.firmy.cz/detail/591582-bankomat-ceske-sporitelny-brno-zabrdovice.html",
+    "walkDistance": 235
+   },
+   {
+    "description": "Tkalcovská",
+    "distance": 118.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/155",
+    "lat": 49.2001812046,
+    "lines": [
+     {
+      "departure_direction": -1,
+      "line_id": "L2D99",
+      "line_label": "2",
+      "poi_id": 15205466,
+      "terminus": "Stará osada",
+      "type": "tram"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "L4D99",
+      "line_label": "4",
+      "poi_id": 15205466,
+      "terminus": "Babická",
+      "type": "tram"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "L7D99",
+      "line_label": "7",
+      "poi_id": 15205466,
+      "terminus": "Zemědělská",
+      "type": "tram"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "L94D99",
+      "line_label": "N94",
+      "poi_id": 15205466,
+      "terminus": "Babická",
+      "type": "bus"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "L97D99",
+      "line_label": "N97",
+      "poi_id": 15205466,
+      "terminus": "Líšeň, hřbitov",
+      "type": "bus"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "L99D99",
+      "line_label": "N99",
+      "poi_id": 15205466,
+      "terminus": "Jírova",
+      "type": "bus"
+     }
+    ],
+    "lon": 16.6260982779,
+    "name": "tram",
+    "photo_url": "https://d34-a.sdn.cz/d_34/c_img_QI_2/nwXnZp.jpeg",
+    "rating": -1,
+    "review_count": 0,
+    "source": "pubt",
+    "source_id": 15205466,
+    "time": 150,
+    "url": "https://mapy.cz/zakladni?x=16.6260982779&y=49.2001812046&z=17&source=pubt&id=15205466",
+    "walkDistance": 167
+   },
+   {
+    "description": "Brno-Židenice",
+    "distance": 929.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/169",
+    "lat": 49.2042037385,
+    "lines": [
+     {
+      "departure_direction": -1,
+      "line_id": "JM-R12",
+      "line_label": "R12",
+      "poi_id": 15213454,
+      "terminus": "Frenštát pod Radhoštěm",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "JM-S2",
+      "line_label": "S2",
+      "poi_id": 15213454,
+      "terminus": "Letovice",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "JM-S2",
+      "line_label": "S2",
+      "poi_id": 15213454,
+      "terminus": "Holubice",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "JM-S3",
+      "line_label": "S3",
+      "poi_id": 15213454,
+      "terminus": "Tišnov",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "JM-S3",
+      "line_label": "S3",
+      "poi_id": 15213454,
+      "terminus": "Židlochovice",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "JM-S6",
+      "line_label": "S6",
+      "poi_id": 15213454,
+      "terminus": "Uherské Hradiště",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "JM-S6",
+      "line_label": "S6",
+      "poi_id": 15213454,
+      "terminus": "Brno hlavní nádraží",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "R9",
+      "line_label": "R9",
+      "poi_id": 15213454,
+      "terminus": "Brno dolní nádraží",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "RJ_1030",
+      "line_label": "RJ 1030",
+      "poi_id": 15213454,
+      "terminus": "Praha-Zahradní Město",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "RJ_1031",
+      "line_label": "RJ 1031",
+      "poi_id": 15213454,
+      "terminus": "Břeclav",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "RJ_1032",
+      "line_label": "RJ 1032",
+      "poi_id": 15213454,
+      "terminus": "Praha-Zahradní Město",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "RJ_1033",
+      "line_label": "RJ 1033",
+      "poi_id": 15213454,
+      "terminus": "Břeclav",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "RJ_1034",
+      "line_label": "RJ 1034",
+      "poi_id": 15213454,
+      "terminus": "Praha-Zahradní Město",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "RJ_1035",
+      "line_label": "RJ 1035",
+      "poi_id": 15213454,
+      "terminus": "Břeclav",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "RJ_1036",
+      "line_label": "RJ 1036",
+      "poi_id": 15213454,
+      "terminus": "Praha-Zahradní Město",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "RJ_1037",
+      "line_label": "RJ 1037",
+      "poi_id": 15213454,
+      "terminus": "Břeclav",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "RJ_1040",
+      "line_label": "RJ 1040",
+      "poi_id": 15213454,
+      "terminus": "Praha-Zahradní Město",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "RJ_1041",
+      "line_label": "RJ 1041",
+      "poi_id": 15213454,
+      "terminus": "Břeclav",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "RJ_1042",
+      "line_label": "RJ 1042",
+      "poi_id": 15213454,
+      "terminus": "Praha-Zahradní Město",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "RJ_1043",
+      "line_label": "RJ 1043",
+      "poi_id": 15213454,
+      "terminus": "Břeclav",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "RJ_1044",
+      "line_label": "RJ 1044",
+      "poi_id": 15213454,
+      "terminus": "Praha-Zahradní Město",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "RJ_1045",
+      "line_label": "RJ 1045",
+      "poi_id": 15213454,
+      "terminus": "Břeclav",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "RJ_1046",
+      "line_label": "RJ 1046",
+      "poi_id": 15213454,
+      "terminus": "Praha-Zahradní Město",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "RJ_1047",
+      "line_label": "RJ 1047",
+      "poi_id": 15213454,
+      "terminus": "Bratislava hl.st.",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "RJ_1048",
+      "line_label": "RJ 1048",
+      "poi_id": 15213454,
+      "terminus": "Praha-Zahradní Město",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "RJ_1049",
+      "line_label": "RJ 1049",
+      "poi_id": 15213454,
+      "terminus": "Brno hlavní nádraží",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "RJ_1050",
+      "line_label": "RJ 1050",
+      "poi_id": 15213454,
+      "terminus": "Praha-Zahradní Město",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "RJ_1051",
+      "line_label": "RJ 1051",
+      "poi_id": 15213454,
+      "terminus": "Brno hlavní nádraží",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "RJ_1052",
+      "line_label": "RJ 1052",
+      "poi_id": 15213454,
+      "terminus": "Praha-Zahradní Město",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "RJ_1053",
+      "line_label": "RJ 1053",
+      "poi_id": 15213454,
+      "terminus": "Brno hlavní nádraží",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": -1,
+      "line_id": "Sp_1781",
+      "line_label": "Sp 1781",
+      "poi_id": 15213454,
+      "terminus": "Brno hlavní nádraží",
+      "type": "vlak"
+     },
+     {
+      "departure_direction": 1,
+      "line_id": "ZL-Sp5",
+      "line_label": "Sp5",
+      "poi_id": 15213454,
+      "terminus": "Brno hlavní nádraží",
+      "type": "vlak"
+     }
+    ],
+    "lon": 16.6360225534,
+    "name": "train",
+    "photo_url": "https://d34-a.sdn.cz/d_34/c_img_m3_A/nPt0vAiT3tDo5YujoB0fVG1/0860.jpeg",
+    "rating": -1,
+    "review_count": 0,
+    "source": "pubt",
+    "source_id": 15213454,
+    "time": 1169,
+    "url": "https://mapy.cz/zakladni?x=16.6360225534&y=49.2042037385&z=17&source=pubt&id=15213454",
+    "walkDistance": 1281
+   },
+   {
+    "description": "KLUB POSEIDON",
+    "distance": 144.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/144",
+    "lat": 49.201786041259766,
+    "lines": [],
+    "lon": 16.624242782592773,
+    "name": "sports",
+    "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapB6X1JDCvIi5eaP/91eb.jpeg",
+    "rating": -1,
+    "review_count": 0,
+    "source": "firm",
+    "source_id": 340359,
+    "time": 177,
+    "url": "https://www.firmy.cz/detail/340359-klub-poseidon-brno-zabrdovice.html",
+    "walkDistance": 175
+   },
+   {
+    "description": "Pošta Partner - Brno 10",
+    "distance": 1062.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/122",
+    "lat": 49.19432067871094,
+    "lines": [],
+    "lon": 16.613431930541992,
+    "name": "post_office",
+    "photo_url": "https://d48-a.sdn.cz/d_48/c_img_QQ_8/9XrJ6f.jpeg",
+    "rating": 3,
+    "review_count": 8,
+    "source": "firm",
+    "source_id": 13048279,
+    "time": 1164,
+    "url": "https://www.firmy.cz/detail/13048279-posta-partner-brno-10-brno-mesto.html",
+    "walkDistance": 1233
+   },
+   {
+    "description": "Lékárna Cejl",
+    "distance": 102.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/72",
+    "lat": 49.20074462890625,
+    "lines": [],
+    "lon": 16.62590789794922,
+    "name": "drugstore",
+    "photo_url": "https://d48-a.sdn.cz/d_48/c_img_gW_k/cOzTgB.jpeg",
+    "rating": 4,
+    "review_count": 4,
+    "source": "firm",
+    "source_id": 13304185,
+    "time": 90,
+    "url": "https://www.firmy.cz/detail/13304185-lekarna-cejl-brno-zabrdovice.html",
+    "walkDistance": 101
+   },
+   {
+    "description": "Carmel",
+    "distance": 297.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/133",
+    "lat": 49.20247268676758,
+    "lines": [],
+    "lon": 16.6273250579834,
+    "name": "restaurant",
+    "photo_url": "https://d48-a.sdn.cz/d_48/c_img_QI_y/KE5RZI.jpeg",
+    "rating": 4,
+    "review_count": 12,
+    "source": "firm",
+    "source_id": 13236530,
+    "time": 340,
+    "url": "https://www.firmy.cz/detail/13236530-carmel-brno-zabrdovice.html",
+    "walkDistance": 378
+   },
+   {
+    "description": "MUDr. Marie Mečkovská",
+    "distance": 387.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/405",
+    "lat": 49.20396041870117,
+    "lines": [],
+    "lon": 16.623889923095703,
+    "name": "medic",
+    "photo_url": "https://d48-a.sdn.cz/d_48/c_img_G_C/1RbMoS.jpeg",
+    "rating": 5,
+    "review_count": 4,
+    "source": "firm",
+    "source_id": 1348761,
+    "time": 432,
+    "url": "https://www.firmy.cz/detail/1348761-mudr-marie-meckovska-brno-zabrdovice.html",
+    "walkDistance": 419
+   },
+   {
+    "description": "Mateřská škola Brno, Francouzská 50",
+    "distance": 320.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/412",
+    "lat": 49.202003479003906,
+    "lines": [],
+    "lon": 16.62078285217285,
+    "name": "kindergarten",
+    "photo_url": "https://d48-a.sdn.cz/d_48/c_img_oV_A/naUHOyYNpBsBluXQCFjb6M/0d9a.jpeg",
+    "rating": 2,
+    "review_count": 3,
+    "source": "firm",
+    "source_id": 2281537,
+    "time": 488,
+    "url": "https://www.firmy.cz/detail/2281537-materska-skola-brno-francouzska-50-brno-zabrdovice.html",
+    "walkDistance": 461
+   },
+   {
+    "description": "AlzaBox",
+    "distance": 63.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/518",
+    "lat": 49.20100784301758,
+    "lines": [],
+    "lon": 16.624969482421875,
+    "name": "parcel_locker",
+    "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkDnKFtQn5IkF9M1/0021.jpeg",
+    "rating": -1,
+    "review_count": 0,
+    "source": "firm",
+    "source_id": 13784651,
+    "time": 65,
+    "url": "https://www.firmy.cz/detail/13784651-alzabox-brno-zabrdovice.html",
+    "walkDistance": 67
+   },
+   {
+    "description": "Střední škola umění a designu a Vyšší odborná škola Brno",
+    "distance": 198.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/142",
+    "lat": 49.20228958129883,
+    "lines": [],
+    "lon": 16.624326705932617,
+    "name": "school",
+    "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkD9XNhEBDIi9k0K/2a62.jpeg",
+    "rating": -1,
+    "review_count": 0,
+    "source": "firm",
+    "source_id": 12704470,
+    "time": 247,
+    "url": "https://www.firmy.cz/detail/12704470-stredni-skola-umeni-a-designu-a-vyssi-odborna-skola-brno-brno-zabrdovice.html",
+    "walkDistance": 238
+   },
+   {
+    "description": "Albert Hypermarket",
+    "distance": 245.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/101",
+    "lat": 49.199710845947266,
+    "lines": [],
+    "lon": 16.6276912689209,
+    "name": "shop",
+    "photo_url": "https://d48-a.sdn.cz/d_48/c_img_oV_A/naUHOyYNpCjaT7XSCFkcjv/7838.jpeg",
+    "rating": 4,
+    "review_count": 35,
+    "source": "firm",
+    "source_id": 12920888,
+    "time": 321,
+    "url": "https://www.firmy.cz/detail/12920888-albert-hypermarket-brno-zabrdovice.html",
+    "walkDistance": 357
+   },
+   {
+    "description": "Tomáškova",
+    "distance": 522.0,
+    "imgUrl": "https://api.mapy.cz/poiimg/icon/198",
+    "lat": 49.1995750862185,
+    "lines": [
+     {
+      "departure_direction": -1,
+      "line_id": "L64D99",
+      "line_label": "64",
+      "poi_id": 15699474,
+      "terminus": "Červený písek",
+      "type": "bus"
+     }
+    ],
+    "lon": 16.6316003565287,
+    "name": "bus_public_transport",
+    "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9X4WaKF2hIiUiRJ/3dae.jpeg",
+    "rating": -1,
+    "review_count": 0,
+    "source": "pubt",
+    "source_id": 15699474,
+    "time": 726,
+    "url": "https://mapy.cz/zakladni?x=16.6316003565287&y=49.1995750862185&z=17&source=pubt&id=15699474",
+    "walkDistance": 789
+   }
+  ],
+  "labels_extended": {
+   "doctors": {
+    "data": [
+     {
+      "description": "MUDr. Marie Mečkovská",
+      "distance": 387.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/405",
+      "lat": 49.20396041870117,
+      "lines": [],
+      "lon": 16.623889923095703,
+      "name": "medic",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_G_C/1RbMoS.jpeg",
+      "rating": 5,
+      "review_count": 4,
+      "source": "firm",
+      "source_id": 1348761,
+      "time": 432,
+      "url": "https://www.firmy.cz/detail/1348761-mudr-marie-meckovska-brno-zabrdovice.html",
+      "walkDistance": 419
+     },
+     {
+      "description": "MUDr. Libor Vyskočil, MBA, s.r.o.",
+      "distance": 387.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/405",
+      "lat": 49.20396041870117,
+      "lines": [],
+      "lon": 16.623889923095703,
+      "name": "medic_2",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9X4WaKF4FIiVXQU/76f7.jpeg",
+      "rating": 5,
+      "review_count": 3,
+      "source": "firm",
+      "source_id": 13038141,
+      "url": "https://www.firmy.cz/detail/13038141-mudr-libor-vyskocil-mba-brno-zabrdovice.html"
+     },
+     {
+      "description": "MUDr. Kateřina Výkrutová, s.r.o.",
+      "distance": 387.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/405",
+      "lat": 49.20396041870117,
+      "lines": [],
+      "lon": 16.623889923095703,
+      "name": "medic_3",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kPXN5fHMVvB9gHPByVIhI0gg/ed2c.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 13658462,
+      "url": "https://www.firmy.cz/detail/13658462-mudr-katerina-vykrutova-brno-zabrdovice.html"
+     },
+     {
+      "description": "General Praktic, s.r.o.",
+      "distance": 396.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/405",
+      "lat": 49.204036712646484,
+      "lines": [],
+      "lon": 16.6237735748291,
+      "name": "medic_4",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkBvRVLB5sIiVTuM/8258.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 13280222,
+      "url": "https://www.firmy.cz/detail/13280222-general-praktic-brno-zabrdovice.html"
+     },
+     {
+      "description": "Ordinace PL Brno, s.r.o.",
+      "distance": 397.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/405",
+      "lat": 49.20404052734375,
+      "lines": [],
+      "lon": 16.6237735748291,
+      "name": "medic_5",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkP4pDCARIiVT1Q/866b.jpeg",
+      "rating": 5,
+      "review_count": 1,
+      "source": "firm",
+      "source_id": 13060132,
+      "url": "https://www.firmy.cz/detail/13060132-ordinace-pl-brno-brno-zabrdovice.html"
+     },
+     {
+      "description": "MVDr. Zdeněk Haluza",
+      "distance": 846.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/164",
+      "lat": 49.20779037475586,
+      "lines": [],
+      "lon": 16.627925872802734,
+      "name": "vet",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_G_C/yGqOem.jpeg",
+      "rating": 4,
+      "review_count": 9,
+      "source": "firm",
+      "source_id": 477110,
+      "url": "https://www.firmy.cz/detail/477110-mvdr-zdenek-haluza-brno-husovice.html"
+     },
+     {
+      "description": "Veterinární ordinace GABRID",
+      "distance": 935.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/164",
+      "lat": 49.19243240356445,
+      "lines": [],
+      "lon": 16.62098503112793,
+      "name": "vet_2",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_H_D/QIrhH9.jpeg",
+      "rating": 5,
+      "review_count": 11,
+      "source": "firm",
+      "source_id": 477125,
+      "url": "https://www.firmy.cz/detail/477125-veterinarni-ordinace-gabrid-brno-trnita.html"
+     },
+     {
+      "description": "Veterinární ordinace MVDr. David Horák",
+      "distance": 1077.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/164",
+      "lat": 49.21017837524414,
+      "lines": [],
+      "lon": 16.623727798461914,
+      "name": "vet_3",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_G_D/gI9KKp.jpeg",
+      "rating": 5,
+      "review_count": 12,
+      "source": "firm",
+      "source_id": 2132843,
+      "url": "https://www.firmy.cz/detail/2132843-veterinarni-ordinace-mvdr-david-horak-brno-cerna-pole.html"
+     },
+     {
+      "description": "Veterinární ordinace - MVDr. Viera Zekuciová",
+      "distance": 1268.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/164",
+      "lat": 49.209041595458984,
+      "lines": [],
+      "lon": 16.61298179626465,
+      "name": "vet_4",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_H_D/JTlIMA.jpeg",
+      "rating": 4,
+      "review_count": 16,
+      "source": "firm",
+      "source_id": 695823,
+      "url": "https://www.firmy.cz/detail/695823-veterinarni-ordinace-mvdr-viera-zekuciova-brno-cerna-pole.html"
+     },
+     {
+      "description": "MVDr. Martin Petrlík",
+      "distance": 1381.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/164",
+      "lat": 49.2047004699707,
+      "lines": [],
+      "lon": 16.64244270324707,
+      "name": "vet_5",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_oX_A/nPw2pRkMOeBQpVfdhCp6Ibv/d3d2.jpeg",
+      "rating": 5,
+      "review_count": 36,
+      "source": "firm",
+      "source_id": 494077,
+      "url": "https://www.firmy.cz/detail/494077-mvdr-martin-petrlik-brno-zidenice.html"
+     }
+    ],
+    "url": "https://www.firmy.cz/Prvni-pomoc-a-zdravotnictvi/Zdravotnicke-sluzby/Zdravotnicka-zarizeni?x=16.6200073575448&y=49.1996388883815&rt=adresa"
+   },
+   "grocery": {
+    "data": [
+     {
+      "description": "Eso Market - Pavel Hendrych",
+      "distance": 143.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/423",
+      "lat": 49.200645446777344,
+      "lines": [],
+      "lon": 16.62259864807129,
+      "name": "small_shop",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_oV_A/naUHOyYNpCBT5UWKCFj0tm/1943.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 12853202,
+      "url": "https://www.firmy.cz/detail/12853202-eso-market-pavel-hendrych-brno-zabrdovice.html"
+     },
+     {
+      "description": "Potraviny Francouzská 574",
+      "distance": 202.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/423",
+      "lat": 49.2021598815918,
+      "lines": [],
+      "lon": 16.625736236572266,
+      "name": "small_shop_2",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9Xv5GIIlNIi9lNK/9f69.jpeg",
+      "rating": 1,
+      "review_count": 1,
+      "source": "firm",
+      "source_id": 331774,
+      "url": "https://www.firmy.cz/detail/331774-potraviny-francouzska-574-brno-zabrdovice.html"
+     },
+     {
+      "description": "Vadu Worldsfoods",
+      "distance": 242.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/423",
+      "lat": 49.202476501464844,
+      "lines": [],
+      "lon": 16.625972747802734,
+      "name": "small_shop_3",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCfxstCjOIi9knA/5f24.jpeg",
+      "rating": 4,
+      "review_count": 4,
+      "source": "firm",
+      "source_id": 13262831,
+      "url": "https://www.firmy.cz/detail/13262831-vadu-worldsfoods-brno-zabrdovice.html"
+     },
+     {
+      "description": "Mix Markt",
+      "distance": 243.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/423",
+      "lat": 49.20041275024414,
+      "lines": [],
+      "lon": 16.627899169921875,
+      "name": "small_shop_4",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_qF_B/kcKfrMAkFCHDToUPH59dia/3fda.jpeg",
+      "rating": 5,
+      "review_count": 1,
+      "source": "firm",
+      "source_id": 13896265,
+      "url": "https://www.firmy.cz/detail/13896265-mix-markt-brno-zabrdovice.html"
+     },
+     {
+      "description": "Albert Hypermarket",
+      "distance": 245.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/101",
+      "lat": 49.199710845947266,
+      "lines": [],
+      "lon": 16.6276912689209,
+      "name": "shop",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_oV_A/naUHOyYNpCjaT7XSCFkcjv/7838.jpeg",
+      "rating": 4,
+      "review_count": 35,
+      "source": "firm",
+      "source_id": 12920888,
+      "time": 321,
+      "url": "https://www.firmy.cz/detail/12920888-albert-hypermarket-brno-zabrdovice.html",
+      "walkDistance": 357
+     },
+     {
+      "description": "Večerka",
+      "distance": 411.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/423",
+      "lat": 49.203670501708984,
+      "lines": [],
+      "lon": 16.62161636352539,
+      "name": "small_shop_5",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/nPxyUobgwKCF9KnCHyIhI0cN/7a24.jpeg",
+      "rating": 5,
+      "review_count": 2,
+      "source": "firm",
+      "source_id": 13876732,
+      "url": "https://www.firmy.cz/detail/13876732-vecerka-brno-zabrdovice.html"
+     },
+     {
+      "description": "Kaufland",
+      "distance": 942.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/101",
+      "lat": 49.20298385620117,
+      "lines": [],
+      "lon": 16.63694953918457,
+      "name": "shop_2",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_QR_1/S28FLL.jpeg",
+      "rating": 4,
+      "review_count": 81,
+      "source": "firm",
+      "source_id": 1352864,
+      "url": "https://www.firmy.cz/detail/1352864-kaufland-brno-zidenice.html"
+     },
+     {
+      "description": "Obchodní dům KLÁŠTER",
+      "distance": 1197.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/419",
+      "lat": 49.19367218017578,
+      "lines": [],
+      "lon": 16.611841201782227,
+      "name": "shop_3",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_H_D/mtSndR.jpeg",
+      "rating": 4,
+      "review_count": 1,
+      "source": "firm",
+      "source_id": 664474,
+      "url": "https://www.firmy.cz/detail/664474-obchodni-dum-klaster-brno-mesto.html"
+     },
+     {
+      "description": "Alfa pasáž Brno",
+      "distance": 1230.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/419",
+      "lat": 49.19463348388672,
+      "lines": [],
+      "lon": 16.610212326049805,
+      "name": "shop_4",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qH_E/nOcRhi5X5HCNnNoFN6IgiC8R/a00f.jpeg",
+      "rating": 3,
+      "review_count": 3,
+      "source": "firm",
+      "source_id": 13328791,
+      "url": "https://www.firmy.cz/detail/13328791-alfa-pasaz-brno-brno-mesto.html"
+     },
+     {
+      "description": "OC Omega",
+      "distance": 1281.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/419",
+      "lat": 49.1948356628418,
+      "lines": [],
+      "lon": 16.60921287536621,
+      "name": "shop_5",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_QK_1/G7KCDs.jpeg",
+      "rating": 4,
+      "review_count": 5,
+      "source": "firm",
+      "source_id": 13158191,
+      "url": "https://www.firmy.cz/detail/13158191-oc-omega-brno-mesto.html"
+     }
+    ],
+    "url": "https://www.firmy.cz/Obchody-a-obchudky/Prodejci-potravin?x=16.6200073575448&y=49.1996388883815&rt=adresa"
+   },
+   "leisure": {
+    "data": [
+     {
+      "description": "Divadlo Neslyším",
+      "distance": 109.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/39",
+      "lat": 49.199562072753906,
+      "lines": [],
+      "lon": 16.624935150146484,
+      "name": "theater",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapDoIoZC5nIiS4Ho/05a0.jpeg",
+      "rating": 4,
+      "review_count": 1,
+      "source": "firm",
+      "source_id": 406578,
+      "url": "https://www.firmy.cz/detail/406578-divadlo-neslysim-brno-zabrdovice.html"
+     },
+     {
+      "description": "KLUB POSEIDON",
+      "distance": 144.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/144",
+      "lat": 49.201786041259766,
+      "lines": [],
+      "lon": 16.624242782592773,
+      "name": "sports",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapB6X1JDCvIi5eaP/91eb.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 340359,
+      "time": 177,
+      "url": "https://www.firmy.cz/detail/340359-klub-poseidon-brno-zabrdovice.html",
+      "walkDistance": 175
+     },
+     {
+      "description": "Dětské hřiště Hvězdička",
+      "distance": 277.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/204",
+      "lat": 49.2013022514,
+      "lines": [],
+      "lon": 16.6209389214,
+      "name": "playground",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_oV_A/kO7h3dRn21B5HqzU8CFjpop/2795.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "base",
+      "source_id": 2110249,
+      "url": "https://mapy.cz/zakladni?x=16.6209389214&y=49.2013022514&z=17&source=base&id=2110249"
+     },
+     {
+      "description": "Tron Laser Aréna",
+      "distance": 334.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/144",
+      "lat": 49.20333480834961,
+      "lines": [],
+      "lon": 16.62298583984375,
+      "name": "sports_2",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_p9_A/kY1K2LlXQCNqj2CXwF7SskW/9933.jpeg",
+      "rating": 5,
+      "review_count": 49,
+      "source": "firm",
+      "source_id": 12971375,
+      "url": "https://www.firmy.cz/detail/12971375-tron-laser-arena-brno-zabrdovice.html"
+     },
+     {
+      "description": "Jihomoravská krajská asociace Sport pro všechny",
+      "distance": 425.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/144",
+      "lat": 49.20425796508789,
+      "lines": [],
+      "lon": 16.62342071533203,
+      "name": "sports_3",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_H_D/ZvQBDIZ.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 1891144,
+      "url": "https://www.firmy.cz/detail/1891144-jihomoravska-krajska-asociace-sport-pro-vsechny-brno-zabrdovice.html"
+     },
+     {
+      "description": "Dětské hřiště Husovická",
+      "distance": 519.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/204",
+      "lat": 49.2042939131,
+      "lines": [],
+      "lon": 16.6287436712,
+      "name": "playground_2",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_QR_o/iSPmUh.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "base",
+      "source_id": 2095343,
+      "url": "https://mapy.cz/zakladni?x=16.6287436712&y=49.2042939131&z=17&source=base&id=2095343"
+     },
+     {
+      "description": "Divadlo Radost",
+      "distance": 523.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/39",
+      "lat": 49.19880676269531,
+      "lines": [],
+      "lon": 16.61784553527832,
+      "name": "theater_2",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_ob_A/nPTQKDwGerDgEH8BvdDwGdVE/974f.jpeg",
+      "rating": 4,
+      "review_count": 31,
+      "source": "firm",
+      "source_id": 396934,
+      "url": "https://www.firmy.cz/detail/396934-divadlo-radost-brno-zabrdovice.html"
+     },
+     {
+      "description": "Dětské hřiště v Dětské nemocnici",
+      "distance": 575.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/204",
+      "lat": 49.2032157335,
+      "lines": [],
+      "lon": 16.6178036481,
+      "name": "playground_3",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_oa_A/kPxAuWMbDHCL8cmBUuDkbVGx/7d6c.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "base",
+      "source_id": 2181154,
+      "url": "https://mapy.cz/zakladni?x=16.6178036481&y=49.2032157335&z=17&source=base&id=2181154"
+     },
+     {
+      "description": "ProART",
+      "distance": 582.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/39",
+      "lat": 49.20555877685547,
+      "lines": [],
+      "lon": 16.626670837402344,
+      "name": "theater_3",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_QL_T/iecF1o.jpeg",
+      "rating": 3,
+      "review_count": 1,
+      "source": "firm",
+      "source_id": 2639979,
+      "url": "https://www.firmy.cz/detail/2639979-proart-brno-zabrdovice.html"
+     },
+     {
+      "description": "TAURUS CLUB",
+      "distance": 583.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/144",
+      "lat": 49.197635650634766,
+      "lines": [],
+      "lon": 16.617847442626953,
+      "name": "sports_4",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_QO_Q/VBJJQ.jpeg",
+      "rating": 5,
+      "review_count": 1,
+      "source": "firm",
+      "source_id": 13278792,
+      "url": "https://www.firmy.cz/detail/13278792-taurus-club-brno-zabrdovice.html"
+     },
+     {
+      "description": "S.K. Knokaut Brno",
+      "distance": 636.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/144",
+      "lat": 49.2060432434082,
+      "lines": [],
+      "lon": 16.626773834228516,
+      "name": "sports_5",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XBJJGeG2WIi9k1x/6677.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 2651530,
+      "url": "https://www.firmy.cz/detail/2651530-s-k-knokaut-brno-brno-zabrdovice.html"
+     },
+     {
+      "description": "Taneční divadlo Mimi Fortunae",
+      "distance": 729.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/39",
+      "lat": 49.207054138183594,
+      "lines": [],
+      "lon": 16.623886108398438,
+      "name": "theater_4",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9Xv5GIFVrIiSTuH/f51c.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 396939,
+      "url": "https://www.firmy.cz/detail/396939-tanecni-divadlo-mimi-fortunae-brno-cerna-pole.html"
+     },
+     {
+      "description": "Dětské hřiště náměstí 28. října",
+      "distance": 866.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/204",
+      "lat": 49.2022630568,
+      "lines": [],
+      "lon": 16.6129479837,
+      "name": "playground_4",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_oV_A/nPt0vAiT3tClidNVvCBdC7T/bf6e.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "base",
+      "source_id": 2120307,
+      "url": "https://mapy.cz/zakladni?x=16.6129479837&y=49.2022630568&z=17&source=base&id=2120307"
+     },
+     {
+      "description": "Dětské hřiště u Janáčkova divadla",
+      "distance": 902.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/204",
+      "lat": 49.19812749229678,
+      "lines": [],
+      "lon": 16.61268810555339,
+      "name": "playground_5",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_QO_5/454IGD.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "base",
+      "source_id": 2217199,
+      "url": "https://mapy.cz/zakladni?x=16.61268810555339&y=49.19812749229678&z=17&source=base&id=2217199"
+     },
+     {
+      "description": "Mahenovo divadlo",
+      "distance": 941.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/39",
+      "lat": 49.19590759277344,
+      "lines": [],
+      "lon": 16.613693237304688,
+      "name": "theater_5",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_m3_A/nb4N2OmYQBbDJ7TIBdovGJ/b949.jpeg",
+      "rating": 5,
+      "review_count": 63,
+      "source": "firm",
+      "source_id": 661284,
+      "url": "https://www.firmy.cz/detail/661284-mahenovo-divadlo-brno-mesto.html"
+     },
+     {
+      "description": "Letní kino Brno na Dvoře MdB",
+      "distance": 1213.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/62",
+      "lat": 49.20112228393555,
+      "lines": [],
+      "lon": 16.607885360717773,
+      "name": "movies",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkD9XNhBKGIiSTgA/4d39.jpeg",
+      "rating": 1,
+      "review_count": 1,
+      "source": "firm",
+      "source_id": 13308736,
+      "url": "https://www.firmy.cz/detail/13308736-letni-kino-brno-na-dvore-mdb-brno-cerna-pole.html"
+     },
+     {
+      "description": "Univerzitní kino Scala",
+      "distance": 1238.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/62",
+      "lat": 49.1973991394043,
+      "lines": [],
+      "lon": 16.608200073242188,
+      "name": "movies_2",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_QI_k/HfGKR.jpeg",
+      "rating": 5,
+      "review_count": 20,
+      "source": "firm",
+      "source_id": 13188410,
+      "url": "https://www.firmy.cz/detail/13188410-univerzitni-kino-scala-brno-mesto.html"
+     },
+     {
+      "description": "Kino Sibiř",
+      "distance": 1416.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/62",
+      "lat": 49.211612701416016,
+      "lines": [],
+      "lon": 16.63410758972168,
+      "name": "movies_3",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkC3TSsFLnIi3PDC/8b7c.jpeg",
+      "rating": 5,
+      "review_count": 6,
+      "source": "firm",
+      "source_id": 13539955,
+      "url": "https://www.firmy.cz/detail/13539955-kino-sibir-brno-husovice.html"
+     },
+     {
+      "description": "Cinema City Velký Špalíček",
+      "distance": 1497.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/62",
+      "lat": 49.193180084228516,
+      "lines": [],
+      "lon": 16.607267379760742,
+      "name": "movies_4",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_E_C/7GIBmH.jpeg",
+      "rating": 4,
+      "review_count": 39,
+      "source": "firm",
+      "source_id": 2679905,
+      "url": "https://www.firmy.cz/detail/2679905-cinema-city-velky-spalicek-brno-mesto.html"
+     },
+     {
+      "description": "Letní kino Brno-střed",
+      "distance": 1596.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/62",
+      "lat": 49.19313430786133,
+      "lines": [],
+      "lon": 16.605714797973633,
+      "name": "movies_5",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapDnGE9DalIjDRtO/2010.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 13686284,
+      "url": "https://www.firmy.cz/detail/13686284-letni-kino-brno-stred-brno-mesto.html"
+     },
+     {
+      "description": "Katedrála sv. Petra a Pavla",
+      "distance": 1629.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/66",
+      "lat": 49.1910068565234,
+      "lines": [],
+      "lon": 16.6074955073544,
+      "name": "sightseeing",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_of_A/kPRtHkVQLlTJ3VBVcE2hPIv/cc8d.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "base",
+      "source_id": 1702832,
+      "url": "https://mapy.cz/zakladni?x=16.6074955073544&y=49.1910068565234&z=17&source=base&id=1702832"
+     },
+     {
+      "description": "Pravoslavný chrám svatého Václava",
+      "distance": 2145.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/66",
+      "lat": 49.196568521478,
+      "lines": [],
+      "lon": 16.5956593286679,
+      "name": "sightseeing_2",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_ob_A/kBj94XhVwB3TlOBBMD2XV88/40c8.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "base",
+      "source_id": 2037329,
+      "url": "https://mapy.cz/zakladni?x=16.5956593286679&y=49.196568521478&z=17&source=base&id=2037329"
+     },
+     {
+      "description": "Bazilika Nanebevzetí Panny Marie",
+      "distance": 2383.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/66",
+      "lat": 49.1919010628131,
+      "lines": [],
+      "lon": 16.5945181867729,
+      "name": "sightseeing_3",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_qH_A/kb4JgeTdk3RI9CE5GIbEu7q/499f.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "base",
+      "source_id": 2076852,
+      "url": "https://mapy.cz/zakladni?x=16.5945181867729&y=49.1919010628131&z=17&source=base&id=2076852"
+     },
+     {
+      "description": "Cesta rákosím",
+      "distance": 3947.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/368",
+      "lat": 49.2165883333,
+      "lines": [],
+      "lon": 16.6729975,
+      "name": "natural_attraction",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_qH_A/nQO0xPd86TDi9WNClJKIPZMtZ/fb9e.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "base",
+      "source_id": 2112597,
+      "url": "https://mapy.cz/zakladni?x=16.6729975&y=49.2165883333&z=17&source=base&id=2112597"
+     },
+     {
+      "description": "Přírodní zahrada U Smrku",
+      "distance": 4072.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/368",
+      "lat": 49.22807918152045,
+      "lines": [],
+      "lon": 16.58765420430356,
+      "name": "natural_attraction_2",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_F_I/JYLDNj.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "base",
+      "source_id": 2324158,
+      "url": "https://mapy.cz/zakladni?x=16.58765420430356&y=49.22807918152045&z=17&source=base&id=2324158"
+     },
+     {
+      "description": "Koniklecová louka",
+      "distance": 5615.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/368",
+      "lat": 49.1834285644,
+      "lines": [],
+      "lon": 16.5518474579,
+      "name": "natural_attraction_3",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_QR_t/3Nl9jp.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "base",
+      "source_id": 1921318,
+      "url": "https://mapy.cz/zakladni?x=16.5518474579&y=49.1834285644&z=17&source=base&id=1921318"
+     },
+     {
+      "description": "Lesní palouk U Luže",
+      "distance": 6727.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/368",
+      "lat": 49.2586022751,
+      "lines": [],
+      "lon": 16.6504154233,
+      "name": "natural_attraction_4",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_QQ_8/BEx3ok.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "base",
+      "source_id": 1892606,
+      "url": "https://mapy.cz/zakladni?x=16.6504154233&y=49.2586022751&z=17&source=base&id=1892606"
+     },
+     {
+      "description": "Významný krajinný prvek Mokrohorské meze",
+      "distance": 7400.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/368",
+      "lat": 49.2629694,
+      "lines": [],
+      "lon": 16.5893697,
+      "name": "natural_attraction_5",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_QI_2/z3FLDs.png",
+      "rating": -1,
+      "review_count": 0,
+      "source": "base",
+      "source_id": 2560754,
+      "url": "https://mapy.cz/zakladni?x=16.5893697&y=49.2629694&z=17&source=base&id=2560754"
+     }
+    ],
+    "url": "https://mapy.cz/zakladni?x=16.6200073575448&y=49.1996388883815&z=16&q=volny%20%C4%8Das"
+   },
+   "parcel_lockers": {
+    "data": [
+     {
+      "description": "AlzaBox",
+      "distance": 63.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/518",
+      "lat": 49.20100784301758,
+      "lines": [],
+      "lon": 16.624969482421875,
+      "name": "parcel_locker",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkDnKFtQn5IkF9M1/0021.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 13784651,
+      "time": 65,
+      "url": "https://www.firmy.cz/detail/13784651-alzabox-brno-zabrdovice.html",
+      "walkDistance": 67
+     },
+     {
+      "description": "PPL Parcelbox",
+      "distance": 69.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/518",
+      "lat": 49.20102310180664,
+      "lines": [],
+      "lon": 16.625093460083008,
+      "name": "parcel_locker_2",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkC3TSsQwQIkI4Is/c0d2.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 14103814,
+      "url": "https://www.firmy.cz/detail/14103814-ppl-parcelbox-brno-zabrdovice.html"
+     },
+     {
+      "description": "Z-BOX",
+      "distance": 118.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/518",
+      "lat": 49.20148849487305,
+      "lines": [],
+      "lon": 16.623929977416992,
+      "name": "parcel_locker_3",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCeXV2QU1IkF9D2/9aa5.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 14046917,
+      "url": "https://www.firmy.cz/detail/14046917-z-box-brno-zabrdovice.html"
+     },
+     {
+      "description": "PPL Parcelbox",
+      "distance": 121.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/518",
+      "lat": 49.20123291015625,
+      "lines": [],
+      "lon": 16.625804901123047,
+      "name": "parcel_locker_4",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCLGEXLWSIkF9F1/168d.jpeg",
+      "rating": 1,
+      "review_count": 1,
+      "source": "firm",
+      "source_id": 13877410,
+      "url": "https://www.firmy.cz/detail/13877410-ppl-parcelbox-brno-zabrdovice.html"
+     },
+     {
+      "description": "AlzaBox",
+      "distance": 162.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/518",
+      "lat": 49.19975280761719,
+      "lines": [],
+      "lon": 16.62645149230957,
+      "name": "parcel_locker_5",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_QJ_m/y9PME.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 13351051,
+      "url": "https://www.firmy.cz/detail/13351051-alzabox-brno-zabrdovice.html"
+     }
+    ],
+    "url": "https://mapy.com/cs/zakladni?q=V%C3%BDdejn%C3%AD%20box&cat=1&x=16.6200073575448&y=49.1996388883815&z=16"
+   },
+   "restaurants": {
+    "data": [
+     {
+      "description": "Kavárna BENG",
+      "distance": 86.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/38",
+      "lat": 49.200584411621094,
+      "lines": [],
+      "lon": 16.623376846313477,
+      "name": "candy_shop",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCeXV2BO7Ii3AQ5/243c.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 13123597,
+      "url": "https://www.firmy.cz/detail/13123597-kavarna-beng-brno-zabrdovice.html"
+     },
+     {
+      "description": "Carmel",
+      "distance": 297.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/133",
+      "lat": 49.20247268676758,
+      "lines": [],
+      "lon": 16.6273250579834,
+      "name": "restaurant",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_QI_y/KE5RZI.jpeg",
+      "rating": 4,
+      "review_count": 12,
+      "source": "firm",
+      "source_id": 13236530,
+      "time": 340,
+      "url": "https://www.firmy.cz/detail/13236530-carmel-brno-zabrdovice.html",
+      "walkDistance": 378
+     },
+     {
+      "description": "EFI Hostinec Stará Tkalcovna",
+      "distance": 317.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/133",
+      "lat": 49.19963455200195,
+      "lines": [],
+      "lon": 16.620407104492188,
+      "name": "restaurant_2",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_QO_7/jcErvU.jpeg",
+      "rating": 5,
+      "review_count": 19,
+      "source": "firm",
+      "source_id": 2132371,
+      "url": "https://www.firmy.cz/detail/2132371-efi-hostinec-stara-tkalcovna-brno-zabrdovice.html"
+     },
+     {
+      "description": "PIZZA & GRILL DI MAMMA",
+      "distance": 353.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/133",
+      "lat": 49.19865417480469,
+      "lines": [],
+      "lon": 16.620622634887695,
+      "name": "restaurant_3",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkD9XNhNlVIkFkn7/b64e.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 13328537,
+      "url": "https://www.firmy.cz/detail/13328537-pizza-grill-di-mamma-brno-zabrdovice.html"
+     },
+     {
+      "description": "Hostinec Zábrdovice",
+      "distance": 402.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/362",
+      "lat": 49.20368194580078,
+      "lines": [],
+      "lon": 16.621910095214844,
+      "name": "tavern",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XBJJGeC0PIiS3zt/6e17.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 13137003,
+      "url": "https://www.firmy.cz/detail/13137003-hostinec-zabrdovice-brno-zabrdovice.html"
+     },
+     {
+      "description": "POMè",
+      "distance": 413.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/133",
+      "lat": 49.2040901184082,
+      "lines": [],
+      "lon": 16.623027801513672,
+      "name": "restaurant_4",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_qF_B/kcKfrMAkFnIwlDw6H6Kxoq/ff65.heif",
+      "rating": 5,
+      "review_count": 17,
+      "source": "firm",
+      "source_id": 13703144,
+      "url": "https://www.firmy.cz/detail/13703144-pome-brno-zabrdovice.html"
+     },
+     {
+      "description": "Spicy pizza",
+      "distance": 440.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/133",
+      "lat": 49.20173645019531,
+      "lines": [],
+      "lon": 16.630306243896484,
+      "name": "restaurant_5",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9XCEr2aE9PIiUHc1/3399.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 13342383,
+      "url": "https://www.firmy.cz/detail/13342383-spicy-pizza-brno-zabrdovice.html"
+     },
+     {
+      "description": "Hospoda CLUBWASH: Brno",
+      "distance": 490.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/362",
+      "lat": 49.199501037597656,
+      "lines": [],
+      "lon": 16.617990493774414,
+      "name": "tavern_2",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapCfxstCasIi5Qz5/97ae.jpeg",
+      "rating": 4,
+      "review_count": 2,
+      "source": "firm",
+      "source_id": 13152710,
+      "url": "https://www.firmy.cz/detail/13152710-hospoda-clubwash-brno-brno-zabrdovice.html"
+     },
+     {
+      "description": "Cukrový krámek",
+      "distance": 504.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/38",
+      "lat": 49.19972229003906,
+      "lines": [],
+      "lon": 16.631385803222656,
+      "name": "candy_shop_2",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_qB_A/nCTUX1iX5CNPfpByWXGqV8yr/3970.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 13971342,
+      "url": "https://www.firmy.cz/detail/13971342-cukrovy-kramek-brno-zabrdovice.html"
+     },
+     {
+      "description": "U Vodičků",
+      "distance": 597.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/362",
+      "lat": 49.20566177368164,
+      "lines": [],
+      "lon": 16.622215270996094,
+      "name": "tavern_3",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_oX_A/nPw2pRkMOeBQpVfVlCm8BsE/a00f.jpeg",
+      "rating": 5,
+      "review_count": 25,
+      "source": "firm",
+      "source_id": 13354632,
+      "url": "https://www.firmy.cz/detail/13354632-u-vodicku-brno-cerna-pole.html"
+     },
+     {
+      "description": "Pivnice Na Šrébráku",
+      "distance": 643.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/362",
+      "lat": 49.206146240234375,
+      "lines": [],
+      "lon": 16.6225643157959,
+      "name": "tavern_4",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_oY_A/kBkJRwehYDsMiMlKC3EI97/b307.jpeg",
+      "rating": 5,
+      "review_count": 13,
+      "source": "firm",
+      "source_id": 13112241,
+      "url": "https://www.firmy.cz/detail/13112241-pivnice-na-srebraku-brno-cerna-pole.html"
+     },
+     {
+      "description": "U Dáji",
+      "distance": 708.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/362",
+      "lat": 49.20103454589844,
+      "lines": [],
+      "lon": 16.634260177612305,
+      "name": "tavern_5",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_p9_A/nCTUX1iX5BWZuTMQEGLWGwq/e18a.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 13982076,
+      "url": "https://www.firmy.cz/detail/13982076-u-daji-brno-zabrdovice.html"
+     },
+     {
+      "description": "Caffé Trieste",
+      "distance": 715.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/38",
+      "lat": 49.19867706298828,
+      "lines": [],
+      "lon": 16.615127563476562,
+      "name": "candy_shop_3",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_H_D/XtfBix8.jpeg",
+      "rating": 5,
+      "review_count": 10,
+      "source": "firm",
+      "source_id": 12954725,
+      "url": "https://www.firmy.cz/detail/12954725-caffe-trieste-brno-zabrdovice.html"
+     },
+     {
+      "description": "cukrárna BezCukru",
+      "distance": 1080.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/38",
+      "lat": 49.1945915222168,
+      "lines": [],
+      "lon": 16.612768173217773,
+      "name": "candy_shop_4",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_QK_0/kRyGHr.jpeg",
+      "rating": 5,
+      "review_count": 21,
+      "source": "firm",
+      "source_id": 13284369,
+      "url": "https://www.firmy.cz/detail/13284369-cukrarna-bezcukru-brno-mesto.html"
+     },
+     {
+      "description": "Profík & Trolík | Japonská cukrárna",
+      "distance": 1121.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/38",
+      "lat": 49.19540023803711,
+      "lines": [],
+      "lon": 16.61125373840332,
+      "name": "candy_shop_5",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_p9_A/nCTUX1iX5CDciVixF791aO/b851.jpeg",
+      "rating": 5,
+      "review_count": 7,
+      "source": "firm",
+      "source_id": 13949538,
+      "url": "https://www.firmy.cz/detail/13949538-profik-trolik-japonska-cukrarna-brno-mesto.html"
+     }
+    ],
+    "url": "https://www.firmy.cz/Restauracni-a-pohostinske-sluzby?x=16.6200073575448&y=49.1996388883815&rt=adresa"
+   },
+   "schools": {
+    "data": [
+     {
+      "description": "Střední škola umění a designu a Vyšší odborná škola Brno",
+      "distance": 198.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/142",
+      "lat": 49.20228958129883,
+      "lines": [],
+      "lon": 16.624326705932617,
+      "name": "school",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkD9XNhEBDIi9k0K/2a62.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 12704470,
+      "time": 247,
+      "url": "https://www.firmy.cz/detail/12704470-stredni-skola-umeni-a-designu-a-vyssi-odborna-skola-brno-brno-zabrdovice.html",
+      "walkDistance": 238
+     },
+     {
+      "description": "Mateřská škola Brno, Francouzská 50",
+      "distance": 320.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/412",
+      "lat": 49.202003479003906,
+      "lines": [],
+      "lon": 16.62078285217285,
+      "name": "kindergarten",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_oV_A/naUHOyYNpBsBluXQCFjb6M/0d9a.jpeg",
+      "rating": 2,
+      "review_count": 3,
+      "source": "firm",
+      "source_id": 2281537,
+      "time": 488,
+      "url": "https://www.firmy.cz/detail/2281537-materska-skola-brno-francouzska-50-brno-zabrdovice.html",
+      "walkDistance": 461
+     },
+     {
+      "description": "Střední zdravotnická škola a Vyšší odborná škola zdravotnická Brno, Merhautova",
+      "distance": 451.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/142",
+      "lat": 49.204471588134766,
+      "lines": [],
+      "lon": 16.623186111450195,
+      "name": "school_2",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_H_D/jm0HqI.jpeg",
+      "rating": 2,
+      "review_count": 3,
+      "source": "firm",
+      "source_id": 360976,
+      "url": "https://www.firmy.cz/detail/360976-stredni-zdravotnicka-skola-a-vyssi-odborna-skola-zdravotnicka-brno-merhautova-brno-cerna-pole.html"
+     },
+     {
+      "description": "MŠ Brno, Vranovská",
+      "distance": 463.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/412",
+      "lat": 49.20464324951172,
+      "lines": [],
+      "lon": 16.62539291381836,
+      "name": "kindergarten_2",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkC3TSsCKBIiThB6/48ce.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 12852979,
+      "url": "https://www.firmy.cz/detail/12852979-ms-brno-vranovska-brno-zabrdovice.html"
+     },
+     {
+      "description": "ZŠ Brno, Vranovská",
+      "distance": 463.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/142",
+      "lat": 49.20464324951172,
+      "lines": [],
+      "lon": 16.62539291381836,
+      "name": "school_3",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_H_D/cUvObJ.jpeg",
+      "rating": 5,
+      "review_count": 1,
+      "source": "firm",
+      "source_id": 726314,
+      "url": "https://www.firmy.cz/detail/726314-zs-brno-vranovska-brno-zabrdovice.html"
+     },
+     {
+      "description": "MŠ Dituška",
+      "distance": 506.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/412",
+      "lat": 49.20039749145508,
+      "lines": [],
+      "lon": 16.61759376525879,
+      "name": "kindergarten_3",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkP4pDFBBIi44Lc/cd99.jpeg",
+      "rating": 5,
+      "review_count": 1,
+      "source": "firm",
+      "source_id": 2535732,
+      "url": "https://www.firmy.cz/detail/2535732-ms-dituska-brno-zabrdovice.html"
+     },
+     {
+      "description": "ZŠ a MŠ Brno, Merhautova",
+      "distance": 528.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/412",
+      "lat": 49.20525360107422,
+      "lines": [],
+      "lon": 16.624147415161133,
+      "name": "kindergarten_4",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_H_D/VI9Hpu.jpeg",
+      "rating": 5,
+      "review_count": 1,
+      "source": "firm",
+      "source_id": 2545122,
+      "url": "https://www.firmy.cz/detail/2545122-zs-a-ms-brno-merhautova-brno-cerna-pole.html"
+     },
+     {
+      "description": "ZŠ a MŠ Brno, Merhautova",
+      "distance": 528.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/142",
+      "lat": 49.20525360107422,
+      "lines": [],
+      "lon": 16.624147415161133,
+      "name": "school_4",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_G_C/ghZHvN.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 356524,
+      "url": "https://www.firmy.cz/detail/356524-zs-a-ms-brno-merhautova-brno-cerna-pole.html"
+     },
+     {
+      "description": "ZUŠ PhDr. Zbyňka Mrkose Brno, Merhautova",
+      "distance": 528.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/142",
+      "lat": 49.20525360107422,
+      "lines": [],
+      "lon": 16.624147415161133,
+      "name": "school_5",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/n10alaFkBvRVLIglIjdbq2/94b7.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 2644717,
+      "url": "https://www.firmy.cz/detail/2644717-zus-phdr-zbynka-mrkose-brno-merhautova-brno-cerna-pole.html"
+     },
+     {
+      "description": "MŠ Brno, Černopolní",
+      "distance": 530.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/412",
+      "lat": 49.202022552490234,
+      "lines": [],
+      "lon": 16.61763572692871,
+      "name": "kindergarten_5",
+      "photo_url": "https://d48-a.sdn.cz/d_48/c_img_oV_A/naUHOyYNp3uqfXsCFjBSv/13ff.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "firm",
+      "source_id": 1447202,
+      "url": "https://www.firmy.cz/detail/1447202-ms-brno-cernopolni-brno-zabrdovice.html"
+     }
+    ],
+    "url": "https://www.firmy.cz/Instituce-a-urady/Vzdelavaci-instituce?x=16.6200073575448&y=49.1996388883815&rt=adresa"
+   },
+   "transport": {
+    "data": [
+     {
+      "description": "Tkalcovská",
+      "distance": 118.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/155",
+      "lat": 49.2001812046,
+      "lines": [
+       {
+        "departure_direction": -1,
+        "line_id": "L2D99",
+        "line_label": "2",
+        "poi_id": 15205466,
+        "terminus": "Stará osada",
+        "type": "tram"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "L4D99",
+        "line_label": "4",
+        "poi_id": 15205466,
+        "terminus": "Babická",
+        "type": "tram"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "L7D99",
+        "line_label": "7",
+        "poi_id": 15205466,
+        "terminus": "Zemědělská",
+        "type": "tram"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "L94D99",
+        "line_label": "N94",
+        "poi_id": 15205466,
+        "terminus": "Babická",
+        "type": "bus"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "L97D99",
+        "line_label": "N97",
+        "poi_id": 15205466,
+        "terminus": "Líšeň, hřbitov",
+        "type": "bus"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "L99D99",
+        "line_label": "N99",
+        "poi_id": 15205466,
+        "terminus": "Jírova",
+        "type": "bus"
+       }
+      ],
+      "lon": 16.6260982779,
+      "name": "tram",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_QI_2/nwXnZp.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15205466,
+      "time": 150,
+      "url": "https://mapy.cz/zakladni?x=16.6260982779&y=49.2001812046&z=17&source=pubt&id=15205466",
+      "walkDistance": 167
+     },
+     {
+      "description": "Tkalcovská",
+      "distance": 123.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/155",
+      "lat": 49.1998267321,
+      "lines": [
+       {
+        "departure_direction": 1,
+        "line_id": "L2D99",
+        "line_label": "2",
+        "poi_id": 15205467,
+        "terminus": "Modřice, smyčka",
+        "type": "tram"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "L4D99",
+        "line_label": "4",
+        "poi_id": 15205467,
+        "terminus": "Náměstí Míru",
+        "type": "tram"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "L7D99",
+        "line_label": "7",
+        "poi_id": 15205467,
+        "terminus": "Starý Lískovec, smyčka",
+        "type": "tram"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "L94D99",
+        "line_label": "N94",
+        "poi_id": 15205467,
+        "terminus": "Modřice, smyčka",
+        "type": "bus"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "L97D99",
+        "line_label": "N97",
+        "poi_id": 15205467,
+        "terminus": "Jírovcova",
+        "type": "bus"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "L99D99",
+        "line_label": "N99",
+        "poi_id": 15205467,
+        "terminus": "Technologický park",
+        "type": "bus"
+       }
+      ],
+      "lon": 16.6258773054,
+      "name": "tram_2",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_QM_l/dxIBoe.mpo",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15205467,
+      "url": "https://mapy.cz/zakladni?x=16.6258773054&y=49.1998267321&z=17&source=pubt&id=15205467"
+     },
+     {
+      "description": "Jugoslávská",
+      "distance": 369.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/155",
+      "lat": 49.2038306339,
+      "lines": [
+       {
+        "departure_direction": -1,
+        "line_id": "L3D99",
+        "line_label": "3",
+        "poi_id": 15205460,
+        "terminus": "Stará osada",
+        "type": "tram"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "L7D99",
+        "line_label": "7",
+        "poi_id": 15205460,
+        "terminus": "Starý Lískovec, smyčka",
+        "type": "tram"
+       }
+      ],
+      "lon": 16.6243851691,
+      "name": "tram_3",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_gU_4/hJmMfy.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15205460,
+      "url": "https://mapy.cz/zakladni?x=16.6243851691&y=49.2038306339&z=17&source=pubt&id=15205460"
+     },
+     {
+      "description": "Vojenská nemocnice",
+      "distance": 409.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/155",
+      "lat": 49.20248689414893,
+      "lines": [
+       {
+        "departure_direction": 1,
+        "line_id": "L2D99",
+        "line_label": "2",
+        "poi_id": 15205465,
+        "terminus": "Modřice, smyčka",
+        "type": "tram"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "L3D99",
+        "line_label": "3",
+        "poi_id": 15205465,
+        "terminus": "Rakovecká",
+        "type": "tram"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "L97D99",
+        "line_label": "N97",
+        "poi_id": 15205465,
+        "terminus": "Jírovcova",
+        "type": "bus"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "L99D99",
+        "line_label": "N99",
+        "poi_id": 15205465,
+        "terminus": "Technologický park",
+        "type": "bus"
+       }
+      ],
+      "lon": 16.6293037980092,
+      "name": "tram_4",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_QJ_0/NQDLA5.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15205465,
+      "url": "https://mapy.cz/zakladni?x=16.6293037980092&y=49.20248689414893&z=17&source=pubt&id=15205465"
+     },
+     {
+      "description": "Jugoslávská",
+      "distance": 415.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/155",
+      "lat": 49.2042262596,
+      "lines": [
+       {
+        "departure_direction": 1,
+        "line_id": "L3D99",
+        "line_label": "3",
+        "poi_id": 15205461,
+        "terminus": "Rakovecká",
+        "type": "tram"
+       }
+      ],
+      "lon": 16.6240789333,
+      "name": "tram_5",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_QM_n/TJTIX8.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15205461,
+      "url": "https://mapy.cz/zakladni?x=16.6240789333&y=49.2042262596&z=17&source=pubt&id=15205461"
+     },
+     {
+      "description": "Tomáškova",
+      "distance": 522.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/198",
+      "lat": 49.1995750862185,
+      "lines": [
+       {
+        "departure_direction": -1,
+        "line_id": "L64D99",
+        "line_label": "64",
+        "poi_id": 15699474,
+        "terminus": "Červený písek",
+        "type": "bus"
+       }
+      ],
+      "lon": 16.6316003565287,
+      "name": "bus_public_transport",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9X4WaKF2hIiUiRJ/3dae.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15699474,
+      "time": 726,
+      "url": "https://mapy.cz/zakladni?x=16.6316003565287&y=49.1995750862185&z=17&source=pubt&id=15699474",
+      "walkDistance": 789
+     },
+     {
+      "description": "Tomáškova",
+      "distance": 566.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/198",
+      "lat": 49.1987125539575,
+      "lines": [
+       {
+        "departure_direction": 1,
+        "line_id": "L64D99",
+        "line_label": "64",
+        "poi_id": 15699473,
+        "terminus": "Chrlice, smyčka",
+        "type": "bus"
+       }
+      ],
+      "lon": 16.6318430928745,
+      "name": "bus_public_transport_2",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/kcJT5HGapQVacDLBIiUiSU/156e.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15699473,
+      "url": "https://mapy.cz/zakladni?x=16.6318430928745&y=49.1987125539575&z=17&source=pubt&id=15699473"
+     },
+     {
+      "description": "Uzavřená",
+      "distance": 753.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/198",
+      "lat": 49.1969568368011,
+      "lines": [
+       {
+        "departure_direction": -1,
+        "line_id": "L64D99",
+        "line_label": "64",
+        "poi_id": 15205202,
+        "terminus": "Červený písek",
+        "type": "bus"
+       }
+      ],
+      "lon": 16.6333827916072,
+      "name": "bus_public_transport_3",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_QK_BE/FOaEj.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15205202,
+      "url": "https://mapy.cz/zakladni?x=16.6333827916072&y=49.1969568368011&z=17&source=pubt&id=15205202"
+     },
+     {
+      "description": "Náměstí 28. října",
+      "distance": 774.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/198",
+      "lat": 49.201509021,
+      "lines": [
+       {
+        "departure_direction": -1,
+        "line_id": "L67D99",
+        "line_label": "67",
+        "poi_id": 15205470,
+        "terminus": "Jundrov",
+        "type": "bus"
+       }
+      ],
+      "lon": 16.6140095298,
+      "name": "bus_public_transport_4",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_oW_A/nO1SBfAluiDshGGr2CTl6Pg/4808.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15205470,
+      "url": "https://mapy.cz/zakladni?x=16.6140095298&y=49.201509021&z=17&source=pubt&id=15205470"
+     },
+     {
+      "description": "Uzavřená",
+      "distance": 782.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/198",
+      "lat": 49.1965394406212,
+      "lines": [
+       {
+        "departure_direction": 1,
+        "line_id": "L64D99",
+        "line_label": "64",
+        "poi_id": 15205203,
+        "terminus": "Chrlice, smyčka",
+        "type": "bus"
+       }
+      ],
+      "lon": 16.6334376780023,
+      "name": "bus_public_transport_5",
+      "photo_url": "https://d18-a.sdn.cz/d_18/c_img_qI_A/oPvYHKMQ9X4WaKFxjIiUiRw/1b35.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15205203,
+      "url": "https://mapy.cz/zakladni?x=16.6334376780023&y=49.1965394406212&z=17&source=pubt&id=15205203"
+     },
+     {
+      "description": "Brno-Židenice",
+      "distance": 929.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/169",
+      "lat": 49.2042037385,
+      "lines": [
+       {
+        "departure_direction": -1,
+        "line_id": "JM-R12",
+        "line_label": "R12",
+        "poi_id": 15213454,
+        "terminus": "Frenštát pod Radhoštěm",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "JM-S2",
+        "line_label": "S2",
+        "poi_id": 15213454,
+        "terminus": "Letovice",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "JM-S2",
+        "line_label": "S2",
+        "poi_id": 15213454,
+        "terminus": "Holubice",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "JM-S3",
+        "line_label": "S3",
+        "poi_id": 15213454,
+        "terminus": "Tišnov",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "JM-S3",
+        "line_label": "S3",
+        "poi_id": 15213454,
+        "terminus": "Židlochovice",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "JM-S6",
+        "line_label": "S6",
+        "poi_id": 15213454,
+        "terminus": "Uherské Hradiště",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "JM-S6",
+        "line_label": "S6",
+        "poi_id": 15213454,
+        "terminus": "Brno hlavní nádraží",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "R9",
+        "line_label": "R9",
+        "poi_id": 15213454,
+        "terminus": "Brno dolní nádraží",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1030",
+        "line_label": "RJ 1030",
+        "poi_id": 15213454,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1031",
+        "line_label": "RJ 1031",
+        "poi_id": 15213454,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1032",
+        "line_label": "RJ 1032",
+        "poi_id": 15213454,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1033",
+        "line_label": "RJ 1033",
+        "poi_id": 15213454,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1034",
+        "line_label": "RJ 1034",
+        "poi_id": 15213454,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1035",
+        "line_label": "RJ 1035",
+        "poi_id": 15213454,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1036",
+        "line_label": "RJ 1036",
+        "poi_id": 15213454,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1037",
+        "line_label": "RJ 1037",
+        "poi_id": 15213454,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1040",
+        "line_label": "RJ 1040",
+        "poi_id": 15213454,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1041",
+        "line_label": "RJ 1041",
+        "poi_id": 15213454,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1042",
+        "line_label": "RJ 1042",
+        "poi_id": 15213454,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1043",
+        "line_label": "RJ 1043",
+        "poi_id": 15213454,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1044",
+        "line_label": "RJ 1044",
+        "poi_id": 15213454,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1045",
+        "line_label": "RJ 1045",
+        "poi_id": 15213454,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1046",
+        "line_label": "RJ 1046",
+        "poi_id": 15213454,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1047",
+        "line_label": "RJ 1047",
+        "poi_id": 15213454,
+        "terminus": "Bratislava hl.st.",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1048",
+        "line_label": "RJ 1048",
+        "poi_id": 15213454,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1049",
+        "line_label": "RJ 1049",
+        "poi_id": 15213454,
+        "terminus": "Brno hlavní nádraží",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1050",
+        "line_label": "RJ 1050",
+        "poi_id": 15213454,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1051",
+        "line_label": "RJ 1051",
+        "poi_id": 15213454,
+        "terminus": "Brno hlavní nádraží",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1052",
+        "line_label": "RJ 1052",
+        "poi_id": 15213454,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1053",
+        "line_label": "RJ 1053",
+        "poi_id": 15213454,
+        "terminus": "Brno hlavní nádraží",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "Sp_1781",
+        "line_label": "Sp 1781",
+        "poi_id": 15213454,
+        "terminus": "Brno hlavní nádraží",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "ZL-Sp5",
+        "line_label": "Sp5",
+        "poi_id": 15213454,
+        "terminus": "Brno hlavní nádraží",
+        "type": "vlak"
+       }
+      ],
+      "lon": 16.6360225534,
+      "name": "train",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_m3_A/nPt0vAiT3tDo5YujoB0fVG1/0860.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15213454,
+      "time": 1169,
+      "url": "https://mapy.cz/zakladni?x=16.6360225534&y=49.2042037385&z=17&source=pubt&id=15213454",
+      "walkDistance": 1281
+     },
+     {
+      "description": "Brno-Černovice",
+      "distance": 1372.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/169",
+      "lat": 49.1889655555,
+      "lines": [
+       {
+        "departure_direction": 1,
+        "line_id": "JM-S6",
+        "line_label": "S6",
+        "poi_id": 15698461,
+        "terminus": "Brno hlavní nádraží",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "JM-S6",
+        "line_label": "S6",
+        "poi_id": 15698461,
+        "terminus": "Staré Město u Uherského Hradiště",
+        "type": "vlak"
+       }
+      ],
+      "lon": 16.6312067531,
+      "name": "train_2",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_G_l/XNBEcL.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15698461,
+      "url": "https://mapy.cz/zakladni?x=16.6312067531&y=49.1889655555&z=17&source=pubt&id=15698461"
+     },
+     {
+      "description": "Brno hlavní nádraží",
+      "distance": 1396.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/169",
+      "lat": 49.1905819126,
+      "lines": [
+       {
+        "departure_direction": -1,
+        "line_id": "10-A14-j26-1",
+        "line_label": "RJ 256",
+        "poi_id": 15211057,
+        "terminus": "Praha hlavní nádraží",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "10-A4-j26-1",
+        "line_label": "RJX 254",
+        "poi_id": 15211057,
+        "terminus": "Praha hlavní nádraží",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "10-CZ1-j26-1",
+        "line_label": "RJ 258",
+        "poi_id": 15211057,
+        "terminus": "Praha hlavní nádraží",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "10-CZ3-j26-1",
+        "line_label": "RJ 51",
+        "poi_id": 15211057,
+        "terminus": "Wien Hbf",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "10-CZ3-j27-1",
+        "line_label": "RJ 250",
+        "poi_id": 15211057,
+        "terminus": "S+U Berlin Hauptbahnhof",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "10-CZ5-j26-1",
+        "line_label": "RJX 251",
+        "poi_id": 15211057,
+        "terminus": "Wien Hbf",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "10-CZ5-j27-1",
+        "line_label": "RJ 251",
+        "poi_id": 15211057,
+        "terminus": "Wien Hbf",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "12-CZ5-j26-1",
+        "line_label": "NJ 456",
+        "poi_id": 15211057,
+        "terminus": "S+U Berlin Hauptbahnhof",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "12-CZ5-j26-1",
+        "line_label": "NJ 456",
+        "poi_id": 15211057,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "162804_102",
+        "line_label": "EN 40476",
+        "poi_id": 15211057,
+        "terminus": "Děčín hlavní nádraží",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "162804_102",
+        "line_label": "EN 40476",
+        "poi_id": 15211057,
+        "terminus": "Budapest-Nyugati",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "232602_102",
+        "line_label": "NJ 457",
+        "poi_id": 15211057,
+        "terminus": "Wien Hbf",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "6697548_101",
+        "line_label": "27",
+        "poi_id": 15211057,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "7136528_101",
+        "line_label": "RJ 251",
+        "poi_id": 15211057,
+        "terminus": "Štúrovo",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "7136528_101",
+        "line_label": "RJ 251",
+        "poi_id": 15211057,
+        "terminus": "Děčín hlavní nádraží",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "Ex3",
+        "line_label": "Ex3",
+        "poi_id": 15211057,
+        "terminus": "Praha hlavní nádraží",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "Ex3",
+        "line_label": "Ex3",
+        "poi_id": 15211057,
+        "terminus": "Wien Hbf",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "Ex5",
+        "line_label": "Ex5",
+        "poi_id": 15211057,
+        "terminus": "Wien Hbf",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "JM-R12",
+        "line_label": "R12",
+        "poi_id": 15211057,
+        "terminus": "Frenštát pod Radhoštěm",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "JM-R13",
+        "line_label": "R13",
+        "poi_id": 15211057,
+        "terminus": "Šatov",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "JM-R13",
+        "line_label": "R13",
+        "poi_id": 15211057,
+        "terminus": "Hodonín",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "JM-R19",
+        "line_label": "R19",
+        "poi_id": 15211057,
+        "terminus": "Česká Třebová",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "JM-R54",
+        "line_label": "R54",
+        "poi_id": 15211057,
+        "terminus": "Třebíč",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "JM-S2",
+        "line_label": "S2",
+        "poi_id": 15211057,
+        "terminus": "Letovice",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "JM-S2",
+        "line_label": "S2",
+        "poi_id": 15211057,
+        "terminus": "Holubice",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "JM-S3",
+        "line_label": "S3",
+        "poi_id": 15211057,
+        "terminus": "Židlochovice",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "JM-S3",
+        "line_label": "S3",
+        "poi_id": 15211057,
+        "terminus": "Tišnov",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "JM-S4",
+        "line_label": "S4",
+        "poi_id": 15211057,
+        "terminus": "Zastávka u Brna",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "JM-S41",
+        "line_label": "S41",
+        "poi_id": 15211057,
+        "terminus": "Bohutice",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "JM-S6",
+        "line_label": "S6",
+        "poi_id": 15211057,
+        "terminus": "Staré Město u Uherského Hradiště",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "NJ_456",
+        "line_label": "NJ 456",
+        "poi_id": 15211057,
+        "terminus": "S+U Berlin Hauptbahnhof",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "NJ_457",
+        "line_label": "NJ 457",
+        "poi_id": 15211057,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "R11",
+        "line_label": "R11",
+        "poi_id": 15211057,
+        "terminus": "České Budějovice",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "R12",
+        "line_label": "R12",
+        "poi_id": 15211057,
+        "terminus": "Šumperk",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "R13",
+        "line_label": "R13",
+        "poi_id": 15211057,
+        "terminus": "Olomouc hlavní nádraží",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "R19",
+        "line_label": "R19",
+        "poi_id": 15211057,
+        "terminus": "Praha-Vršovice",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "R8",
+        "line_label": "R8",
+        "poi_id": 15211057,
+        "terminus": "Bohumín",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "R8",
+        "line_label": "R8",
+        "poi_id": 15211057,
+        "terminus": "Brno-Královo Pole",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "R9",
+        "line_label": "R9",
+        "poi_id": 15211057,
+        "terminus": "Praha-Vršovice",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1030",
+        "line_label": "RJ 1030",
+        "poi_id": 15211057,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1031",
+        "line_label": "RJ 1031",
+        "poi_id": 15211057,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1032",
+        "line_label": "RJ 1032",
+        "poi_id": 15211057,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1033",
+        "line_label": "RJ 1033",
+        "poi_id": 15211057,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1034",
+        "line_label": "RJ 1034",
+        "poi_id": 15211057,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1035",
+        "line_label": "RJ 1035",
+        "poi_id": 15211057,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1036",
+        "line_label": "RJ 1036",
+        "poi_id": 15211057,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1037",
+        "line_label": "RJ 1037",
+        "poi_id": 15211057,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1040",
+        "line_label": "RJ 1040",
+        "poi_id": 15211057,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1041",
+        "line_label": "RJ 1041",
+        "poi_id": 15211057,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1042",
+        "line_label": "RJ 1042",
+        "poi_id": 15211057,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1043",
+        "line_label": "RJ 1043",
+        "poi_id": 15211057,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1044",
+        "line_label": "RJ 1044",
+        "poi_id": 15211057,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1045",
+        "line_label": "RJ 1045",
+        "poi_id": 15211057,
+        "terminus": "Břeclav",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1046",
+        "line_label": "RJ 1046",
+        "poi_id": 15211057,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "RJ_1047",
+        "line_label": "RJ 1047",
+        "poi_id": 15211057,
+        "terminus": "Bratislava hl.st.",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1048",
+        "line_label": "RJ 1048",
+        "poi_id": 15211057,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1050",
+        "line_label": "RJ 1050",
+        "poi_id": 15211057,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "RJ_1052",
+        "line_label": "RJ 1052",
+        "poi_id": 15211057,
+        "terminus": "Praha-Zahradní Město",
+        "type": "vlak"
+       }
+      ],
+      "lon": 16.6128016943,
+      "name": "train_3",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_oZ_A/nsLxLojIBcrvYKtYDSUv9a/c798.jpeg",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15211057,
+      "url": "https://mapy.cz/zakladni?x=16.6128016943&y=49.1905819126&z=17&source=pubt&id=15211057"
+     },
+     {
+      "description": "Brno dolní nádraží",
+      "distance": 2022.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/169",
+      "lat": 49.1831941400014,
+      "lines": [],
+      "lon": 16.6160607121885,
+      "name": "train_4",
+      "photo_url": "image_placeholder",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15699773,
+      "url": "https://mapy.cz/zakladni?x=16.6160607121885&y=49.1831941400014&z=17&source=pubt&id=15699773"
+     },
+     {
+      "description": "Brno-Lesná",
+      "distance": 2257.0,
+      "imgUrl": "https://api.mapy.cz/poiimg/icon/169",
+      "lat": 49.22077435,
+      "lines": [
+       {
+        "departure_direction": -1,
+        "line_id": "JM-S3",
+        "line_label": "S3",
+        "poi_id": 15698556,
+        "terminus": "Židlochovice",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": 1,
+        "line_id": "JM-S3",
+        "line_label": "S3",
+        "poi_id": 15698556,
+        "terminus": "Tišnov",
+        "type": "vlak"
+       },
+       {
+        "departure_direction": -1,
+        "line_id": "Sp_1781",
+        "line_label": "Sp 1781",
+        "poi_id": 15698556,
+        "terminus": "Brno hlavní nádraží",
+        "type": "vlak"
+       }
+      ],
+      "lon": 16.6264546944,
+      "name": "train_5",
+      "photo_url": "https://d34-a.sdn.cz/d_34/c_img_oW_A/nO1SBfAluiyaoUcjCOMvBZ/64b3.mpo",
+      "rating": -1,
+      "review_count": 0,
+      "source": "pubt",
+      "source_id": 15698556,
+      "url": "https://mapy.cz/zakladni?x=16.6264546944&y=49.22077435&z=17&source=pubt&id=15698556"
+     }
+    ],
+    "url": "https://mapy.cz/zakladni?x=16.6200073575448&y=49.1996388883815&z=16&q=zast%C3%A1vky"
+   }
+  },
+  "lease_type_cb": null,
+  "locality": {
+   "city": "Brno",
+   "city_seo_name": "brno",
+   "citypart": "Zábrdovice",
+   "citypart_seo_name": "zabrdovice",
+   "country": "Česká republika",
+   "country_id": 112,
+   "country_seo_name": "ceska-republika",
+   "district": "Brno-město",
+   "district_id": 72,
+   "district_seo_name": "brno-mesto",
+   "entity_type": "address",
+   "geometry": {
+    "bounding_box": {
+     "leftBottomLatitude": 49.19821442124703,
+     "leftBottomLongitude": 16.61393661281134,
+     "rightTopLatitude": 49.200644392951205,
+     "rightTopLongitude": 16.626136680831433
+    },
+    "geometry": [
+     "9mOjbxTuUbA-N3ffyGGIKL8GaJdfW6fk6IDKZK6LrL0MFA.HlJ8L8ILKrFDIzH.KK4bK1KyMC"
+    ],
+    "geometry_type": "linestring"
+   },
+   "gps_lat": 49.1996388883815,
+   "gps_lon": 16.6200073575448,
+   "housenumber": null,
+   "inaccuracy_type": "street",
+   "municipality": null,
+   "municipality_id": 5740,
+   "municipality_seo_name": null,
+   "quarter": "Brno-sever",
+   "quarter_id": 14,
+   "quarter_seo_name": "brno-sever",
+   "region": "Jihomoravský kraj",
+   "region_id": 14,
+   "region_seo_name": "jihomoravsky-kraj",
+   "street": "Bratislavská",
+   "street_id": 79013,
+   "street_seo_name": "bratislavska",
+   "streetnumber": null,
+   "ward": null,
+   "ward_id": 14985,
+   "ward_seo_name": null,
+   "zip": 60200
+  },
+  "loggia": false,
+  "loggia_area": null,
+  "low_energy": false,
+  "matterport_url": "",
+  "object_age": null,
+  "object_location": {
+   "name": "Centrum obce",
+   "value": 1
+  },
+  "ownership": {
+   "name": "Osobní",
+   "value": 1
+  },
+  "panorama": false,
+  "panorama_data": {
+   "distance": null,
+   "has_panorama": false,
+   "pid": null,
+   "yaw": null
+  },
+  "parking": null,
+  "parking_lots": true,
+  "personal": {
+   "name": "- vyber možnost",
+   "value": 0
+  },
+  "phase_distributions_cb": null,
+  "premise": {
+   "ask_id": 13908133,
+   "company": {
+    "company_ic": 17750440,
+    "company_subject_id": 4478038,
+    "sos_custom_advert_card": false
+   },
+   "id": 76294,
+   "locality": {
+    "city": "Brno",
+    "city_seo_name": "brno",
+    "citypart": null,
+    "citypart_seo_name": null,
+    "country": null,
+    "country_seo_name": null,
+    "district": "Brno-město",
+    "district_id": 72,
+    "district_seo_name": "brno-mesto",
+    "entity_id": 14090858,
+    "entity_type": "address",
+    "gps_lat": 49.1869780091,
+    "gps_lon": 16.6138650232,
+    "housenumber": "543",
+    "municipality": null,
+    "municipality_id": 5740,
+    "municipality_seo_name": null,
+    "quarter": "Brno-střed",
+    "quarter_id": 11,
+    "quarter_seo_name": "brno-stred",
+    "region": "Jihomoravský kraj",
+    "region_id": 14,
+    "region_seo_name": "jihomoravsky-kraj",
+    "street": "Trnitá",
+    "street_id": 80181,
+    "street_seo_name": "trnita",
+    "streetnumber": "16",
+    "ward": "Trnitá",
+    "ward_id": 14984,
+    "ward_seo_name": "trnita",
+    "zip": 60200
+   },
+   "logo": "https://d48-a.sdn.cz/d_48/c_img_oe_A/nO1Ur3YPjBNlDMFftEtJcZE/7ba1.png",
+   "name": "STOIX",
+   "premise_paid_firmy": 1,
+   "premise_retargeting_id": null,
+   "premise_sem_id": null,
+   "review_count": 0,
+   "review_score": null,
+   "seo_name": "stoix",
+   "web_url": "https://stoix.cz",
+   "web_visible_url": "https://stoix.cz"
+  },
+  "price": 17500.0,
+  "price_currency_cb": {
+   "name": "Kč",
+   "value": 1
+  },
+  "price_czk": 17500.0,
+  "price_czk_m2": 407,
+  "price_flag_negotiation_cb": false,
+  "price_note": "+ 3 437,- zálohy na služby, + 1 200,- zálohy na elektřinu, + provize RK+ kauce",
+  "price_summary": 17500.0,
+  "price_summary_czk": 17500.0,
+  "price_summary_old": 0.0,
+  "price_summary_old_czk": null,
+  "price_summary_unit_cb": {
+   "name": "za měsíc",
+   "value": 2
+  },
+  "price_unit_cb": {
+   "name": "za měsíc",
+   "value": 2
+  },
+  "project": null,
+  "protection": {
+   "name": "- vyber ochranu",
+   "value": 0
+  },
+  "ready_date": "2026-11-08",
+  "reconstruction_year": null,
+  "refundable_deposit": null,
+  "road_type_set": [],
+  "rus": null,
+  "rus_reply": null,
+  "sale_date": null,
+  "sdn_energy_performance_attachment_url": "",
+  "since": "2026-11-09",
+  "state_cb": {
+   "name": "- vyber stav",
+   "value": 0
+  },
+  "stats": 4209,
+  "surroundings_type": {
+   "name": "Bydlení",
+   "value": 1
+  },
+  "telecommunication_set": [],
+  "tenant_not_pay_commission": false,
+  "terrace": false,
+  "terrace_area": null,
+  "transport_set": [],
+  "underground_floors": null,
+  "usable_area": 43,
+  "user": {
+   "broker_rating": null,
+   "broker_review_count": null,
+   "image": null,
+   "user_email": "makler@example.com",
+   "user_id": 319105,
+   "user_name": "Jan Makléř",
+   "user_phones": [
+    {
+     "phone": "+420777123456",
+     "phone_type": "MOB"
+    }
+   ]
+  },
+  "videos": [],
+  "water_heat_source_set": [],
+  "water_set": [],
+  "well_type_set": []
+ },
+ "status_code": 200,
+ "status_message": "OK"
+}

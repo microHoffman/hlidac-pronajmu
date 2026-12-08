@@ -1,0 +1,99 @@
+# Search profile. Copy to config/profile.yaml and edit.
+name: default
+
+# Plain-language requirements, in your own words (Czech or English). The AI judges every listing against this
+# text, so write what really matters to you: who lives there, how you use the rooms, what breaks the deal.
+requirements: |
+  Hledám dlouhodobý pronájem bytu v Brně nebo okolí.
+  Dispozice 2+kk, 2+1, 3+kk nebo 3+1, alespoň 40 m².
+  Celkové měsíční náklady (nájem + poplatky + energie) do zhruba 25 000 Kč.
+  Ideálně do 45 minut MHD do centra (nám. Svobody). Nastěhování kdykoliv.
+  Vybavený byt je bonus, ale není nutný.
+  Do rozpočtu se počítá všechno, co se platí měsíčně: služby, zálohy na energie, elektřina (i když se
+  přepisuje na nájemníka) a povinně placené parkování nebo sklep.
+
+# Structured limits. The pre-filter only rejects listings that clearly miss them;
+# anything unclear is kept for the AI / for you to decide.
+dispositions: ["2+kk", "2+1", "3+kk", "3+1"]
+minAreaM2: 40
+# How many people will live there: charges per person and energy estimates are counted for this many.
+occupants: 1
+# What the AI adds when a listing leaves a monthly cost out, [min, max] CZK a month for the household.
+# Left out, electricity and heating scale with `occupants` (1 person: 500–1 000 and 2 000–3 500;
+# each extra person adds about 200–500), and service charges are estimated for your city.
+# costEstimates:
+#   electricityCzk: [700, 1500]          # electricity alone, paid by the tenant
+#   energyWithHeatingCzk: [2500, 4000]   # all energy when heating / hot water is paid separately too
+#   serviceChargesCzk: [2000, 3500]      # water and building services, when no charges are stated
+maxTotalMonthlyCzk: 25000
+# Reject only when the known monthly cost is more than this fraction above the limit.
+priceTolerance: 0.15
+# The AI rejects listings whose total monthly cost (including estimated energy) is more than this
+# fraction above the limit (0.1 → above 27 500 Kč).
+aiPriceTolerance: 0.1
+# Don't alert places where nothing runs from the centre at night for longer than nightMaxGapMin minutes
+# (on both a weekday and a Friday night), computed from the timetables in area.transitGtfsUrl.
+nightConnectionRequired: false
+nightMaxGapMin: 150
+# Allowed difference in m² below minAreaM2 before rejecting.
+areaToleranceM2: 3
+
+# Where you search. Everything location-specific is here and under `portals`, so the bot works for any
+# Czech city (the example is set up for Brno).
+area:
+  city: Brno
+  # The place travel times are measured to.
+  centreName: náměstí Svobody
+  center: { lat: 49.1951, lng: 16.6084 }
+  # Straight-line cut-off before any travel-time check. Bezrealitky, UlovDomov and Realingo search
+  # this radius around `center`.
+  maxDistanceKm: 35
+  maxTransitMinutes: 45
+  # Open GTFS timetables of the local public transport, for travel times, nearest stops and night
+  # connections. Brno / South Moravia: IDS JMK. Prague: https://data.pid.cz/PID_GTFS.zip. Other regions
+  # publish theirs too (search "<region> GTFS"). Leave out to go without travel times.
+  transitGtfsUrl: https://kordis-jmk.cz/gtfs/gtfs.zip
+  # Travel time to the centre is for arriving in this window on a weekday.
+  morningArrival: ["07:30", "08:30"]
+  # Night connections home from the centre are checked in this window (evening start, morning end).
+  night: ["22:00", "05:00"]
+
+# Where each portal searches. A portal left out here is skipped. To find the values, open the portal's
+# rental search for your city and copy them from the address bar.
+portals:
+  # locality_district_id in Sreality's search API (okres): 72 = Brno-město, 73 = Brno-venkov,
+  # 5001-5010 = Praha 1-10. Visible in the network requests of sreality.cz when you pick a district.
+  sreality: { districtIds: [72, 73] }
+  # reality.idnes.cz/s/pronajem/byty/<path>/
+  idnes: { paths: [brno-mesto, brno-venkov] }
+  # realitymix.cz/reality/byty/pronajem/<path>
+  realitymix: { paths: [jihomoravsky/brno-mesto, jihomoravsky/brno-venkov] }
+  # remax-czech.cz/reality/byty/pronajem/<path>/
+  remax: { paths: [jihomoravsky-kraj/brno, jihomoravsky-kraj/brno-venkov] }
+  # Bazoš: within radiusKm of a postcode (PSČ).
+  bazos: { postcode: "602 00", radiusKm: 25 }
+  # flatio.cz/s/<city>
+  flatio: { city: Brno }
+  # Realitify: text match on the listing's locality, usually the city name.
+  realitify: { locality: Brno }
+  # Bravis is a Brno agency: only for Brno.
+  bravis: true
+
+# Who writes to landlords. Name and phone are appended to message drafts (never sent to the AI);
+# gender picks Czech verb forms (rád/ráda bych): male | female
+sender:
+  name: "Jan Novák"
+  phone: "+420 600 000 000"
+  gender: male
+
+softPreferences:
+  - Vybavený nebo částečně vybavený byt
+  - Výtah ve vyšších patrech, balkon/terasa/lodžie, parkování, sklep
+  - Domácí mazlíčci povoleni, možnost trvalého pobytu
+  - Blízko zastávky MHD, klidná lokalita, obchody a park poblíž
+  - Myčka, pračka, internet
+  - Vana v koupelně (bonus, není nutná)
+
+# Public Facebook groups read through Apify (needs APIFY_TOKEN): URLs or group ids/slugs.
+facebook:
+  groups: []

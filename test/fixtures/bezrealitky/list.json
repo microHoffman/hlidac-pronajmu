@@ -1,0 +1,119 @@
+{
+ "data": {
+  "listAdverts": {
+   "totalCount": 103,
+   "list": [
+    {
+     "id": "712494",
+     "uri": "712494-nabidka-pronajem-bytu-jilkova-brno",
+     "disposition": "DISP_2_KK",
+     "surface": 43,
+     "price": 17500,
+     "charges": 2800,
+     "currency": "CZK",
+     "petFriendly": null,
+     "reserved": false,
+     "isNew": false,
+     "shortTerm": false,
+     "imageAltText": "Pronájem bytu 2+kk 43 m², Jílkova, Brno",
+     "address": "Jílkova, Brno - Židenice, Jihomoravský kraj",
+     "gps": {
+      "lat": 49.19652,
+      "lng": 16.64546
+     },
+     "mainImage": {
+      "url": "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/712k/712494/1648802410-grplzputwo.jpg"
+     }
+    },
+    {
+     "id": "1080315",
+     "uri": "1080315-nabidka-pronajem-bytu-stredni-brno",
+     "disposition": "DISP_2_KK",
+     "surface": 56,
+     "price": 26000,
+     "charges": 5900,
+     "currency": "CZK",
+     "petFriendly": null,
+     "reserved": false,
+     "isNew": true,
+     "shortTerm": false,
+     "imageAltText": "Pronájem bytu 2+kk 56 m², Střední, Brno",
+     "address": "Střední, Brno - Ponava, Jihomoravský kraj",
+     "gps": {
+      "lat": 49.2170531,
+      "lng": 16.6027547
+     },
+     "mainImage": {
+      "url": "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/1080k/1080315/1792476297-hjipbumwgk-3.jpg"
+     }
+    },
+    {
+     "id": "1097108",
+     "uri": "1097108-nabidka-pronajem-bytu-halasovo-namesti-brno",
+     "disposition": "DISP_1_1",
+     "surface": 29,
+     "price": 12500,
+     "charges": 3500,
+     "currency": "CZK",
+     "petFriendly": null,
+     "reserved": false,
+     "isNew": true,
+     "shortTerm": false,
+     "imageAltText": "Pronájem bytu 1+1 29 m², Halasovo náměstí, Brno",
+     "address": "Halasovo náměstí, Brno - Lesná, Jihomoravský kraj",
+     "gps": {
+      "lat": 49.2245765,
+      "lng": 16.6237009
+     },
+     "mainImage": {
+      "url": "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/1097k/1097108/1796588359-qmadrjybny-20220116-145100-resized.jpg"
+     }
+    },
+    {
+     "id": "839781",
+     "uri": "839781-nabidka-pronajem-bytu-lidicka-brno",
+     "disposition": "DISP_2_KK",
+     "surface": 51,
+     "price": 19500,
+     "charges": 3500,
+     "currency": "CZK",
+     "petFriendly": null,
+     "reserved": false,
+     "isNew": true,
+     "shortTerm": false,
+     "imageAltText": "Pronájem bytu 2+kk 51 m², Lidická, Brno",
+     "address": "Lidická, Brno - Veveří, Jihomoravský kraj",
+     "gps": {
+      "lat": 49.200641,
+      "lng": 16.6074156
+     },
+     "mainImage": {
+      "url": "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/839k/839781/1714913073-ilpbuuhvyt-img-20240307-142228.jpg"
+     }
+    },
+    {
+     "id": "1094614",
+     "uri": "1094614-nabidka-pronajem-bytu-jezkova-brno",
+     "disposition": "DISP_2_1",
+     "surface": 57,
+     "price": 23000,
+     "charges": 5000,
+     "currency": "CZK",
+     "petFriendly": null,
+     "reserved": false,
+     "isNew": false,
+     "shortTerm": false,
+     "imageAltText": "Pronájem bytu 2+1 57 m², Ježkova, Brno",
+     "address": "Ježkova, Brno - Lesná, Jihomoravský kraj",
+     "gps": {
+      "lat": 49.2314776,
+      "lng": 16.6291083
+     },
+     "mainImage": {
+      "url": "https://api.bezrealitky.cz/media/cache/record_main/data/images/advert/1094k/1094614/1795970607-tjufkylbxy-43f62be7-19f2-46bd-89de-5b536111cb76.png"
+     }
+    }
+   ]
+  }
+ }
+}

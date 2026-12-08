@@ -1,0 +1,2969 @@
+{
+ "success": true,
+ "extraData": {
+  "total": 331,
+  "totalPages": 67,
+  "perPage": 5,
+  "currentPage": 1
+ },
+ "data": {
+  "offers": [
+   {
+    "id": 5689360,
+    "title": "Pronájem bytu 2+kk 35 m2",
+    "area": 35,
+    "description": "V zastoupení majitele nabízíme k pronájmu příjemný byt o dispozici 2+kk a výměře cca 35 m², situovaný v 1NP cihlového nájemního domu na ulici Štefánikova 76 v Brně.\nByt se nachází v žádané lokalitě s výbornou dostupností ke všem běžným službám, obchodům, restauracím i veřejné dopravě. Veškerá občanská vybavenost je v pohodlné docházkové vzdálenosti přibližně do 5 minut.\nByt prošel kompletní rekonstrukcí a pronajímá se jako nevybavený.\nZ prostorné předsíně je vstup do obytné kuchyně, která je vybavena kuchyňskou linkou a plynovým sporákem. Dále je z předsíně přístupný další samostatný pokoj situovaný do klidného vnitrobloku. Pokoj má renovované parkety, které bytu dodávají příjemný charakter.\nSoučástí bytu je koupelna s vanou, skříňkou s umyvadlem a přípravou na pračku. WC je samostatné.\nVytápění je řešeno plynovým podokenním topidlem (vafky). Ohřev teplé vody je řešen elektrickým bojlerem umístěným v koupelně.\nMěsíční nájemné činí 16.900 Kč.\nZáloha na služby je 900 Kč / 1 osoba / měsíc, každá další osoba + 500 Kč.\nV zálohách jsou zahrnuty náklady na studenou vodu, osvětlení společných prostor, úklid a správu domu.\nSpotřebu elektrické energie a plynu si nájemce hradí samostatně na základě vlastní smlouvy s dodavatelem.\nByt je volný ihned.\ntrvalé bydliště, rezidentní parkování,\ninfo a prohlídka na: agency@example.com  nebo 777 80 5959\n\n - - - - - - - - - - - - - - - - - - - -\n\nMěsíční poplatky: 0 Kč\nProvize: Ano\n",
+    "disposition": "twoPlusKk",
+    "houseType": null,
+    "geoCoordinates": {
+     "lat": 49.21687,
+     "lng": 16.5993
+    },
+    "photos": [
+     {
+      "id": 24364138,
+      "path": "https://photo.ulovdomov.cz/8d/dHum3hjKF924364138",
+      "alt": "Pronájem bytu 2+kk 35 m2"
+     },
+     {
+      "id": 24364139,
+      "path": "https://photo.ulovdomov.cz/9z/zcNAMRUEXW24364139",
+      "alt": "Pronájem bytu 2+kk 35 m2"
+     },
+     {
+      "id": 24364140,
+      "path": "https://photo.ulovdomov.cz/0i/iJnGVaw4J124364140",
+      "alt": "Pronájem bytu 2+kk 35 m2"
+     },
+     {
+      "id": 24364141,
+      "path": "https://photo.ulovdomov.cz/1k/kHEXn02nfm24364141",
+      "alt": "Pronájem bytu 2+kk 35 m2"
+     },
+     {
+      "id": 24364142,
+      "path": "https://photo.ulovdomov.cz/2v/v7nn0aDaWi24364142",
+      "alt": "Pronájem bytu 2+kk 35 m2"
+     },
+     {
+      "id": 24364143,
+      "path": "https://photo.ulovdomov.cz/3k/KmE7zcxifQ24364143",
+      "alt": "Pronájem bytu 2+kk 35 m2"
+     },
+     {
+      "id": 24364144,
+      "path": "https://photo.ulovdomov.cz/4r/RGL2zhIebM24364144",
+      "alt": "Pronájem bytu 2+kk 35 m2"
+     },
+     {
+      "id": 24364145,
+      "path": "https://photo.ulovdomov.cz/5v/V6jLA2tMZF24364145",
+      "alt": "Pronájem bytu 2+kk 35 m2"
+     },
+     {
+      "id": 24364146,
+      "path": "https://photo.ulovdomov.cz/6j/JK2xLHgU2c24364146",
+      "alt": "Pronájem bytu 2+kk 35 m2"
+     }
+    ],
+    "rentalPrice": {
+     "value": 16900,
+     "currency": "CZK"
+    },
+    "isNoCommission": false,
+    "depositPrice": null,
+    "monthlyFeesPrice": null,
+    "priceUnit": "perMonth",
+    "published": "2026-12-01T17:56:22",
+    "seo": "pronajem-brno-veveri-stefanikova-2-kk",
+    "street": {
+     "id": 6535,
+     "title": "Štefánikova"
+    },
+    "village": {
+     "id": 347,
+     "title": "Brno"
+    },
+    "villagePart": {
+     "id": 826,
+     "title": "Veveří"
+    },
+    "address": {
+     "village": "brno",
+     "villagePart": "veveri",
+     "street": "stefanikova"
+    },
+    "convenience": [
+     "garden",
+     "lift"
+    ],
+    "houseConvenience": [],
+    "floorLevel": 1,
+    "availableFrom": "2026-11-15",
+    "priceNote": null,
+    "offerType": "rent",
+    "propertyType": "flat",
+    "adminUrl": "https://www.ulovdomov.cz/xadmin/offer/detail/5689360",
+    "showScamWarn": false,
+    "isContacted": false,
+    "isTop": false,
+    "absoluteUrl": "https://www.ulovdomov.cz/inzerat/pronajem-brno-veveri-stefanikova-2-kk/5689360"
+   },
+   {
+    "id": 5647299,
+    "title": "Pronájem bytu 2+1 60 m2",
+    "area": 60,
+    "description": "K pronájmu nabízíme velice hezký byt 2+1 ve vyhledávané a klidné lokalitě v Bílovicích nad Svitavou. Byt je po celkové rekonstrukci a nabízí se jako nezařízený. Nové smart podlahové vytýpění, nová plastová okna s trojsklem. Dům je celkově velice dobře zateplen. V předsíni a ložnici vestavěná skříň. Kuchyňská linka vč. sporáku, myčky i lednice. V kopelně sprchový kout a oddělená toaleta. Rekuperační zařízení pro větrání zabraňuje úniku tepla. Součástí je i zabezpečovací systém (alarm). Parkoviště 40m od domu. Velice nízké náklady na bydlení.  Vhodné pro pár bez zvířat.\n\n - - - - - - - - - - - - - - - - - - - -\n\nPoznámka k ceně: + záloha na služby a energie 2.400,--\nMěsíční poplatky: 0 Kč\nProvize: Ano\n",
+    "disposition": "twoPlusOne",
+    "houseType": null,
+    "geoCoordinates": {
+     "lat": 49.2448,
+     "lng": 16.66542
+    },
+    "photos": [
+     {
+      "id": 24388367,
+      "path": "https://photo.ulovdomov.cz/7a/az5CYynvIG24388367",
+      "alt": "Pronájem bytu 2+1 60 m2"
+     },
+     {
+      "id": 24388368,
+      "path": "https://photo.ulovdomov.cz/8f/fCt7QZvMpK24388368",
+      "alt": "Pronájem bytu 2+1 60 m2"
+     },
+     {
+      "id": 24388369,
+      "path": "https://photo.ulovdomov.cz/9x/XBuBAh6LPK24388369",
+      "alt": "Pronájem bytu 2+1 60 m2"
+     },
+     {
+      "id": 24388370,
+      "path": "https://photo.ulovdomov.cz/0v/VBNwwgaL8224388370",
+      "alt": "Pronájem bytu 2+1 60 m2"
+     },
+     {
+      "id": 24388371,
+      "path": "https://photo.ulovdomov.cz/1g/gEsH4KQ6LU24388371",
+      "alt": "Pronájem bytu 2+1 60 m2"
+     },
+     {
+      "id": 24388372,
+      "path": "https://photo.ulovdomov.cz/2f/f15aTARjOO24388372",
+      "alt": "Pronájem bytu 2+1 60 m2"
+     },
+     {
+      "id": 24388373,
+      "path": "https://photo.ulovdomov.cz/3l/lhKnAkYZWA24388373",
+      "alt": "Pronájem bytu 2+1 60 m2"
+     }
+    ],
+    "rentalPrice": {
+     "value": 15600,
+     "currency": "CZK"
+    },
+    "isNoCommission": false,
+    "depositPrice": null,
+    "monthlyFeesPrice": null,
+    "priceUnit": "perMonth",
+    "published": "2026-12-07T08:13:17",
+    "seo": "pronajem-bilovice-nad-svitavou-bilovice-nad-svitavou-obranska-2-1",
+    "street": {
+     "id": 78179,
+     "title": "Obřanská"
+    },
+    "village": {
+     "id": 4908,
+     "title": "Bílovice nad Svitavou"
+    },
+    "villagePart": {
+     "id": 11947,
+     "title": "Bílovice nad Svitavou"
+    },
+    "address": {
+     "village": "bilovice-nad-svitavou",
+     "villagePart": "bilovice-nad-svitavou",
+     "street": "obranska"
+    },
+    "convenience": [],
+    "houseConvenience": [],
+    "floorLevel": 1,
+    "availableFrom": "2026-01-01",
+    "priceNote": "+ záloha na služby a energie 2.400,--",
+    "offerType": "rent",
+    "propertyType": "flat",
+    "adminUrl": "https://www.ulovdomov.cz/xadmin/offer/detail/5647299",
+    "showScamWarn": false,
+    "isContacted": false,
+    "isTop": false,
+    "absoluteUrl": "https://www.ulovdomov.cz/inzerat/pronajem-bilovice-nad-svitavou-bilovice-nad-svitavou-obranska-2-1/5647299"
+   },
+   {
+    "id": 5690005,
+    "title": "Pronájem bytu 2+kk 50 m2",
+    "area": 50,
+    "description": "Ve výhradním zastoupení majitele nabízíme k pronájmu krásný, moderně a nadstandardně zařízený byt 2+kk o podlahové ploše 50 m², nacházející se ve 4. nadzemním podlaží novostavby s výtahem.\nByt je kompletně a velmi vkusně zařízen novým nábytkem a vybavením. Veškeré spotřebiče jsou zcela nové a dosud nebyly nikdy použity. Budoucí nájemníci tak budou mít jedinečnou možnost nastěhovat se do skutečně nového, dosud neužívaného interiéru.\nDominantou bytu je světlý a vzdušný obývací prostor propojený s moderní kuchyňskou linkou a jídelním koutem. Kuchyňská linka je vybavena vestavnými spotřebiči – indukční varnou deskou, elektrickou troubou, mikrovlnnou troubou a myčkou nádobí. K dispozici je také lednice s mrazákem. Součástí obytné části je pohodlná sedací souprava a televizní zóna.\nSamostatná ložnice nabízí komfortní manželskou postel a prostorné vestavěné skříně vyrobené na míru. Další velkorysý úložný prostor poskytují vestavěné skříně na míru také v předsíni. Díky promyšlenému řešení úložných prostor je zajištěno dostatek místa pro pohodlné uložení všech osobních věcí.\nKoupelna je vybavena prostorným sprchovým koutem, umyvadlovou skříňkou a zcela novou pračkou. Toaleta je součástí koupelny.\nVelkou předností bytu jsou dva balkony o velikosti cca 3 m², orientované na jihovýchod a jihozápad, které poskytují příjemné místo k odpočinku.\nK bytu náleží také sklepní prostor a kryté garážové parkovací stání v suterénu domu.\nDalším významným benefitem jsou zcela nové venkovní žaluzie s dálkovým ovládáním, které byly instalovány v listopadu 2026. Zajišťují pohodlné zastínění, regulaci světla a dostatek soukromí.\nByt se nachází v energeticky úsporné budově s energetickou náročností ve třídě A+.\nLokalita a občanská vybavenost\nLokalita Pod Kavkami nabízí příjemné bydlení v klidném prostředí s krásnou okolní přírodou, která přímo vybízí k procházkám, cyklistice a aktivnímu odpočinku.\nVelkou výhodou je výborná dostupnost městské hromadné dopravy – zastávka MHD se nachází přibližně 50 metrů od domu. Autobusové spojení zajišťuje také dostupnost ulice Novolíšeňská.\nV blízkém okolí je k dispozici veškeré potřebné zázemí pro každodenní život – dvě kavárny, potraviny, posilovna, kadeřnický salon, dětská školička / jesle a dětské hřiště.\nJedná se o výjimečnou příležitost k pronájmu nadstandardního, kompletně vybaveného a zcela nového bydlení, kde na budoucí nájemníky čeká vše připravené k okamžitému nastěhování. Veškeré zařízení i spotřebiče budou nájemníkům k dispozici jako první.\nVratná kauce je zde ve výši 50 000 Kč.\nByt bude k dispozici od 1. 1. 2027.\nPro více informací nebo sjednání prohlídky nás neváhejte kontaktovat..\n\n - - - - - - - - - - - - - - - - - - - -\n\nPoznámka k ceně: + záloha na služby 2.600,- Kč\nKauce: 50 000 Kč\nMěsíční poplatky: 0 Kč\nProvize: Ano\n",
+    "disposition": "twoPlusKk",
+    "houseType": null,
+    "geoCoordinates": {
+     "lat": 49.21416,
+     "lng": 16.66294
+    },
+    "photos": [
+     {
+      "id": 24388332,
+      "path": "https://photo.ulovdomov.cz/2v/VdVdqIvBaE24388332",
+      "alt": "Pronájem bytu 2+kk 50 m2"
+     },
+     {
+      "id": 24388333,
+      "path": "https://photo.ulovdomov.cz/3w/wekOqE3mEM24388333",
+      "alt": "Pronájem bytu 2+kk 50 m2"
+     },
+     {
+      "id": 24388334,
+      "path": "https://photo.ulovdomov.cz/4u/U7D0ffum1y24388334",
+      "alt": "Pronájem bytu 2+kk 50 m2"
+     },
+     {
+      "id": 24388335,
+      "path": "https://photo.ulovdomov.cz/5f/FqQ7XfGODV24388335",
+      "alt": "Pronájem bytu 2+kk 50 m2"
+     },
+     {
+      "id": 24388336,
+      "path": "https://photo.ulovdomov.cz/6u/uIGu27b3Pq24388336",
+      "alt": "Pronájem bytu 2+kk 50 m2"
+     },
+     {
+      "id": 24388337,
+      "path": "https://photo.ulovdomov.cz/7l/lYFkJjxWIt24388337",
+      "alt": "Pronájem bytu 2+kk 50 m2"
+     },
+     {
+      "id": 24388338,
+      "path": "https://photo.ulovdomov.cz/8e/EvFOWKsxul24388338",
+      "alt": "Pronájem bytu 2+kk 50 m2"
+     },
+     {
+      "id": 24388339,
+      "path": "https://photo.ulovdomov.cz/9o/OX9qEiuuXd24388339",
+      "alt": "Pronájem bytu 2+kk 50 m2"
+     },
+     {
+      "id": 24388340,
+      "path": "https://photo.ulovdomov.cz/0o/oYhyQiJcjo24388340",
+      "alt": "Pronájem bytu 2+kk 50 m2"
+     },
+     {
+      "id": 24388341,
+      "path": "https://photo.ulovdomov.cz/1u/U33y527Nom24388341",
+      "alt": "Pronájem bytu 2+kk 50 m2"
+     },
+     {
+      "id": 24388342,
+      "path": "https://photo.ulovdomov.cz/2e/ECF5k25UOg24388342",
+      "alt": "Pronájem bytu 2+kk 50 m2"
+     },
+     {
+      "id": 24388343,
+      "path": "https://photo.ulovdomov.cz/3r/RjR0R1RYDK24388343",
+      "alt": "Pronájem bytu 2+kk 50 m2"
+     },
+     {
+      "id": 24388344,
+      "path": "https://photo.ulovdomov.cz/4t/tEqPfvgqW124388344",
+      "alt": "Pronájem bytu 2+kk 50 m2"
+     }
+    ],
+    "rentalPrice": {
+     "value": 25900,
+     "currency": "CZK"
+    },
+    "isNoCommission": false,
+    "depositPrice": {
+     "value": 50000,
+     "currency": "CZK"
+    },
+    "monthlyFeesPrice": null,
+    "priceUnit": "perMonth",
+    "published": "2026-12-07T08:06:38",
+    "seo": "pronajem-brno-malomerice-pod-kavkami-2-kk",
+    "street": {
+     "id": 108691,
+     "title": "Pod Kavkami"
+    },
+    "village": {
+     "id": 347,
+     "title": "Brno"
+    },
+    "villagePart": {
+     "id": 861,
+     "title": "Maloměřice"
+    },
+    "address": {
+     "village": "brno",
+     "villagePart": "malomerice",
+     "street": "pod-kavkami"
+    },
+    "convenience": [
+     "balcony",
+     "terrace",
+     "washingMachine",
+     "fridge",
+     "dishwasher",
+     "cellar",
+     "lift"
+    ],
+    "houseConvenience": [
+     "cellar"
+    ],
+    "floorLevel": 4,
+    "availableFrom": "2027-01-01",
+    "priceNote": "+ záloha na služby 2.600,- Kč",
+    "offerType": "rent",
+    "propertyType": "flat",
+    "adminUrl": "https://www.ulovdomov.cz/xadmin/offer/detail/5690005",
+    "showScamWarn": false,
+    "isContacted": false,
+    "isTop": false,
+    "absoluteUrl": "https://www.ulovdomov.cz/inzerat/pronajem-brno-malomerice-pod-kavkami-2-kk/5690005"
+   },
+   {
+    "id": 5528717,
+    "title": "Pronájem bytu 2+kk 47 m2",
+    "area": 47,
+    "description": "Dámy a pánové, věřili byste, že je v Brně místo, kde si můžete pronajmout byt, ale zároveň se nachází na kraji lesa, ani ne 200 metrů od přehrady (Nedaleko se nachází populární pláž Sinice se zastávkou parníku.) a ještě k tomu jste odtud za čtvrt hodiny v centru? Vítejte na Jelenici.\n\nAle k jelenici se dostaneme až za chvíli. Pojďme si teď představit byt, který vám chci nabídnout. Jedná se o jednotku o dispozici 2+kk v cihlovém domě, který byl zkolaudován před 3 lety (PENB B, tudíž rozhodně ušetříte na zálohách za energii.). K bytu náleží prostorný sklep 4.3 m2 a balkón, který je orientován do lesa, stejně jako zbylé výhledové plochy. Dalším benefitem je fakt, že v případě zájmu Vám majitel byt vhodně vybaví.\n\nNa Jelenici je 5 apartmánových domů, takže je to taková malá vesnička na kraji lesa. Najdete zde vše jako na sídlišti. Parkovací stání, poštovní schránky, tříděný odpad, masážní studio atd. Hlavní rozdíl oproti klasickému sídlišti je ale ten, že zde žijete separování od smogu, hluku a světel města. A to je obrovské plus pro vaše zdraví.\n\nJak již bylo zmíněno, v centru jste autem zhruba za čtvrt hodiny, ale auto není pro život na Jelenici nutnost. Pohodlně se dopravíte do města i autobusem IDS, který jezdívá dvakrát nebo jednou za hodinu. Pokud máte více času a jste romantická duše, můžete se dopravit i parníkem.\n\nA mně nezbývá než dodat, že se na vás budu těšit na prohlídkách. Na kouzelné Jelenici.\n\n - - - - - - - - - - - - - - - - - - - -\n\nPoznámka k ceně: + 3500 měsíční poplatky včetně zálohy na elektriku + 450 Kč internet\nMěsíční poplatky: 0 Kč\nProvize: Ano\n",
+    "disposition": "twoPlusKk",
+    "houseType": null,
+    "geoCoordinates": {
+     "lat": 49.2393,
+     "lng": 16.50088
+    },
+    "photos": [
+     {
+      "id": 18658395,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-6510-72d5-ad74-cfe2fe2cfced&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658396,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-6582-73b1-9680-c5af8ad5e7ea&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658397,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-65ec-7394-89b8-e1ab396328ad&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658398,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-6664-7254-910c-f8a42c5a3e0c&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658399,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-66da-732b-aca2-731c9ae13fe3&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658400,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-6743-72b8-a87b-0500906549ab&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658401,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-67c8-73cd-a65d-a38836503e41&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658402,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-685a-7199-92e9-ee18a2237206&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658403,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-68e4-7032-9ba8-12705ea9b973&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658404,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-6965-70bf-9975-8b1c685fd30a&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658405,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-69d1-7123-86ad-6f820bceff28&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658406,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-6a46-702d-b570-0b215191af69&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658407,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-6ab0-7394-bde8-bbe8800e7c78&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658408,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-6b30-73d6-a407-f33f791c015a&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658409,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-6baa-7314-be96-eabb739d3c23&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658410,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-6c19-72a5-8fa0-a7fdfbdc7d04&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658411,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-6c8f-7390-99cb-18c5709d39cb&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658412,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-6cff-700b-9525-52895251091b&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658413,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-6d8d-709b-ad02-d0c140977319&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     },
+     {
+      "id": 18658414,
+      "path": "https://storage.livendo.eu/cdn/image?id=019d5b86-6e04-70d4-be70-a97f5c0ec33e&size=large",
+      "alt": "Pronájem bytu 2+kk 47 m2"
+     }
+    ],
+    "rentalPrice": {
+     "value": 18900,
+     "currency": "CZK"
+    },
+    "isNoCommission": false,
+    "depositPrice": null,
+    "monthlyFeesPrice": null,
+    "priceUnit": "perMonth",
+    "published": "2026-10-08T12:30:28",
+    "seo": "pronajem-brno-bystrc-rakovecka-2-kk",
+    "street": {
+     "id": 8139,
+     "title": "Rakovecká"
+    },
+    "village": {
+     "id": 347,
+     "title": "Brno"
+    },
+    "villagePart": {
+     "id": 870,
+     "title": "Bystrc"
+    },
+    "address": {
+     "village": "brno",
+     "villagePart": "bystrc",
+     "street": "rakovecka"
+    },
+    "convenience": [
+     "garden",
+     "lift"
+    ],
+    "houseConvenience": [
+     "cellar",
+     "parking"
+    ],
+    "floorLevel": 2,
+    "availableFrom": "2024-09-01",
+    "priceNote": "+ 3500 měsíční poplatky včetně zálohy na elektriku + 450 Kč internet",
+    "offerType": "rent",
+    "propertyType": "flat",
+    "adminUrl": "https://www.ulovdomov.cz/xadmin/offer/detail/5528717",
+    "showScamWarn": false,
+    "isContacted": false,
+    "isTop": false,
+    "absoluteUrl": "https://www.ulovdomov.cz/inzerat/pronajem-brno-bystrc-rakovecka-2-kk/5528717"
+   },
+   {
+    "id": 5689944,
+    "title": "Pronájem bytu 2+1 89 m2",
+    "area": 89,
+    "description": "Nabízíme k pronájmu byt o velikosti 2+1, který je umístěný ve 2. patře novorenesančního bytového domu s výtahem v Černých Polích, ul. tř. Kapitána Jaroše. \n\nCelková podlahová plocha bytu činí 89,3 m2 + veranda 9,8 m2 + zděný sklep 11 m2. \n\nZ předsíně bytu se samostatně vstupuje do obývacího pokoje (24,3 m2), do kuchyně (16,8 m2) a na toaletu. Ložnice (27,4 m2) je přístupná z obývacího pokoje. Z kuchyně se vstupuje na zasklenou verandu (9,8 m2) s komorou (3,2 m2) a  do koupelny (5,7 m2). Je zde také možnost užívání zahrady ve vnitrobloku domu.\n\nByt má vysoké stropy, je orientován do klidného vnitrobloku se zahradou a je díky své poloze velmi dobře osvětlen.\n\nByt není vybaven nábytkem. V bytě je umístěna kuchyňská linka se sporákem a lednicí. Koupelna je vybavena umyvadlem, vanou a pračkou. Toaleta je umístěna zvlášť. Na podlahách pokojů jsou položeny parkety. Okna v pokojích jsou vyměněna. Vytápění bytu je zajištěno lokálními plynovými topidly WAW, ohřev vody elektrickým bojlerem.  \n\nDům prošel rekonstrukcí, v domě byly opraveny sklepní prostory, střecha, fasáda, vyměněna elektroinstalace ve společných prostorách domu, stupačky a odpady, byl vybudován nový výtah. \n\nByt je 10 minut chůze a jednu stanici MHD vzdálen od centra města, v okolí bytu je veškerá občanská vybavenost. \nK relaxaci a sportu můžete využít park Lužánky anebo park na náměstí 28.října, které jsou v sousedství bytu.\n\nByt je ihned volný k nastěhování.\n\nCena bytu: 17.000 Kč/měs. + zálohy na energie a služby 4.727 Kč/měs. pro 1 osobu, každá další osoba + 517 Kč/měs.\nV ceně služeb není zahrnuta platba za internetové připojení (nájemce uzavře vlastní smlouvu).\nVratná kauce 1 měsíční nájem (platba vč. služeb).\n\n - - - - - - - - - - - - - - - - - - - -\n\nPoznámka k ceně: + zálohy na energie a služby 4.727 Kč/měs. pro 1 osobu, každá další osoba + 517 Kč/měs., + provize RK\nMěsíční poplatky: 0 Kč\nProvize: Ano\n",
+    "disposition": "twoPlusOne",
+    "houseType": null,
+    "geoCoordinates": {
+     "lat": 49.20426,
+     "lng": 16.61097
+    },
+    "photos": [
+     {
+      "id": 24385767,
+      "path": "https://photo.ulovdomov.cz/7f/FNZcpuX1nk24385767",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385768,
+      "path": "https://photo.ulovdomov.cz/8b/bEmefzcgRa24385768",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385769,
+      "path": "https://photo.ulovdomov.cz/9a/AheCkkbvgu24385769",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385770,
+      "path": "https://photo.ulovdomov.cz/0b/bLcOEfAUmy24385770",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385771,
+      "path": "https://photo.ulovdomov.cz/1w/wdinKC8w8j24385771",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385772,
+      "path": "https://photo.ulovdomov.cz/2s/sEStgCXyNc24385772",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385773,
+      "path": "https://photo.ulovdomov.cz/3g/GNw4lhbx4J24385773",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385774,
+      "path": "https://photo.ulovdomov.cz/4c/cFfRyvhdBi24385774",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385775,
+      "path": "https://photo.ulovdomov.cz/5k/KVtDMgfyUN24385775",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385776,
+      "path": "https://photo.ulovdomov.cz/6t/TzAgikj8Pb24385776",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385777,
+      "path": "https://photo.ulovdomov.cz/7d/dI7nkzAwK724385777",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385778,
+      "path": "https://photo.ulovdomov.cz/8q/QZmTCgv8gI24385778",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385779,
+      "path": "https://photo.ulovdomov.cz/9n/N2uTIUghSk24385779",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385780,
+      "path": "https://photo.ulovdomov.cz/0x/XFuKvu3vTQ24385780",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385781,
+      "path": "https://photo.ulovdomov.cz/1p/PxNUkKUlZz24385781",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385782,
+      "path": "https://photo.ulovdomov.cz/2b/Bfa75WECVR24385782",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385783,
+      "path": "https://photo.ulovdomov.cz/3t/tDuVgR376n24385783",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385784,
+      "path": "https://photo.ulovdomov.cz/4b/b03zBS1SCE24385784",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385785,
+      "path": "https://photo.ulovdomov.cz/5k/KejnJJ94AF24385785",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385786,
+      "path": "https://photo.ulovdomov.cz/6q/qB1crwt9dS24385786",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385787,
+      "path": "https://photo.ulovdomov.cz/7r/rUltCg4qwk24385787",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     },
+     {
+      "id": 24385788,
+      "path": "https://photo.ulovdomov.cz/8h/HbspTactIM24385788",
+      "alt": "Pronájem bytu 2+1 89 m2"
+     }
+    ],
+    "rentalPrice": {
+     "value": 17000,
+     "currency": "CZK"
+    },
+    "isNoCommission": false,
+    "depositPrice": null,
+    "monthlyFeesPrice": null,
+    "priceUnit": "perMonth",
+    "published": "2026-12-05T21:46:48",
+    "seo": "pronajem-brno-cerna-pole-trida-kpt-jarose-2-1",
+    "street": {
+     "id": 8401,
+     "title": "třída Kpt. Jaroše"
+    },
+    "village": {
+     "id": 347,
+     "title": "Brno"
+    },
+    "villagePart": {
+     "id": 846,
+     "title": "Černá Pole"
+    },
+    "address": {
+     "village": "brno",
+     "villagePart": "cerna-pole",
+     "street": "trida-kpt-jarose"
+    },
+    "convenience": [
+     "garden",
+     "lift"
+    ],
+    "houseConvenience": [
+     "cellar"
+    ],
+    "floorLevel": 3,
+    "availableFrom": "2026-12-10",
+    "priceNote": "+ zálohy na energie a služby 4.727 Kč/měs. pro 1 osobu, každá další osoba + 517 Kč/měs., + provize RK",
+    "offerType": "rent",
+    "propertyType": "flat",
+    "adminUrl": "https://www.ulovdomov.cz/xadmin/offer/detail/5689944",
+    "showScamWarn": false,
+    "isContacted": false,
+    "isTop": false,
+    "absoluteUrl": "https://www.ulovdomov.cz/inzerat/pronajem-brno-cerna-pole-trida-kpt-jarose-2-1/5689944"
+   }
+  ],
+  "markers": [
+   {
+    "geoCoordinates": {
+     "lat": 49.21687,
+     "lng": 16.5993
+    },
+    "offerIds": [
+     5689360
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.2448,
+     "lng": 16.66542
+    },
+    "offerIds": [
+     5647299
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21416,
+     "lng": 16.66294
+    },
+    "offerIds": [
+     5690005
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.2393,
+     "lng": 16.50088
+    },
+    "offerIds": [
+     5528717
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20426,
+     "lng": 16.61097
+    },
+    "offerIds": [
+     5689944
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19198,
+     "lng": 16.6156
+    },
+    "offerIds": [
+     5689942
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20022,
+     "lng": 16.61588
+    },
+    "offerIds": [
+     5689910,
+     5688974
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19075,
+     "lng": 16.65862
+    },
+    "offerIds": [
+     5689892
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20796,
+     "lng": 16.60379
+    },
+    "offerIds": [
+     5689891,
+     5666542
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21218,
+     "lng": 16.68978
+    },
+    "offerIds": [
+     5689885
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20055,
+     "lng": 16.60218
+    },
+    "offerIds": [
+     5689856
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18504,
+     "lng": 16.64374
+    },
+    "offerIds": [
+     5689848
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21864,
+     "lng": 16.58189
+    },
+    "offerIds": [
+     5689826
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.1936,
+     "lng": 16.60815
+    },
+    "offerIds": [
+     5689822,
+     5686426
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20197,
+     "lng": 16.6607
+    },
+    "offerIds": [
+     5689818,
+     5689009
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20671,
+     "lng": 16.60167
+    },
+    "offerIds": [
+     5689816
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17569,
+     "lng": 16.52806
+    },
+    "offerIds": [
+     5689804
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19365,
+     "lng": 16.6096
+    },
+    "offerIds": [
+     5689799
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19506,
+     "lng": 16.60673
+    },
+    "offerIds": [
+     5689782
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19402,
+     "lng": 16.6222
+    },
+    "offerIds": [
+     5689740
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.24986,
+     "lng": 16.66688
+    },
+    "offerIds": [
+     5689720
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.2077,
+     "lng": 16.60171
+    },
+    "offerIds": [
+     5689719,
+     5689713,
+     5689685
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19242,
+     "lng": 16.65036
+    },
+    "offerIds": [
+     5689701
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19947,
+     "lng": 16.57436
+    },
+    "offerIds": [
+     5102117
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18756,
+     "lng": 16.58945
+    },
+    "offerIds": [
+     5689668
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19959,
+     "lng": 16.64742
+    },
+    "offerIds": [
+     5689642
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.2687,
+     "lng": 16.52693
+    },
+    "offerIds": [
+     5689640
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22118,
+     "lng": 16.59657
+    },
+    "offerIds": [
+     5689624
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18659,
+     "lng": 16.60173
+    },
+    "offerIds": [
+     3660094
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22989,
+     "lng": 16.59006
+    },
+    "offerIds": [
+     4666510
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.1891,
+     "lng": 16.60266
+    },
+    "offerIds": [
+     5066540,
+     5688798,
+     5685676,
+     5678165,
+     5678158,
+     5678157,
+     5677298,
+     5677293,
+     5123280
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.1552,
+     "lng": 16.62451
+    },
+    "offerIds": [
+     5689597
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.1797,
+     "lng": 16.56769
+    },
+    "offerIds": [
+     5689591
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.16507,
+     "lng": 16.71849
+    },
+    "offerIds": [
+     5568889
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18756,
+     "lng": 16.58887
+    },
+    "offerIds": [
+     5689585
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20829,
+     "lng": 16.575
+    },
+    "offerIds": [
+     5689571
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19848,
+     "lng": 16.53159
+    },
+    "offerIds": [
+     5689565
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22283,
+     "lng": 16.52764
+    },
+    "offerIds": [
+     5689526
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17747,
+     "lng": 16.61905
+    },
+    "offerIds": [
+     5689520
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18951,
+     "lng": 16.62106
+    },
+    "offerIds": [
+     5689517
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.16715,
+     "lng": 16.61082
+    },
+    "offerIds": [
+     5689496
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21539,
+     "lng": 16.63804
+    },
+    "offerIds": [
+     5689495
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20123,
+     "lng": 16.62233
+    },
+    "offerIds": [
+     5689451,
+     5682359
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21638,
+     "lng": 16.49907
+    },
+    "offerIds": [
+     5689419
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17936,
+     "lng": 16.59063
+    },
+    "offerIds": [
+     5317626
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18107,
+     "lng": 16.66919
+    },
+    "offerIds": [
+     5640661
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21709,
+     "lng": 16.49716
+    },
+    "offerIds": [
+     4833633
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.24258,
+     "lng": 16.58065
+    },
+    "offerIds": [
+     5642132
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20552,
+     "lng": 16.6229
+    },
+    "offerIds": [
+     4810016
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20582,
+     "lng": 16.62489
+    },
+    "offerIds": [
+     5689274
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.24227,
+     "lng": 16.56921
+    },
+    "offerIds": [
+     5689273
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20237,
+     "lng": 16.59442
+    },
+    "offerIds": [
+     5689270,
+     5688388
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.1963,
+     "lng": 16.607
+    },
+    "offerIds": [
+     5689260,
+     5689252,
+     5689151,
+     5669802,
+     5234185
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19629,
+     "lng": 16.60831
+    },
+    "offerIds": [
+     5689258
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20045,
+     "lng": 16.62718
+    },
+    "offerIds": [
+     5689195,
+     5686914
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20324,
+     "lng": 16.48461
+    },
+    "offerIds": [
+     5689194
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18719,
+     "lng": 16.60491
+    },
+    "offerIds": [
+     5689171
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18627,
+     "lng": 16.60382
+    },
+    "offerIds": [
+     5689167
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.2124,
+     "lng": 16.63338
+    },
+    "offerIds": [
+     5675654
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20664,
+     "lng": 16.62913
+    },
+    "offerIds": [
+     5570596
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22239,
+     "lng": 16.52442
+    },
+    "offerIds": [
+     5332780
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19448,
+     "lng": 16.61825
+    },
+    "offerIds": [
+     3724619,
+     3724618
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17586,
+     "lng": 16.55824
+    },
+    "offerIds": [
+     3760629,
+     5669723
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19821,
+     "lng": 16.63277
+    },
+    "offerIds": [
+     5688896
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20208,
+     "lng": 16.62248
+    },
+    "offerIds": [
+     5686894
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17375,
+     "lng": 16.59383
+    },
+    "offerIds": [
+     5636707
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20239,
+     "lng": 16.65977
+    },
+    "offerIds": [
+     4792309
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17164,
+     "lng": 16.68941
+    },
+    "offerIds": [
+     4004634
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20087,
+     "lng": 16.61306
+    },
+    "offerIds": [
+     5689073
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22363,
+     "lng": 16.59934
+    },
+    "offerIds": [
+     4728903
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18514,
+     "lng": 16.59159
+    },
+    "offerIds": [
+     4851768
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19211,
+     "lng": 16.64936
+    },
+    "offerIds": [
+     5376820
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19018,
+     "lng": 16.62991
+    },
+    "offerIds": [
+     5689036
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.25306,
+     "lng": 16.6231
+    },
+    "offerIds": [
+     5689008
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.185,
+     "lng": 16.59382
+    },
+    "offerIds": [
+     5689006
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20308,
+     "lng": 16.57752
+    },
+    "offerIds": [
+     5688951,
+     5688918
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.1775,
+     "lng": 16.69062
+    },
+    "offerIds": [
+     5688930
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.16829,
+     "lng": 16.56901
+    },
+    "offerIds": [
+     5681776
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19485,
+     "lng": 16.59389
+    },
+    "offerIds": [
+     5686817
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20032,
+     "lng": 16.60823
+    },
+    "offerIds": [
+     5687894,
+     5688350,
+     5687631,
+     5684372,
+     5681878,
+     5680253,
+     5670297,
+     5672105
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.16752,
+     "lng": 16.57644
+    },
+    "offerIds": [
+     5672248
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18104,
+     "lng": 16.59845
+    },
+    "offerIds": [
+     5642667
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18837,
+     "lng": 16.59606
+    },
+    "offerIds": [
+     5688799
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22116,
+     "lng": 16.52344
+    },
+    "offerIds": [
+     5638221
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19522,
+     "lng": 16.57819
+    },
+    "offerIds": [
+     5688780,
+     5685983
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19863,
+     "lng": 16.59375
+    },
+    "offerIds": [
+     5688777
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21634,
+     "lng": 16.49552
+    },
+    "offerIds": [
+     5036870
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21738,
+     "lng": 16.50357
+    },
+    "offerIds": [
+     5099469
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19114,
+     "lng": 16.60225
+    },
+    "offerIds": [
+     5688718
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20122,
+     "lng": 16.60568
+    },
+    "offerIds": [
+     5688714,
+     5680995
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20666,
+     "lng": 16.60063
+    },
+    "offerIds": [
+     5688698
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18897,
+     "lng": 16.53107
+    },
+    "offerIds": [
+     5688690
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18969,
+     "lng": 16.59019
+    },
+    "offerIds": [
+     4305642
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.24818,
+     "lng": 16.58304
+    },
+    "offerIds": [
+     5687495
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21528,
+     "lng": 16.56998
+    },
+    "offerIds": [
+     5688638
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22212,
+     "lng": 16.52858
+    },
+    "offerIds": [
+     5688532
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.1644,
+     "lng": 16.59429
+    },
+    "offerIds": [
+     5688468
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.24539,
+     "lng": 16.5704
+    },
+    "offerIds": [
+     5688389
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21251,
+     "lng": 16.59092
+    },
+    "offerIds": [
+     5688387,
+     1725333
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20778,
+     "lng": 16.65978
+    },
+    "offerIds": [
+     5685503
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20812,
+     "lng": 16.57483
+    },
+    "offerIds": [
+     5667029
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20891,
+     "lng": 16.60008
+    },
+    "offerIds": [
+     5688306
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21876,
+     "lng": 16.60127
+    },
+    "offerIds": [
+     5688276
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18836,
+     "lng": 16.60737
+    },
+    "offerIds": [
+     5688265
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21939,
+     "lng": 16.61628
+    },
+    "offerIds": [
+     5688235
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21017,
+     "lng": 16.58672
+    },
+    "offerIds": [
+     5684866
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21965,
+     "lng": 16.51218
+    },
+    "offerIds": [
+     5688178
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21869,
+     "lng": 16.61562
+    },
+    "offerIds": [
+     5688162
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.24366,
+     "lng": 16.57758
+    },
+    "offerIds": [
+     5688161
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19104,
+     "lng": 16.61935
+    },
+    "offerIds": [
+     5683104
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.2094,
+     "lng": 16.6002
+    },
+    "offerIds": [
+     5688116
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.1969,
+     "lng": 16.61533
+    },
+    "offerIds": [
+     5688085,
+     5687470
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22723,
+     "lng": 16.61825
+    },
+    "offerIds": [
+     5688053
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21992,
+     "lng": 16.59513
+    },
+    "offerIds": [
+     5688052
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20633,
+     "lng": 16.62843
+    },
+    "offerIds": [
+     5688021
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21068,
+     "lng": 16.62888
+    },
+    "offerIds": [
+     5687995
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.28522,
+     "lng": 16.63492
+    },
+    "offerIds": [
+     5687990
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18426,
+     "lng": 16.62154
+    },
+    "offerIds": [
+     5687876,
+     5687781,
+     5687774,
+     5687773,
+     5677638,
+     5677637,
+     5677635,
+     5677634,
+     5686830,
+     5686052,
+     5685390,
+     5685386,
+     5682077,
+     5682076,
+     5682070,
+     5676872,
+     5675585,
+     5673876,
+     5649206
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17934,
+     "lng": 16.59302
+    },
+    "offerIds": [
+     5687833
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20099,
+     "lng": 16.63873
+    },
+    "offerIds": [
+     5652543
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17725,
+     "lng": 16.48868
+    },
+    "offerIds": [
+     5687755
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21623,
+     "lng": 16.61424
+    },
+    "offerIds": [
+     5682117,
+     5680609
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21951,
+     "lng": 16.55666
+    },
+    "offerIds": [
+     5687746
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20191,
+     "lng": 16.60759
+    },
+    "offerIds": [
+     5687738,
+     4257252
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21533,
+     "lng": 16.59876
+    },
+    "offerIds": [
+     5681410
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21065,
+     "lng": 16.63135
+    },
+    "offerIds": [
+     5687640
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22423,
+     "lng": 16.5857
+    },
+    "offerIds": [
+     3903675
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20222,
+     "lng": 16.66086
+    },
+    "offerIds": [
+     5687502
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21318,
+     "lng": 16.6198
+    },
+    "offerIds": [
+     5687457
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.16673,
+     "lng": 16.71981
+    },
+    "offerIds": [
+     5687455
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22153,
+     "lng": 16.59367
+    },
+    "offerIds": [
+     5687212
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22124,
+     "lng": 16.58562
+    },
+    "offerIds": [
+     5687207
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.16436,
+     "lng": 16.56926
+    },
+    "offerIds": [
+     5687195
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.2339,
+     "lng": 16.5915
+    },
+    "offerIds": [
+     5687127
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21737,
+     "lng": 16.61442
+    },
+    "offerIds": [
+     5687120
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20031,
+     "lng": 16.60822
+    },
+    "offerIds": [
+     5687022
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20762,
+     "lng": 16.58539
+    },
+    "offerIds": [
+     5686870
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.23403,
+     "lng": 16.64692
+    },
+    "offerIds": [
+     5686846
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21688,
+     "lng": 16.59931
+    },
+    "offerIds": [
+     5686816
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18295,
+     "lng": 16.5922
+    },
+    "offerIds": [
+     5686773
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.1998,
+     "lng": 16.59505
+    },
+    "offerIds": [
+     5660992
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17974,
+     "lng": 16.59441
+    },
+    "offerIds": [
+     5686719
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.27747,
+     "lng": 16.6066
+    },
+    "offerIds": [
+     4750596
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19299,
+     "lng": 16.62191
+    },
+    "offerIds": [
+     5613737
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18451,
+     "lng": 16.6231
+    },
+    "offerIds": [
+     5686581,
+     5685021,
+     5681197,
+     5681189,
+     5681177,
+     5681176,
+     5681173
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21361,
+     "lng": 16.55032
+    },
+    "offerIds": [
+     5686577
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20757,
+     "lng": 16.60257
+    },
+    "offerIds": [
+     5686549
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19677,
+     "lng": 16.53193
+    },
+    "offerIds": [
+     5686532
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18909,
+     "lng": 16.6041
+    },
+    "offerIds": [
+     5686515
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21546,
+     "lng": 16.49753
+    },
+    "offerIds": [
+     5686483
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17303,
+     "lng": 16.68474
+    },
+    "offerIds": [
+     5686422
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20954,
+     "lng": 16.66053
+    },
+    "offerIds": [
+     5686420
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17812,
+     "lng": 16.68292
+    },
+    "offerIds": [
+     5686333
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19624,
+     "lng": 16.58618
+    },
+    "offerIds": [
+     5686266
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21583,
+     "lng": 16.60092
+    },
+    "offerIds": [
+     4812834
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18512,
+     "lng": 16.63599
+    },
+    "offerIds": [
+     5686213,
+     5684106,
+     5683920
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20871,
+     "lng": 16.585
+    },
+    "offerIds": [
+     5686196
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22104,
+     "lng": 16.53047
+    },
+    "offerIds": [
+     5639096
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21058,
+     "lng": 16.62443
+    },
+    "offerIds": [
+     5686145
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21238,
+     "lng": 16.60133
+    },
+    "offerIds": [
+     5685941
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.2227,
+     "lng": 16.59776
+    },
+    "offerIds": [
+     5635661,
+     5683783,
+     5645368
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18661,
+     "lng": 16.64134
+    },
+    "offerIds": [
+     5685761
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18746,
+     "lng": 16.59515
+    },
+    "offerIds": [
+     5685682
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17168,
+     "lng": 16.57885
+    },
+    "offerIds": [
+     4584900
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19095,
+     "lng": 16.64688
+    },
+    "offerIds": [
+     5685624
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22533,
+     "lng": 16.62563
+    },
+    "offerIds": [
+     5685617
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20248,
+     "lng": 16.62597
+    },
+    "offerIds": [
+     5685338
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21801,
+     "lng": 16.50137
+    },
+    "offerIds": [
+     4857052
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17512,
+     "lng": 16.62928
+    },
+    "offerIds": [
+     4517493
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18904,
+     "lng": 16.60517
+    },
+    "offerIds": [
+     5685318
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20194,
+     "lng": 16.69174
+    },
+    "offerIds": [
+     5610117
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20175,
+     "lng": 16.59465
+    },
+    "offerIds": [
+     5685240
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.2035,
+     "lng": 16.61982
+    },
+    "offerIds": [
+     5685216
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19243,
+     "lng": 16.60444
+    },
+    "offerIds": [
+     5685203
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19466,
+     "lng": 16.63705
+    },
+    "offerIds": [
+     5684914
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.221,
+     "lng": 16.58156
+    },
+    "offerIds": [
+     5658548,
+     5662197,
+     5656770,
+     5658496,
+     5658176,
+     5658537,
+     5658006,
+     5658003,
+     5657973
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19707,
+     "lng": 16.64874
+    },
+    "offerIds": [
+     5591879
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20974,
+     "lng": 16.67673
+    },
+    "offerIds": [
+     5643482
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21462,
+     "lng": 16.62503
+    },
+    "offerIds": [
+     5684808
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.2033,
+     "lng": 16.62114
+    },
+    "offerIds": [
+     5684774
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21322,
+     "lng": 16.52389
+    },
+    "offerIds": [
+     5684595
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19431,
+     "lng": 16.55993
+    },
+    "offerIds": [
+     5679088
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19851,
+     "lng": 16.6007
+    },
+    "offerIds": [
+     5684534
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20807,
+     "lng": 16.61066
+    },
+    "offerIds": [
+     5682293
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20464,
+     "lng": 16.65776
+    },
+    "offerIds": [
+     5684068
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22176,
+     "lng": 16.58363
+    },
+    "offerIds": [
+     5678742
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18719,
+     "lng": 16.60076
+    },
+    "offerIds": [
+     5683912
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18867,
+     "lng": 16.65905
+    },
+    "offerIds": [
+     5683743
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.187,
+     "lng": 16.58804
+    },
+    "offerIds": [
+     5683671
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18119,
+     "lng": 16.66938
+    },
+    "offerIds": [
+     5391701
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.2188,
+     "lng": 16.5997
+    },
+    "offerIds": [
+     5683511
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20449,
+     "lng": 16.671
+    },
+    "offerIds": [
+     5683476
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21999,
+     "lng": 16.57274
+    },
+    "offerIds": [
+     5683383
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.2191,
+     "lng": 16.58028
+    },
+    "offerIds": [
+     5660672
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19276,
+     "lng": 16.60878
+    },
+    "offerIds": [
+     5683222
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21802,
+     "lng": 16.5856
+    },
+    "offerIds": [
+     5683038
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20329,
+     "lng": 16.59858
+    },
+    "offerIds": [
+     5682461
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19194,
+     "lng": 16.60064
+    },
+    "offerIds": [
+     5682601
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19637,
+     "lng": 16.60557
+    },
+    "offerIds": [
+     5682427
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19529,
+     "lng": 16.59347
+    },
+    "offerIds": [
+     5682251,
+     5679844,
+     5679252,
+     5679245
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20407,
+     "lng": 16.60505
+    },
+    "offerIds": [
+     5682195,
+     5668780
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19607,
+     "lng": 16.6068
+    },
+    "offerIds": [
+     5670853
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.2168,
+     "lng": 16.60301
+    },
+    "offerIds": [
+     5681809
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20869,
+     "lng": 16.66115
+    },
+    "offerIds": [
+     5681790
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20857,
+     "lng": 16.67577
+    },
+    "offerIds": [
+     5681686
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20417,
+     "lng": 16.65671
+    },
+    "offerIds": [
+     5681220
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.14334,
+     "lng": 16.54958
+    },
+    "offerIds": [
+     5681053
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.16587,
+     "lng": 16.57689
+    },
+    "offerIds": [
+     5681005
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22494,
+     "lng": 16.55691
+    },
+    "offerIds": [
+     5680822
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21307,
+     "lng": 16.58433
+    },
+    "offerIds": [
+     5608689
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20086,
+     "lng": 16.60106
+    },
+    "offerIds": [
+     5679893
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22155,
+     "lng": 16.59808
+    },
+    "offerIds": [
+     5679884
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18486,
+     "lng": 16.59355
+    },
+    "offerIds": [
+     5679615
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19359,
+     "lng": 16.6239
+    },
+    "offerIds": [
+     5582635
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.1944,
+     "lng": 16.64235
+    },
+    "offerIds": [
+     5678759
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18893,
+     "lng": 16.59638
+    },
+    "offerIds": [
+     5678170,
+     5677309,
+     5677307,
+     5677299
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19926,
+     "lng": 16.64637
+    },
+    "offerIds": [
+     5669069
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19013,
+     "lng": 16.59503
+    },
+    "offerIds": [
+     5677763,
+     5677288
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19019,
+     "lng": 16.59955
+    },
+    "offerIds": [
+     5677294
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20596,
+     "lng": 16.61696
+    },
+    "offerIds": [
+     5676907
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17383,
+     "lng": 16.68737
+    },
+    "offerIds": [
+     5676640
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17187,
+     "lng": 16.64609
+    },
+    "offerIds": [
+     5674895
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19998,
+     "lng": 16.60532
+    },
+    "offerIds": [
+     5672309
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19369,
+     "lng": 16.60699
+    },
+    "offerIds": [
+     4719449
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20014,
+     "lng": 16.61557
+    },
+    "offerIds": [
+     5668944
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18028,
+     "lng": 16.61905
+    },
+    "offerIds": [
+     5666964
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21723,
+     "lng": 16.57224
+    },
+    "offerIds": [
+     5658385
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19817,
+     "lng": 16.62788
+    },
+    "offerIds": [
+     5644579
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.23465,
+     "lng": 16.62591
+    },
+    "offerIds": [
+     5644260
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18605,
+     "lng": 16.63699
+    },
+    "offerIds": [
+     5627811
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20147,
+     "lng": 16.61679
+    },
+    "offerIds": [
+     5642608
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.23004,
+     "lng": 16.5842
+    },
+    "offerIds": [
+     5641739
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.1867,
+     "lng": 16.60658
+    },
+    "offerIds": [
+     5636855
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20166,
+     "lng": 16.62358
+    },
+    "offerIds": [
+     5478798
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19045,
+     "lng": 16.6267
+    },
+    "offerIds": [
+     5564742
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20538,
+     "lng": 16.59774
+    },
+    "offerIds": [
+     5445591
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20163,
+     "lng": 16.62334
+    },
+    "offerIds": [
+     5522595
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20394,
+     "lng": 16.56024
+    },
+    "offerIds": [
+     5269930
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.21703,
+     "lng": 16.59274
+    },
+    "offerIds": [
+     2068123
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.22592,
+     "lng": 16.59327
+    },
+    "offerIds": [
+     5092845,
+     5423892,
+     4425546,
+     4559826
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20631,
+     "lng": 16.63934
+    },
+    "offerIds": [
+     5447271
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.18388,
+     "lng": 16.62043
+    },
+    "offerIds": [
+     5446452
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.17357,
+     "lng": 16.59576
+    },
+    "offerIds": [
+     2448291
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.27657,
+     "lng": 16.43418
+    },
+    "offerIds": [
+     5259546
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.20565,
+     "lng": 16.59726
+    },
+    "offerIds": [
+     5053107
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.19264,
+     "lng": 16.60349
+    },
+    "offerIds": [
+     5018942
+    ]
+   },
+   {
+    "geoCoordinates": {
+     "lat": 49.28791,
+     "lng": 16.63063
+    },
+    "offerIds": [
+     1203121
+    ]
+   }
+  ]
+ }
+}

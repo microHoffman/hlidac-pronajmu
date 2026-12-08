@@ -1,0 +1,118 @@
+import { describe, expect, it } from "vitest";
+import { buildPrompt, feedbackSummary } from "../src/ai/judge.ts";
+import { Db } from "../src/db/db.ts";
+import { emptyListing, type Listing } from "../src/domain/listing.ts";
+import { createApp, waUrl } from "../src/web/server.ts";
+import { aiResult, testProfile } from "./helpers.ts";
+
+const profile = { ...testProfile(), sender: { name: "Jan Novák", phone: "+420 600 000 000", gender: "male" as const } };
+
+function seed() {
+  const db = new Db(":memory:");
+  const l: Listing = {
+    ...emptyListing("sreality", "1"),
+    url: "https://www.sreality.cz/detail/1",
+    title: "Pronájem bytu 2+kk 52 m²",
+    disposition: "2+kk",
+    areaM2: 52,
+    rentCzk: 19000,
+    fees: { total: 3000 },
+    district: "Veveří",
+    city: "Brno",
+    address: "Kounicova, Brno - Veveří",
+    gps: { lat: 49.2, lng: 16.6 },
+    images: ["https://img.example/1.jpg"],
+    description: "<script>alert(1)</script> Pěkný byt",
+    contact: { phone: "777 123 456", kind: "agency" },
+  };
+  const id = db.insertListing(l, { verdict: "candidate", reasons: [], notifyStatus: "sent", hasDetail: true, now: new Date().toISOString(), aiStatus: "done" });
+  db.saveAi(id, { status: "done", result: aiResult() });
+  db.updateSourceState("sreality", { status: "ok", last_ok_at: new Date().toISOString() });
+  return { db, id };
+}
+
+describe("dashboard", () => {
+  it("lists, shows details, map and sources", async () => {
+    const { db, id } = seed();
+    const app = createApp(db, profile);
+    const list = await (await app.request("/")).text();
+    expect(list).toContain(`href="/l/${id}"`);
+    expect(list).toContain("22");
+    const rows = await (await app.request("/rows?status=all&q=Kounicova")).text();
+    expect(rows).toContain("2+kk · 52 m²");
+    const detail = await (await app.request(`/l/${id}`)).text();
+    expect(detail).toContain('<div class="photos"><img loading="lazy" src="https://img.example/1.jpg"');
+    expect(detail).toContain('id="gal"'); // photo viewer
+    expect(detail).toContain("ArrowRight");
+    expect(detail).toContain("&lt;script&gt;alert(1)&lt;/script&gt;");
+    expect(detail).toContain("S pozdravem\nJan Novák\n+420 600 000 000");
+    expect((await app.request("/l/999")).status).toBe(404);
+    expect(await (await app.request("/map")).text()).toContain('"id":' + id);
+    expect(await (await app.request("/sources")).text()).toContain("Sreality");
+  });
+  it("redirects to SMS and WhatsApp with the signed draft", async () => {
+    const { db, id } = seed();
+    const app = createApp(db, profile);
+    const sms = await app.request(`/go/sms/${id}`);
+    expect(sms.status).toBe(302);
+    expect(sms.headers.get("location")).toMatch(/^sms:777123456\?body=Dobr%C3%BD%20den/);
+    const wa = await app.request(`/go/wa/${id}`);
+    expect(wa.headers.get("location")).toMatch(/^https:\/\/wa\.me\/420777123456\?text=/);
+    expect(decodeURIComponent(wa.headers.get("location")!)).toContain("Jan Novák");
+    expect(waUrl("+420 777 123 456", "x")).toBe("https://wa.me/420777123456?text=x");
+  });
+});
+
+describe("feedback in the prompt", () => {
+  it("includes recent ratings as calibration examples", () => {
+    const { db, id } = seed();
+    db.setFeedback(id, "down");
+    const fb = db.recentFeedback().map((f) => ({ value: f.value, summary: feedbackSummary(f.listing, f.ai) }));
+    expect(fb[0]!.summary).toContain("2+kk, 52 m², Veveří, 21500 CZK/month");
+    const prompt = buildPrompt(emptyListing("x", "2"), profile, [], 0, new Date(), fb);
+    expect(prompt).toContain("👎 disliked: 2+kk, 52 m²");
+    expect(buildPrompt(emptyListing("x", "2"), profile, [], 0, new Date(), [])).not.toContain("recent ratings");
+  });
+});
+
+describe("telegram texts", async () => {
+  const { newText, profileText, dailySummaryText } = await import("../src/notify/telegram.ts");
+  const { parseProfile } = await import("../src/config/profile.ts");
+  const { readFileSync } = await import("node:fs");
+  const { Db } = await import("../src/db/db.ts");
+  it("lists recent alerts, the profile and the daily summary", () => {
+    const db = new Db(":memory:");
+    expect(newText(db)).toContain("žádná");
+    const p = parseProfile(readFileSync("config/profile.example.yaml", "utf8"));
+    expect(profileText(p)).toContain("Vana v koupelně");
+    expect(dailySummaryText(db)).toContain("0 nových inzerátů");
+  });
+});
+
+describe("eval page", async () => {
+  const { outcome, summarize } = await import("../src/ai/eval.ts");
+  it("scores labels against AI verdicts", () => {
+    expect(outcome("good", "no")).toBe("missed");
+    expect(outcome("bad", "maybe")).toBe("noise");
+    expect(outcome("maybe", "no")).toBe("ok");
+    expect(summarize([{ label: "good", verdict: "match" }, { label: "good", verdict: "no" }, { label: "bad", verdict: null }])).toMatchObject({ total: 2, ok: 1, missed: 1, goodAsMatch: 1, good: 2 });
+  });
+
+  it("serves a listing to label, stores the label and shows the AI verdict afterwards", async () => {
+    const db = new Db(":memory:");
+    const l: Listing = { ...emptyListing("sreality", "e1"), url: "https://x.cz/e1", title: "Byt e1", disposition: "2+kk", areaM2: 50, rentCzk: 18000 };
+    db.insertListing(l, { verdict: "maybe", reasons: ["Poplatky neuvedeny"], notifyStatus: "sent", hasDetail: true, now: new Date().toISOString(), aiStatus: "done" });
+    const id = db.getListing("sreality", "e1")!.id;
+    db.saveAi(id, { status: "done", result: aiResult({ verdict: "maybe" }), verdict: "maybe", reasons: ["Poplatky neuvedeny"] });
+    const app = createApp(db, testProfile());
+    const page = await (await app.request("/eval")).text();
+    expect(page).toContain("1 / 1");
+    expect(page).not.toContain("Poplatky neuvedeny"); // the AI's view stays hidden until you label
+    const res = await app.request(`/eval/${id}`, { method: "POST", body: new URLSearchParams({ label: "bad", note: "moc daleko" }) });
+    expect(res.status).toBe(303);
+    const after = await (await app.request(`/eval?last=${id}`)).text();
+    expect(after).toContain("zbytečné upozornění");
+    expect(after).toContain("moc daleko");
+    expect((await app.request(`/eval/${id}`, { method: "POST", headers: { origin: "http://evil.example", host: "localhost" }, body: new URLSearchParams({ label: "good" }) })).status).toBe(403);
+  });
+});

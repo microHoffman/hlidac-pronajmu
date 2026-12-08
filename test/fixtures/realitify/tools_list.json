@@ -1,0 +1,443 @@
+{
+ "jsonrpc": "2.0",
+ "id": 2,
+ "result": {
+  "tools": [
+   {
+    "name": "search_listings",
+    "title": "Search listings",
+    "description": "Use when: user looks for current flats/houses to rent or buy in Czechia (“hledám byt”, “flat in Prague under 20000”).\n\nDo NOT use when: user asks only for statistics (use locality_stats), fairness of one price (use price_check),\nwhat is new in last N hours (use new_listings), or details of one known id (use get_listing).\n\nExamples CZ: „hledám 2+kk v Praze do 20000“; „prodej bytu Brno“.\nExamples EN: \"2-room flat in Prague under 20000 CZK\"; \"apartments for sale in Ostrava\".",
+    "inputSchema": {
+     "properties": {
+      "locality": {
+       "default": "",
+       "description": "Czech city/district label, e.g. Praha, Prague 5, Smíchov, Brno. Allowed: Czech localities present in catalog.",
+       "type": "string"
+      },
+      "offer_type": {
+       "anyOf": [
+        {
+         "enum": [
+          "pronajem",
+          "prodej"
+         ],
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Allowed: pronajem (rent) | prodej (sale). Example: pronajem."
+      },
+      "max_price": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Maximum price in CZK. Example: 20000 for rent."
+      },
+      "min_price": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Minimum price in CZK. Example: 15000."
+      },
+      "disposition": {
+       "default": "",
+       "description": "Layout filter. Examples: 2+kk, 2kk, 3+1, dvoupokojový. Comma-separated allowed.",
+       "type": "string"
+      },
+      "min_area": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Minimum floor area in m². Example: 45."
+      },
+      "limit": {
+       "default": 10,
+       "description": "Max results 1–20. Example: 10.",
+       "type": "integer"
+      },
+      "sort": {
+       "enum": [
+        "newest",
+        "cheapest",
+        "best_value"
+       ],
+       "type": "string",
+       "default": "newest",
+       "description": "Allowed: newest | cheapest | best_value (lowest CZK/m² vs locality). Example: newest."
+      },
+      "estate_scope": {
+       "enum": [
+        "apartment",
+        "any"
+       ],
+       "type": "string",
+       "default": "apartment",
+       "description": "Allowed: apartment (default flats only) | any (include non-residential when explicitly asked)."
+      }
+     },
+     "type": "object"
+    },
+    "outputSchema": {
+     "additionalProperties": true,
+     "type": "object"
+    },
+    "annotations": {
+     "title": "Search listings",
+     "readOnlyHint": true,
+     "destructiveHint": false,
+     "idempotentHint": true,
+     "openWorldHint": false
+    },
+    "_meta": {
+     "_fastmcp": {
+      "tags": []
+     }
+    }
+   },
+   {
+    "name": "new_listings",
+    "title": "New listings",
+    "description": "Use when: user asks what is new / recently published (“co je nového”, “new rentals last 24 hours”).\n\nDo NOT use when: user wants a general search without a time window (use search_listings),\nor only market averages (use locality_stats). Relies on Realitify first_seen, not portal “updated” alone.",
+    "inputSchema": {
+     "properties": {
+      "locality": {
+       "default": "",
+       "description": "Czech locality. Example: Praha 5.",
+       "type": "string"
+      },
+      "offer_type": {
+       "enum": [
+        "pronajem",
+        "prodej"
+       ],
+       "type": "string",
+       "default": "pronajem",
+       "description": "Allowed: pronajem | prodej. Default pronajem."
+      },
+      "since_hours": {
+       "default": 24,
+       "description": "Hours back (1–168). Example: 24.",
+       "type": "integer"
+      },
+      "disposition": {
+       "default": "",
+       "description": "Optional layout, e.g. 2+kk.",
+       "type": "string"
+      },
+      "max_price": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Optional max price CZK. Example: 25000."
+      },
+      "min_area": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Optional min m². Example: 40."
+      },
+      "limit": {
+       "default": 10,
+       "description": "Max results 1–20. Example: 10.",
+       "type": "integer"
+      },
+      "estate_scope": {
+       "enum": [
+        "apartment",
+        "any"
+       ],
+       "type": "string",
+       "default": "apartment",
+       "description": "Allowed: apartment | any."
+      }
+     },
+     "type": "object"
+    },
+    "outputSchema": {
+     "additionalProperties": true,
+     "type": "object"
+    },
+    "annotations": {
+     "title": "New listings",
+     "readOnlyHint": true,
+     "destructiveHint": false,
+     "idempotentHint": true,
+     "openWorldHint": false
+    },
+    "_meta": {
+     "_fastmcp": {
+      "tags": []
+     }
+    }
+   },
+   {
+    "name": "get_listing",
+    "title": "Listing detail",
+    "description": "Use when: user wants details for one listing already returned (“otevři tu první”, “open listing id …”).\n\nDo NOT use when: user has not searched yet — call search_listings first. Do not invent ids.",
+    "inputSchema": {
+     "properties": {
+      "listing_id": {
+       "description": "Numeric id or listing_key from search_listings/new_listings. Example: 123456 or a listing_key string.",
+       "type": "string"
+      }
+     },
+     "required": [
+      "listing_id"
+     ],
+     "type": "object"
+    },
+    "outputSchema": {
+     "additionalProperties": true,
+     "type": "object"
+    },
+    "annotations": {
+     "title": "Listing detail",
+     "readOnlyHint": true,
+     "destructiveHint": false,
+     "idempotentHint": true,
+     "openWorldHint": false
+    },
+    "_meta": {
+     "_fastmcp": {
+      "tags": []
+     }
+    }
+   },
+   {
+    "name": "get_listing_photos",
+    "title": "Listing photos",
+    "description": "Use when: user wants to SEE photos of a listing already returned by search_listings/new_listings.\n\nDownloads the images server-side and returns them as inline image content, so they display directly in chat\n(plain external image URLs usually cannot be rendered). Do NOT use for text details (get_listing).",
+    "inputSchema": {
+     "properties": {
+      "listing_id": {
+       "description": "Numeric id or listing_key from search_listings/new_listings.",
+       "type": "string"
+      },
+      "limit": {
+       "default": 3,
+       "description": "How many photos to download, 1-6. Default 3.",
+       "type": "integer"
+      }
+     },
+     "required": [
+      "listing_id"
+     ],
+     "type": "object"
+    },
+    "annotations": {
+     "title": "Listing photos",
+     "readOnlyHint": true,
+     "destructiveHint": false,
+     "idempotentHint": true,
+     "openWorldHint": true
+    },
+    "_meta": {
+     "_fastmcp": {
+      "tags": []
+     }
+    }
+   },
+   {
+    "name": "locality_stats",
+    "title": "Locality statistics",
+    "description": "Use when: user asks how many active listings or median/average rent/sale price (incl. CZK/m²) in a locality.\n\nDo NOT use when: user wants concrete listing cards (use search_listings) or fairness of one asking price (use price_check).",
+    "inputSchema": {
+     "properties": {
+      "locality": {
+       "description": "Czech locality. Example: Brno or Praha.",
+       "type": "string"
+      },
+      "offer_type": {
+       "anyOf": [
+        {
+         "enum": [
+          "pronajem",
+          "prodej"
+         ],
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Allowed: pronajem | prodej."
+      },
+      "disposition": {
+       "default": "",
+       "description": "Optional layout filter, e.g. 2+kk.",
+       "type": "string"
+      }
+     },
+     "required": [
+      "locality"
+     ],
+     "type": "object"
+    },
+    "outputSchema": {
+     "additionalProperties": true,
+     "type": "object"
+    },
+    "annotations": {
+     "title": "Locality statistics",
+     "readOnlyHint": true,
+     "destructiveHint": false,
+     "idempotentHint": true,
+     "openWorldHint": false
+    },
+    "_meta": {
+     "_fastmcp": {
+      "tags": []
+     }
+    }
+   },
+   {
+    "name": "price_check",
+    "title": "Price check",
+    "description": "Use when: user asks if a price is fair/high/low vs the market (“je 25000 za 2+kk hodně?”).\n\nDo NOT use when: user wants to browse listings (search_listings) or only locality averages without an asking price (locality_stats).\nReturns median (primary), avg, percentile, vs_median_pct, vs_avg_pct, comparable_count.",
+    "inputSchema": {
+     "properties": {
+      "locality": {
+       "description": "Czech locality for comparables. Example: Vinohrady or Brno.",
+       "type": "string"
+      },
+      "offer_type": {
+       "enum": [
+        "pronajem",
+        "prodej"
+       ],
+       "type": "string",
+       "description": "Allowed: pronajem | prodej."
+      },
+      "price": {
+       "description": "Asked price in CZK. Example: 25000.",
+       "type": "integer"
+      },
+      "disposition": {
+       "default": "",
+       "description": "Layout, e.g. 2+kk.",
+       "type": "string"
+      },
+      "area": {
+       "anyOf": [
+        {
+         "type": "integer"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": null,
+       "description": "Floor area m² for tighter comparables. Example: 55."
+      }
+     },
+     "required": [
+      "locality",
+      "offer_type",
+      "price"
+     ],
+     "type": "object"
+    },
+    "outputSchema": {
+     "additionalProperties": true,
+     "type": "object"
+    },
+    "annotations": {
+     "title": "Price check",
+     "readOnlyHint": true,
+     "destructiveHint": false,
+     "idempotentHint": true,
+     "openWorldHint": false
+    },
+    "_meta": {
+     "_fastmcp": {
+      "tags": []
+     }
+    }
+   },
+   {
+    "name": "compare_localities",
+    "title": "Compare localities",
+    "description": "Use when: user wants side-by-side prices/counts for 2+ localities (“Praha vs Brno”).\n\nDo NOT use when: only one locality (use locality_stats) or user wants listing cards (search_listings).",
+    "inputSchema": {
+     "properties": {
+      "localities": {
+       "description": "Two or more Czech localities. Example: [\"Praha\", \"Brno\"] or [\"Praha 5\", \"Praha 8\"].",
+       "items": {
+        "type": "string"
+       },
+       "type": "array"
+      },
+      "offer_type": {
+       "enum": [
+        "pronajem",
+        "prodej"
+       ],
+       "type": "string",
+       "default": "pronajem",
+       "description": "Allowed: pronajem | prodej. Default pronajem."
+      },
+      "disposition": {
+       "default": "",
+       "description": "Optional layout filter, e.g. 2+kk.",
+       "type": "string"
+      }
+     },
+     "required": [
+      "localities"
+     ],
+     "type": "object"
+    },
+    "outputSchema": {
+     "additionalProperties": true,
+     "type": "object"
+    },
+    "annotations": {
+     "title": "Compare localities",
+     "readOnlyHint": true,
+     "destructiveHint": false,
+     "idempotentHint": true,
+     "openWorldHint": false
+    },
+    "_meta": {
+     "_fastmcp": {
+      "tags": []
+     }
+    }
+   }
+  ]
+ }
+}
