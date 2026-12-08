@@ -24,14 +24,28 @@ h1{font-size:24px;line-height:1.25}h2{font-size:15px}h3{font-size:13px;color:var
 
 /* top bar */
 .top{position:sticky;top:0;z-index:1000;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--bd)}
-.top .in{max-width:1160px;margin:0 auto;padding:0 20px;height:56px;display:flex;align-items:center;gap:24px}
-.brand{display:flex;align-items:center;gap:9px;font-weight:650;color:var(--fg);white-space:nowrap}.brand:hover{text-decoration:none}
-.brand svg{width:26px;height:26px;flex:none}
-.top nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}
-.top nav a{color:var(--mut);padding:6px 12px;border-radius:999px;white-space:nowrap;font-weight:500}
+.top .in{max-width:1160px;margin:0 auto;padding:0 20px;height:56px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px}
+.brand{justify-self:start}
+.brand{display:flex;align-items:center;gap:10px;color:var(--fg);white-space:nowrap}.brand:hover{text-decoration:none}
+.brand svg{width:32px;height:32px;flex:none;border-radius:9px;box-shadow:0 1px 2px rgba(20,40,30,.18)}
+.brand .name{display:flex;flex-direction:column;line-height:1.15}
+.brand b{font-weight:680;font-size:15px;letter-spacing:-.015em}
+.brand small{font-size:11.5px;color:var(--mut);font-weight:500}
+.top nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.top nav::-webkit-scrollbar{display:none}
+.top nav a{display:inline-flex;align-items:center;gap:7px;color:var(--mut);padding:7px 12px;border-radius:999px;white-space:nowrap;font-weight:550;transition:background .15s,color .15s}
+.top nav a svg{width:16px;height:16px;flex:none;opacity:.85}
 .top nav a:hover{color:var(--fg);background:var(--sunken);text-decoration:none}
-.top nav a.on{color:var(--fg);background:var(--sunken)}
-main{max-width:1160px;margin:0 auto;padding:28px 20px 64px}
+.top nav a.on{color:var(--ac);background:var(--ac-soft)}.top nav a.on svg{opacity:1}
+body{min-height:100vh;display:flex;flex-direction:column}
+main{max-width:1160px;width:100%;margin:0 auto;padding:28px 20px 64px;flex:1}
+/* footer: the bot's own pages */
+.foot{border-top:1px solid var(--bd);font-size:13px}
+.foot .in{max-width:1160px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot nav{display:flex;gap:4px}
+.foot nav a{display:inline-flex;align-items:center;gap:6px;color:var(--mut);padding:5px 10px;border-radius:999px;font-weight:500}
+.foot nav a svg{width:14px;height:14px;opacity:.85}
+.foot nav a:hover{color:var(--fg);background:var(--sunken);text-decoration:none}
+.foot nav a.on{color:var(--ac);background:var(--ac-soft)}
 .ph{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
 .ph p{margin:4px 0 0;color:var(--mut)}
 
@@ -88,6 +102,8 @@ select{appearance:none;-webkit-appearance:none;padding-right:30px;background-ima
 .item .t a::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
 .item .t a:hover{text-decoration:none}.item:hover .t a{color:var(--link)}
 .item .loc{color:var(--mut)}
+.item .trip{display:inline-flex;align-items:center;gap:4px;color:var(--mut);font-size:13px;font-variant-numeric:tabular-nums}
+.item .trip svg{width:14px;height:14px;opacity:.8}
 .item .hl{margin:3px 0 7px;color:var(--fg);opacity:.86;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .item .meta{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;color:var(--mut);font-size:12.5px}
 .item .side{display:flex;align-items:center;gap:16px;text-align:right}
@@ -161,8 +177,8 @@ td.wrap{max-width:420px}
 
 @media (max-width:900px){.cols{grid-template-columns:1fr}}
 @media (max-width:640px){
-  main{padding:18px 12px 48px}.top .in{padding:0 12px;gap:12px}.brand span{display:none}
-  .top nav a{padding:6px 8px}
+  main{padding:18px 12px 48px}.top .in{padding:0 12px;gap:10px}.foot .in{padding:12px}.brand .name{display:none}
+  .top nav a{padding:7px 10px;gap:6px}
   h1{font-size:20px}
   .item{grid-template-columns:84px 1fr;gap:12px;padding:10px}
   .thumb{width:84px;height:68px}

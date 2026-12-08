@@ -14,7 +14,10 @@ import { GALLERY_CSS, GALLERY_HTML, GALLERY_JS } from "./gallery.ts";
 import { CSS } from "./style.ts";
 import { alertContext } from "../pipeline/context.ts";
 import { linesText } from "../geo/stops.ts";
-import { nightText } from "../geo/transit.ts";
+import { nightText, toCentreFor } from "../geo/transit.ts";
+import { placeOf } from "../geo/geocode.ts";
+import { currentTransit } from "../geo/timetables.ts";
+import type { Geo } from "../domain/listing.ts";
 import { mailtoUrl, replySubject } from "../mail/forward.ts";
 import { distanceKm } from "../pipeline/geo.ts";
 
@@ -44,10 +47,18 @@ const ICON = {
   mail: svg('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>'),
   check: svg('<path d="M20 6 9 17l-5-5"/>'),
   x: svg('<path d="M18 6 6 18"/><path d="m6 6 12 12"/>'),
+  tram: svg('<rect x="5" y="6" width="14" height="12" rx="3"/><path d="M5 12h14"/><path d="M8 21l2-3"/><path d="M16 21l-2-3"/><path d="M9 3h6"/><path d="M12 3v3"/>'),
+  list: svg('<path d="M9 6h11"/><path d="M9 12h11"/><path d="M9 18h11"/><path d="M4 6h.01"/><path d="M4 12h.01"/><path d="M4 18h.01"/>'),
+  map: svg('<path d="m9 4-6 2.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5"/><path d="M15 6.5V20"/>'),
+  sources: svg('<ellipse cx="12" cy="5.5" rx="8" ry="2.5"/><path d="M4 5.5v6c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-6"/><path d="M4 11.5v6c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-6"/>'),
+  ai: svg('<path d="M12 3.5 13.9 9a2 2 0 0 0 1.2 1.2l5.4 1.8-5.4 1.8a2 2 0 0 0-1.2 1.2L12 20.5 10.1 15a2 2 0 0 0-1.2-1.2L3.5 12l5.4-1.8A2 2 0 0 0 10.1 9z"/>'),
 };
-const BRAND = raw(
-  `<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--ac)"/><path d="M9 15.5 16 10l7 5.5V23a1 1 0 0 1-1 1h-3.5v-5h-5v5H10a1 1 0 0 1-1-1z" fill="var(--ac-fg)"/></svg>`,
-);
+/** The logo: a watching eye with a house for a pupil ("hlídač" = watcher). Fixed colours, also the favicon. */
+const LOGO_SVG =
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#2f5d50"/><path d="M4.5 16C7.5 10.6 11.5 8 16 8s8.5 2.6 11.5 8c-3 5.4-7 8-11.5 8s-8.5-2.6-11.5-8z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M11.6 16.3 16 12.4l4.4 3.9v4.1a.8.8 0 0 1-.8.8h-2.3v-2.7h-2.6v2.7h-2.3a.8.8 0 0 1-.8-.8z" fill="#f2b53a"/></svg>';
+const BRAND = raw(LOGO_SVG.replace("<svg ", '<svg aria-hidden="true" '));
+const FAVICON = `data:image/svg+xml,${encodeURIComponent(LOGO_SVG)}`;
+const APP_NAME = "Hlídač pronájmů";
 
 interface Row {
   id: number;
@@ -69,6 +80,7 @@ interface Row {
   removed_at: string | null;
   lat: number | null;
   lng: number | null;
+  geo_json: string | null;
   /** Other stored copies of the same flat (other portals). */
   copies?: number;
   feedback: string | null;
@@ -84,6 +96,18 @@ export function viewingText(at: string): string {
   if (!m) return at;
   const day = DAYS[new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3]))).getUTCDay()];
   return `${day} ${Number(m[3])}. ${Number(m[2])}. ${m[4]}:${m[5]}`;
+}
+
+/** Travel time to the centre for a list row: by public transport when a stop is in reach, else the distance. */
+function tripChip(r: Pick<Row, "source" | "lat" | "lng" | "geo_json">, centre: { lat: number; lng: number }): H | "" {
+  const place = placeOf({ gps: r.lat != null && r.lng != null ? { lat: r.lat, lng: r.lng } : null, geo: r.geo_json ? (JSON.parse(r.geo_json) as Geo) : null });
+  if (!place) return "";
+  // Bazoš gives only a point in the postcode area.
+  const approx = place.precision === "area" || (place.precision === "exact" && r.source === "bazos");
+  const rough = approx ? " (orientačně, poloha jen přibližná)" : place.precision === "street" ? " (poloha podle ulice)" : "";
+  const t = toCentreFor(currentTransit(), place.point);
+  if (t) return html`<span class="trip" title="${`Do centra MHD ráno ve všední den, vč. ${t.walkMin} min pěšky na zastávku ${t.stop}${rough}`}">${ICON.tram}${approx ? "~" : ""}${t.min} min</span>`;
+  return html`<span class="trip" title="${`Vzdušně od centra${rough}`}">${distanceKm(place.point, centre).toFixed(1)} km</span>`;
 }
 
 /** Your own markers on a listing: interest, contact, viewing. */
@@ -115,24 +139,24 @@ const MINE_FILTERS: Record<string, string> = {
   notinterested: "feedback = 'down'",
 };
 
-/** Shown in the page title: "Pronájmy <city>" (set from the profile in createApp). */
-let siteName = "Pronájmy";
+/** The watched city, under the name in the header (set from the profile in createApp). */
+let city = "";
 
 function layout(title: string, active: string, body: H): H {
-  const nav = [
-    ["/", "Nabídky"],
-    ["/map", "Mapa"],
-    ["/sources", "Zdroje"],
-    ["/eval", "Hodnocení AI"],
-  ].map(([href, label]) => html`<a href="${href}" class="${active === href ? "on" : ""}">${label}</a>`);
+  const link = ([href, label, icon]: readonly [string, string, H]) =>
+    html`<a href="${href}" class="${active === href ? "on" : ""}" ${active === href ? raw('aria-current="page"') : ""}>${icon}<span>${label}</span></a>`;
+  // Everyday pages in the header; the bot's own pages (sources' health, AI accuracy check) in the footer.
+  const nav = ([["/", "Nabídky", ICON.list], ["/map", "Mapa", ICON.map]] as const).map(link);
+  const more = ([["/sources", "Zdroje", ICON.sources], ["/eval", "Hodnocení AI", ICON.ai]] as const).map(link);
   return html`<!doctype html>
 <html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f6f6f3" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141413" media="(prefers-color-scheme: dark)">
-<title>${title} · ${siteName}</title>
+<title>${title} · ${APP_NAME}</title><link rel="icon" href="${FAVICON}">
 <script src="https://unpkg.com/htmx.org@2.0.4"></script>
 <style>${raw(CSS)}${raw(GALLERY_CSS)}</style></head><body>
-<header class="top"><div class="in"><a class="brand" href="/">${BRAND}<span>${siteName}</span></a><nav>${nav}</nav></div></header>
-<main>${body}</main>${raw(GALLERY_HTML)}<script>${raw(GALLERY_JS)}</script></body></html>`;
+<header class="top"><div class="in"><a class="brand" href="/" aria-label="${APP_NAME}, úvod">${BRAND}<span class="name"><b>${APP_NAME}</b>${city ? html`<small>${city}</small>` : ""}</span></a><nav aria-label="Hlavní menu">${nav}</nav></div></header>
+<main>${body}</main>
+<footer class="foot"><div class="in"><span class="mut">${APP_NAME}${city ? ` · ${city}` : ""}</span><nav aria-label="Další stránky">${more}</nav></div></footer>${raw(GALLERY_HTML)}<script>${raw(GALLERY_JS)}</script></body></html>`;
 }
 
 function badge(r: Pick<Row, "notify_status" | "verdict" | "removed_at">): H {
@@ -147,7 +171,7 @@ const scorePill = (ai: AiResult | null, title = true): H =>
 const ext = (url: string, label = "Otevřít inzerát") => html`<a class="ext" href="${url}" target="_blank" rel="noopener" aria-label="${label}" title="${label}">${ICON.ext}</a>`;
 
 export function createApp(db: Db, profile: Profile): Hono {
-  siteName = `Pronájmy ${profile.area.city}`;
+  city = profile.area.city;
   const app = new Hono();
 
   const rows = (q: Record<string, string | undefined>) => {
@@ -187,7 +211,7 @@ export function createApp(db: Db, profile: Profile): Hono {
       return html`<article class="item${r.removed_at ? " gone" : ""}">
         <div class="thumb">${img ? html`<img loading="lazy" src="${img}" alt="" onerror="this.replaceWith(this.nextElementSibling.content.cloneNode(true))"><template>${ICON.photo}</template>` : ICON.photo}</div>
         <div class="body">
-          <div class="t"><a href="/l/${r.id}">${head}</a><span class="loc">${r.district ?? r.city ?? ""}</span></div>
+          <div class="t"><a href="/l/${r.id}">${head}</a><span class="loc">${r.district ?? r.city ?? ""}</span>${tripChip(r, profile.area.center)}</div>
           ${ai?.headline_cs ? html`<div class="hl">${ai.headline_cs}</div>` : html`<div class="hl faint">${r.title}</div>`}
           <div class="meta">${badge(r)}${mine(r)}<span>${sourceLabel(r.source)}${r.copies ? html` <span class="faint" title="Stejný byt na dalších portálech">+${r.copies}</span>` : ""}</span><span>${formatDateTime(r.first_seen_at)}</span></div>
         </div>
@@ -209,8 +233,15 @@ export function createApp(db: Db, profile: Profile): Hono {
     const n = (s: string) => counts.find((x) => x.s === s)?.n ?? 0;
     const m = (s: string) => (db.sql.prepare(`SELECT COUNT(*) AS n FROM listings WHERE ${MINE_FILTERS[s]}`).get() as { n: number }).n;
     const status = q.status ?? "sent";
+    const HINT: Record<string, string> = {
+      sent: "Upozornění poslaná do Telegramu, která ještě nejsou označená",
+      pending: "Prošly základními pravidly a čekají na AI a odeslání (obvykle jen pár minut)",
+      skipped: "Zamítnuté pravidly nebo AI",
+      duplicate: "Další kopie bytu, který už máš (z jiného portálu nebo znovu vložený)",
+      seeded: "Nabídky z prvního načtení zdroje, bez upozornění",
+    };
     const seg = (v: string, label: string, count: number | null) =>
-      html`<label><input type="radio" name="status" value="${v}" ${status === v ? "checked" : ""}><span>${label}${count != null ? html`<em>${count.toLocaleString("cs-CZ")}</em>` : ""}</span></label>`;
+      html`<label ${HINT[v] ? raw(`title="${HINT[v]}"`) : ""}><input type="radio" name="status" value="${v}" ${status === v ? "checked" : ""}><span>${label}${count != null ? html`<em>${count.toLocaleString("cs-CZ")}</em>` : ""}</span></label>`;
     return c.html(
       layout("Nabídky", "/", html`
         <div class="ph"><div><h1>Nabídky</h1><p>Nové pronájmy z ${sources.length} zdrojů, ohodnocené AI.</p></div></div>

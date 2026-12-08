@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { buildPrompt, feedbackSummary } from "../src/ai/judge.ts";
 import { Db } from "../src/db/db.ts";
 import { emptyListing, type Listing } from "../src/domain/listing.ts";
+import { setTransit } from "../src/geo/timetables.ts";
 import { createApp, waUrl } from "../src/web/server.ts";
 import { aiResult, testProfile } from "./helpers.ts";
 
@@ -73,6 +74,20 @@ describe("dashboard", () => {
     await post(`/l/${id}/viewing`, { v: "clear" });
     expect(await (await app.request("/rows?status=viewing")).text()).not.toContain(`href="/l/${id}"`);
     expect((await app.request(`/l/${id}/interest`, { method: "POST", headers: { origin: "https://evil.example", host: "localhost" } })).status).toBe(403);
+  });
+  it("shows the travel time to the centre in the list", async () => {
+    const { db } = seed();
+    const app = createApp(db, profile);
+    const night = { weekday: [], weekend: [] };
+    try {
+      setTransit({ builtAt: "", dates: { weekday: "", weekend: "" }, stops: [{ name: "Hrnčířská", lat: 49.2009, lng: 16.6, toCentre: 9, toCentreLines: ["12"], night }] });
+      const list = await (await app.request("/rows?status=sent")).text();
+      expect(list).toMatch(/class="trip" title="Do centra MHD ráno ve všední den, vč. \d+ min pěšky na zastávku Hrnčířská">.*?\d+ min<\/span>/s);
+      setTransit(null); // no timetables: the distance instead
+      expect(await (await app.request("/rows?status=sent")).text()).toMatch(/class="trip" title="Vzdušně od centra">[\d.]+ km/);
+    } finally {
+      setTransit(null);
+    }
   });
   it("redirects to SMS and WhatsApp with the signed draft", async () => {
     const { db, id } = seed();

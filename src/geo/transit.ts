@@ -461,6 +461,20 @@ export function summarizeNight(trips: NightTrip[], gapLimit = 60, w: TransitWind
   };
 }
 
+/** Just the weekday-morning door-to-centre time (walk + ride) from a point, for lists; null when no stop is in reach. */
+export function toCentreFor(table: TransitTable | null, at: GeoPoint, maxWalkM = 1500): { min: number; walkMin: number; stop: string } | null {
+  if (!table) return null;
+  let best: { min: number; walkMin: number; stop: string } | null = null;
+  for (const s of table.stops) {
+    if (s.toCentre == null) continue;
+    const d = distanceKm(at, s) * 1000;
+    if (d > maxWalkM) continue;
+    const walk = walkMinutes(d);
+    if (!best || walk + s.toCentre < best.min) best = { min: walk + s.toCentre, walkMin: walk, stop: s.name };
+  }
+  return best;
+}
+
 /** Best stop within reach of a point: walk + ride, and the night picture through that stop. */
 export function transitFor(table: TransitTable | null, at: GeoPoint, maxWalkM = 1500): TransitInfo | null {
   if (!table) return null;
