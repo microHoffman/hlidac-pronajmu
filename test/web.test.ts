@@ -89,6 +89,20 @@ describe("dashboard", () => {
       setTransit(null);
     }
   });
+  it("sorts cheapest by the all-in monthly price, not the bare rent", async () => {
+    const { db, id } = seed(); // 19 000 + 3 000 fees = 22 000
+    const now = new Date().toISOString();
+    const opts = { verdict: "candidate" as const, reasons: [], notifyStatus: "sent" as const, hasDetail: true, now, aiStatus: "done" as const };
+    const base = emptyListing("bazos", "x");
+    const split = db.insertListing({ ...base, sourceId: "2", url: "https://x/2", rentCzk: 18000, fees: { service: 4500, utilities: 1000 } }, opts); // 23 500
+    const viaAi = db.insertListing({ ...base, sourceId: "3", url: "https://x/3", rentCzk: 17000, fees: {} }, opts);
+    db.saveAi(viaAi, { status: "done", result: aiResult({ monthly_costs: { ...aiResult().monthly_costs, total_czk: 21000 } }) });
+    const app = createApp(db, profile);
+    const html = await (await app.request("/rows?status=all&sort=price")).text();
+    const order = [viaAi, id, split].map((n) => html.indexOf(`href="/l/${n}"`));
+    expect(order.every((i) => i >= 0)).toBe(true);
+    expect(order).toEqual([...order].sort((a, b) => a - b));
+  });
   it("redirects to SMS and WhatsApp with the signed draft", async () => {
     const { db, id } = seed();
     const app = createApp(db, profile);

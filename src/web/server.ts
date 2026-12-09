@@ -123,6 +123,14 @@ function monthlyTotal(l: Pick<Listing, "rentCzk" | "fees">, ai: AiResult | null)
   return ai?.monthly_costs.total_czk ?? t;
 }
 
+/** monthlyTotal in SQL, so "Nejlevnější" sorts by the price the list shows. Keep the two in step. */
+const TOTAL_SQL = `CASE
+  WHEN rent_czk IS NOT NULL AND (json_extract(fees_json, '$.service') IS NOT NULL OR json_extract(fees_json, '$.utilities') IS NOT NULL)
+    THEN rent_czk + COALESCE(json_extract(fees_json, '$.service'), 0) + COALESCE(json_extract(fees_json, '$.utilities'), 0)
+  WHEN rent_czk IS NOT NULL AND json_extract(fees_json, '$.total') IS NOT NULL THEN rent_czk + json_extract(fees_json, '$.total')
+  ELSE COALESCE(json_extract(ai_json, '$.monthly_costs.total_czk'), rent_czk)
+END`;
+
 function total(r: Row): number | null {
   const fees = JSON.parse(r.fees_json) as Listing["fees"];
   return monthlyTotal({ rentCzk: r.rent_czk, fees }, r.ai_json ? (JSON.parse(r.ai_json) as AiResult) : null);
@@ -193,7 +201,7 @@ export function createApp(db: Db, profile: Profile): Hono {
       args.push(`%${q.q}%`, `%${q.q}%`, `%${q.q}%`);
     }
     if (q.active === "1") where.push("removed_at IS NULL");
-    const order = status === "viewing" && !q.sort ? "viewing_at" : q.sort === "score" ? "CAST(json_extract(ai_json, '$.fit_score') AS INTEGER) DESC NULLS LAST, id DESC" : q.sort === "price" ? "rent_czk IS NULL, rent_czk" : "id DESC";
+    const order = status === "viewing" && !q.sort ? "viewing_at" : q.sort === "score" ? "CAST(json_extract(ai_json, '$.fit_score') AS INTEGER) DESC NULLS LAST, id DESC" : q.sort === "price" ? `(${TOTAL_SQL}) IS NULL, ${TOTAL_SQL}, id DESC` : "id DESC";
     const offset = Number(q.offset ?? 0) || 0;
     const sql = `SELECT *, (SELECT COUNT(*) - 1 FROM listings c WHERE c.group_id = listings.group_id) AS copies FROM listings ${where.length ? `WHERE ${where.join(" AND ")}` : ""} ORDER BY ${order} LIMIT 101 OFFSET ${offset}`;
     return { list: db.sql.prepare(sql).all(...args) as unknown as Row[], offset };
