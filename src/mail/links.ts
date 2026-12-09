@@ -95,6 +95,22 @@ export function looksLikeListing(url: string): boolean {
   }
 }
 
+/**
+ * Click-tracking links (Mailgun and the like: email.mailgun.realitni-pes.cz/c/eJx…). They only redirect to the real
+ * address, and their random token can look like anything, so they are judged by the link text and resolved later.
+ */
+export function isTrackingLink(url: string): boolean {
+  try {
+    const u = new URL(url);
+    return /^https?:$/.test(u.protocol) && /(^|\.)(mailgun|email|click|links?)\./i.test(u.hostname) && /^\/c\/[\w-]{20,}/.test(u.pathname);
+  } catch {
+    return false;
+  }
+}
+
+/** Link text that leads to a listing: its title ("Pronájem bytu 2+kk 55 m²") or a "show the offer" button. */
+const LISTING_TEXT = /^(zobrazit|otevřít) (nabídku|inzerát|detail)|^detail\b|pronájem|\b\d\+(kk|\d)\b/i;
+
 /** Never fetch addresses on the local network from a link in an e-mail. */
 export function isPrivateHost(host: string): boolean {
   const h = host.toLowerCase();
@@ -113,18 +129,25 @@ export interface MailListing {
   /** Text of the block around the link (price, size, address as the e-mail shows them). */
   snippet: string;
   image: string | null;
+  /** A click-tracking link: resolve it to the real address before use. */
+  tracked?: boolean;
 }
 
 /** Listing links in an alert e-mail, each with the text of the block it sits in. */
 export function extractListings(html: string | null | undefined, text: string | null | undefined): MailListing[] {
   const byUrl = new Map<string, MailListing>();
+  /** Tracking links whose text named a listing (the image and footer links share no URL with them). */
+  const trackedListing = new Set<string>();
   const add = (rawUrl: string, title: string, snippet: string, image: string | null) => {
     const url = cleanUrl(rawUrl.trim());
-    if (!looksLikeListing(url)) return;
+    const tracked = isTrackingLink(url);
+    if (tracked) {
+      if (LISTING_TEXT.test(title.replace(/\s+/g, " ").trim())) trackedListing.add(url);
+    } else if (!looksLikeListing(url)) return;
     const prev = byUrl.get(url);
     const t = title.replace(/\s+/g, " ").trim();
     const s = snippet.replace(/\s+/g, " ").trim().slice(0, 800);
-    if (!prev) byUrl.set(url, { url, title: t, snippet: s, image });
+    if (!prev) byUrl.set(url, { url, title: t, snippet: s, image, ...(tracked ? { tracked } : {}) });
     else {
       if (t.length > prev.title.length && t.length < 160) prev.title = t;
       if (s.length > prev.snippet.length) prev.snippet = s;
@@ -143,11 +166,12 @@ export function extractListings(html: string | null | undefined, text: string | 
       add(el.attr("href") ?? "", el.text(), container.text() || block.text(), img && /^https?:/i.test(img) ? img : null);
     });
   }
-  if (!byUrl.size && text) {
+  const found = () => [...byUrl.values()].filter((l) => !l.tracked || trackedListing.has(l.url));
+  if (!found().length && text) {
     for (const m of text.matchAll(/https?:\/\/[^\s<>"')\]]+/g)) {
       const at = m.index ?? 0;
       add(m[0], "", text.slice(Math.max(0, at - 300), at), null);
     }
   }
-  return [...byUrl.values()];
+  return found();
 }

@@ -59,6 +59,9 @@ export function parseRpcBody(body: string, id: number): unknown {
   return r.result;
 }
 
+/** The MCP server is slow: a working new_listings call can take well over 20 s, which made the source flap. */
+const TIMEOUT_MS = 60_000;
+
 class McpSession {
   private nextId = 1;
   private readonly http: HttpClient;
@@ -67,11 +70,11 @@ class McpSession {
   }
   async request(method: string, params?: unknown): Promise<unknown> {
     const id = this.nextId++;
-    const body = await this.http.text(ENDPOINT, { method: "POST", json: { jsonrpc: "2.0", id, method, params }, headers: HEADERS });
+    const body = await this.http.text(ENDPOINT, { method: "POST", json: { jsonrpc: "2.0", id, method, params }, headers: HEADERS, timeoutMs: TIMEOUT_MS });
     return parseRpcBody(body, id);
   }
   async notify(method: string): Promise<void> {
-    await this.http.text(ENDPOINT, { method: "POST", json: { jsonrpc: "2.0", method }, headers: HEADERS });
+    await this.http.text(ENDPOINT, { method: "POST", json: { jsonrpc: "2.0", method }, headers: HEADERS, timeoutMs: TIMEOUT_MS });
   }
 }
 

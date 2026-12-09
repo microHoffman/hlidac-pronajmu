@@ -1,7 +1,7 @@
 import * as cheerio from "cheerio";
 import { emptyListing, type Listing } from "../domain/listing.ts";
 import { fetchNewMail, type Mail, type MailConfig } from "../mail/imap.ts";
-import { extractListings, isAlertSender, isIgnoredSender, isPrivateHost, listingKey, senderVerified, type MailListing } from "../mail/links.ts";
+import { cleanUrl, extractListings, isAlertSender, isIgnoredSender, isPrivateHost, listingKey, looksLikeListing, senderVerified, type MailListing } from "../mail/links.ts";
 import { areaFromText, dispositionFromText } from "./bazos.ts";
 import { parseCzk } from "./bravis.ts";
 import type { Source, SourceContext } from "./types.ts";
@@ -40,7 +40,7 @@ export function emailSource(o: EmailSourceOptions): Source {
             await o.onOtherMail?.(m, "portal");
             continue;
           }
-          const found = alert ? extractListings(m.html, m.text) : [];
+          const found = alert ? await resolveTracked(extractListings(m.html, m.text), ctx) : [];
           if (!alert || !found.length) {
             await o.onOtherMail?.(m, alert ? "portal" : "personal");
             continue;
@@ -60,6 +60,37 @@ export function emailSource(o: EmailSourceOptions): Source {
       return completeFromPage(l, ctx);
     },
   };
+}
+
+/**
+ * Replace click-tracking links (Realitní pes sends only Mailgun links) with the address they redirect to, one hop,
+ * without visiting it. Links that turn out not to be listings are dropped; when the redirect can't be read the
+ * tracking link is kept, so the listing isn't lost.
+ */
+export async function resolveTracked(found: MailListing[], ctx: Pick<SourceContext, "http" | "log">): Promise<MailListing[]> {
+  const out: MailListing[] = [];
+  for (const f of found) {
+    if (!f.tracked) {
+      out.push(f);
+      continue;
+    }
+    const { tracked: _, ...rest } = f;
+    try {
+      if (isPrivateHost(new URL(f.url).hostname)) continue;
+      if (!ctx.http.redirectTarget) {
+        out.push(rest);
+        continue;
+      }
+      const target = await ctx.http.redirectTarget(f.url, { timeoutMs: 15_000 });
+      const url = target ? cleanUrl(target) : null;
+      if (url && looksLikeListing(url)) out.push({ ...rest, url });
+      else ctx.log.info({ title: f.title, target: url?.slice(0, 200) ?? null }, "tracking link does not lead to a listing; skipped");
+    } catch (err) {
+      ctx.log.warn({ title: f.title, err: (err as Error).message.slice(0, 200) }, "tracking link not resolved; keeping it");
+      out.push(rest);
+    }
+  }
+  return out;
 }
 
 export function toListing(f: MailListing, m: Mail, ctx: Pick<SourceContext, "known">): Listing | null {

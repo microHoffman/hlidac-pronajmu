@@ -1,9 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { mailMessage, mailtoUrl, newPart, replySubject } from "../src/mail/forward.ts";
 import { emptyListing } from "../src/domain/listing.ts";
+import { createHttpClient } from "../src/http/client.ts";
 import type { Mail } from "../src/mail/imap.ts";
-import { cleanUrl, extractListings, isAlertSender, isPrivateHost, listingKey, looksLikeListing, senderVerified } from "../src/mail/links.ts";
-import { completeFromPage, readPage, toListing } from "../src/sources/email.ts";
+import { cleanUrl, extractListings, isAlertSender, isPrivateHost, isTrackingLink, listingKey, looksLikeListing, senderVerified } from "../src/mail/links.ts";
+import { completeFromPage, readPage, resolveTracked, toListing } from "../src/sources/email.ts";
 import type { SourceContext } from "../src/sources/types.ts";
 
 const ALERT_HTML = `<html><body><table>
@@ -74,6 +75,52 @@ describe("alert e-mails", () => {
     expect(looksLikeListing("https://photo.ulovdomov.cz/1c/CEYgkUGSNR24398051")).toBe(false);
     expect(looksLikeListing("https://www.ulovdomov.cz/inzerat/pronajem-bytu-2-1-zidlochovice/5551234")).toBe(true);
     expect(cleanUrl("https://a.cz/x?id=5&utm_source=y#top")).toBe("https://a.cz/x?id=5");
+  });
+
+  it("reads Realitní pes e-mails, whose links all go through Mailgun click tracking", async () => {
+    // Shaped like Realitní pes's mail (made-up tokens): the image, title and "Zobrazit nabídku" share one tracking link;
+    // "Hlídat nabídku", "Zobrazit plány" and the footer have their own. Random tokens may contain digits or words like "help".
+    const t = (id: string) => `https://email.mailgun.realitni-pes.cz/c/eJx${id}AbCdEf_GhIjKl-12345678`;
+    const html = `<table>
+      <tr><td><a href="${t("flatA")}"><img src="https://img.example.com/a.jpg"></a> reality.idnes.cz
+        <a href="${t("flatA")}">Pronájem bytu 3+1 82 m²</a> Ečerova, Brno - Bystrc Cena22 000 Kč Užitná plocha82 m²
+        <table><tr><td><a href="${t("flatA")}">Zobrazit nabídku</a></td><td><a href="${t("watchA")}">Hlídat nabídku</a></td></tr></table></td></tr>
+      <tr><td>Potřebujete více hlídacích psů? <a href="${t("plans99999help")}">Zobrazit plány</a></td></tr>
+      <tr><td><a href="${t("app")}">PŘEJÍT DO APLIKACE</a> <a href="mailto:ahoj@realitni-pes.cz">NAHLÁSIT PROBLÉM</a> Zrušit <a href="${t("unsub")}">zde</a></td></tr>
+    </table>`;
+    expect(isTrackingLink(t("flatA"))).toBe(true);
+    expect(isTrackingLink("https://www.email.cz/c/x")).toBe(false);
+    const found = extractListings(html, "");
+    expect(found).toHaveLength(1);
+    expect(found[0]).toMatchObject({ url: t("flatA"), title: "Pronájem bytu 3+1 82 m²", tracked: true });
+    expect(found[0]?.snippet).toContain("22 000 Kč");
+
+    const targets: Record<string, string> = { [t("flatA")]: "https://reality.idnes.cz/detail/pronajem/byt/brno-ecerova/6b1934c6995b5f99b80c37f8/?utm_source=pes" };
+    const asked: string[] = [];
+    const log = { info: () => {}, warn: () => {} };
+    const ctx = (redirectTarget: (u: string) => Promise<string | null>) => ({ http: { text: async () => "", json: async () => ({}) as never, redirectTarget }, log }) as unknown as SourceContext;
+    const resolved = await resolveTracked(found, ctx(async (u) => (asked.push(u), targets[u] ?? null)));
+    expect(asked).toEqual([t("flatA")]); // only the listing's link, never the unsubscribe or plan links
+    const { tracked: _, ...rest } = found[0]!;
+    expect(resolved).toEqual([{ ...rest, url: "https://reality.idnes.cz/detail/pronajem/byt/brno-ecerova/6b1934c6995b5f99b80c37f8/" }]);
+    expect(listingKey(resolved[0]!.url)).toEqual({ source: "idnes", sourceId: "6b1934c6995b5f99b80c37f8" }); // known listings get skipped
+
+    // Leading somewhere that isn't a listing: dropped. Not resolvable right now: kept as it is.
+    expect(await resolveTracked(found, ctx(async () => "https://realitni-pes.cz/plany"))).toEqual([]);
+    const kept = await resolveTracked(found, ctx(async () => Promise.reject(new Error("timeout"))));
+    expect(kept.map((k) => k.url)).toEqual([t("flatA")]);
+  });
+
+  it("reads where a redirect points without following it", async () => {
+    const seen: Array<RequestInit["redirect"]> = [];
+    const fetchImpl = (async (url: string | URL, init?: RequestInit) => {
+      seen.push(init?.redirect);
+      return String(url).endsWith("/c/moved") ? new Response(null, { status: 302, headers: { location: "/detail/123456" } }) : new Response("page");
+    }) as typeof fetch;
+    const http = createHttpClient({ minGapMs: 0, fetchImpl });
+    expect(await http.redirectTarget?.("https://email.example.cz/c/moved")).toBe("https://email.example.cz/detail/123456");
+    expect(await http.redirectTarget?.("https://email.example.cz/c/page")).toBeNull();
+    expect(seen).toEqual(["manual", "manual"]);
   });
 
   it("reads a listing page", () => {

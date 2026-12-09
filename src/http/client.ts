@@ -33,6 +33,8 @@ export interface RequestOptions {
 export interface HttpClient {
   text(url: string, opts?: RequestOptions): Promise<string>;
   json<T = unknown>(url: string, opts?: RequestOptions): Promise<T>;
+  /** Where a redirect points, without following it (null when the answer isn't a redirect). Optional for test fakes. */
+  redirectTarget?(url: string, opts?: Pick<RequestOptions, "timeoutMs">): Promise<string | null>;
 }
 
 /**
@@ -87,6 +89,20 @@ export function createHttpClient(opts: { minGapMs?: number; fetchImpl?: typeof f
 
   return {
     text: (url, o) => request(url, o, "text/html,application/xhtml+xml,*/*;q=0.8"),
+    async redirectTarget(url, o) {
+      await waitForHost(new URL(url).host);
+      let res: Response;
+      try {
+        res = await fetchImpl(url, { headers: BROWSER_HEADERS, redirect: "manual", signal: AbortSignal.timeout(o?.timeoutMs ?? 20_000) });
+      } catch (err) {
+        const e = err as Error;
+        if (e.name === "TimeoutError" || e.name === "AbortError") throw new SourceError("timeout", `timeout fetching ${url}`);
+        throw new SourceError("network_error", `${e.message} fetching ${url}`);
+      }
+      await res.body?.cancel();
+      const location = res.status >= 300 && res.status < 400 ? res.headers.get("location") : null;
+      return location ? new URL(location, url).toString() : null;
+    },
     async json<T>(url: string, o?: RequestOptions): Promise<T> {
       const text = await request(url, o, "application/json");
       try {
