@@ -1,5 +1,5 @@
 import { serve, type ServerType } from "@hono/node-server";
-import { Hono } from "hono";
+import { type Context, Hono } from "hono";
 import { html, raw } from "hono/html";
 import type { HtmlEscapedString } from "hono/utils/html";
 import { draftWithSignature } from "../ai/judge.ts";
@@ -178,6 +178,16 @@ const scorePill = (ai: AiResult | null, title = true): H =>
 
 const ext = (url: string, label = "Otevřít inzerát") => html`<a class="ext" href="${url}" target="_blank" rel="noopener" aria-label="${label}" title="${label}">${ICON.ext}</a>`;
 
+/**
+ * The list filters from the URL. "jen aktivní" is on unless switched off: the form sends a hidden
+ * active=0 and, when ticked, also active=1, so a missing value (first visit) means on.
+ */
+function listQuery(c: Context): Record<string, string | undefined> {
+  const q: Record<string, string | undefined> = c.req.query();
+  const active = c.req.queries("active");
+  return { ...q, active: !active || active.includes("1") ? "1" : "0" };
+}
+
 export function createApp(db: Db, profile: Profile): Hono {
   city = profile.area.city;
   const app = new Hono();
@@ -200,7 +210,7 @@ export function createApp(db: Db, profile: Profile): Hono {
       where.push("(title LIKE ? OR address LIKE ? OR description LIKE ?)");
       args.push(`%${q.q}%`, `%${q.q}%`, `%${q.q}%`);
     }
-    if (q.active === "1") where.push("removed_at IS NULL");
+    if (q.active !== "0") where.push("removed_at IS NULL");
     const order = status === "viewing" && !q.sort ? "viewing_at" : q.sort === "score" ? "CAST(json_extract(ai_json, '$.fit_score') AS INTEGER) DESC NULLS LAST, id DESC" : q.sort === "price" ? `(${TOTAL_SQL}) IS NULL, ${TOTAL_SQL}, id DESC` : "id DESC";
     const offset = Number(q.offset ?? 0) || 0;
     const sql = `SELECT *, (SELECT COUNT(*) - 1 FROM listings c WHERE c.group_id = listings.group_id) AS copies FROM listings ${where.length ? `WHERE ${where.join(" AND ")}` : ""} ORDER BY ${order} LIMIT 101 OFFSET ${offset}`;
@@ -233,7 +243,7 @@ export function createApp(db: Db, profile: Profile): Hono {
   };
 
   app.get("/", (c) => {
-    const q = c.req.query();
+    const q = listQuery(c);
     const { list, offset } = rows(q);
     const sources = (db.sql.prepare("SELECT DISTINCT source FROM listings ORDER BY source").all() as Array<{ source: string }>).map((s) => s.source);
     const opt = (v: string, label: string, cur: string | undefined) => html`<option value="${v}" ${cur === v ? "selected" : ""}>${label}</option>`;
@@ -259,14 +269,14 @@ export function createApp(db: Db, profile: Profile): Hono {
           <div class="field grow">${ICON.search}<input type="search" name="q" placeholder="Hledat ulici, text…" value="${q.q ?? ""}" aria-label="Hledat"></div>
           <select name="source" aria-label="Zdroj"><option value="">Všechny zdroje</option>${sources.map((s) => opt(s, sourceLabel(s), q.source))}</select>
           <select name="sort" aria-label="Řazení">${opt("new", "Nejnovější", q.sort)}${opt("score", "Nejlepší skóre", q.sort)}${opt("price", "Nejlevnější", q.sort)}</select>
-          <label class="check"><input type="checkbox" name="active" value="1" ${q.active === "1" ? "checked" : ""}>jen aktivní</label>
+          <label class="check"><input type="hidden" name="active" value="0"><input type="checkbox" name="active" value="1" ${q.active !== "0" ? "checked" : ""}>jen aktivní</label>
         </form>
         <div class="list" id="rows">${listItems(list, q, offset)}</div>`),
     );
   });
 
   app.get("/rows", (c) => {
-    const q = c.req.query();
+    const q = listQuery(c);
     const { list, offset } = rows(q);
     return c.html(listItems(list, q, offset));
   });

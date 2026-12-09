@@ -103,6 +103,18 @@ describe("dashboard", () => {
     expect(order.every((i) => i >= 0)).toBe(true);
     expect(order).toEqual([...order].sort((a, b) => a - b));
   });
+  it("shows only active listings unless you untick \"jen aktivní\"", async () => {
+    const { db, id } = seed();
+    db.sql.prepare("UPDATE listings SET removed_at = ? WHERE id = ?").run(new Date().toISOString(), id);
+    const app = createApp(db, profile);
+    const page = await (await app.request("/")).text();
+    expect(page).not.toContain(`href="/l/${id}"`);
+    expect(page).toMatch(/name="active" value="1" checked/);
+    expect(await (await app.request("/rows?status=sent&active=0&active=1")).text()).not.toContain(`href="/l/${id}"`);
+    const all = await (await app.request("/rows?status=sent&active=0")).text();
+    expect(all).toContain(`href="/l/${id}"`);
+    expect(await (await app.request("/?active=0")).text()).not.toMatch(/value="1" checked/);
+  });
   it("redirects to SMS and WhatsApp with the signed draft", async () => {
     const { db, id } = seed();
     const app = createApp(db, profile);
