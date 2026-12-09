@@ -127,8 +127,13 @@ export async function settleCopies(d: Pick<AiStepDeps, "db" | "provider" | "log"
       why = `AI: ${check.reason ?? "stejný byt"}`;
     }
   }
-  if (!groups.length) return false;
-  const groupId = db.mergeGroups([p.groupId ?? p.id, ...groups]);
+  // Copies already in this listing's group count too: two portals can bring the same flat within seconds, both
+  // get grouped while waiting, and findCopies skips the own group, so the second would otherwise be sent as well.
+  const ownGroup = p.groupId ?? p.id;
+  const grouped = db.groupMembers(ownGroup).some((m) => m.id !== p.id);
+  if (!groups.length && !grouped) return false;
+  if (!groups.length) why = "už dříve spárováno jako stejný byt";
+  const groupId = groups.length ? db.mergeGroups([ownGroup, ...groups]) : ownGroup;
   const dup = describeGroups(db, [groupId], p.id, why);
   const rent = p.listing.rentCzk;
   let duplicate = false;

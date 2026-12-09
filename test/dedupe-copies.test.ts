@@ -182,6 +182,24 @@ describe("AI check before judging", () => {
     expect(db.getListing("bazos", "2")!.notify_status).toBe("pending");
   });
 
+  it("holds back the second of two copies grouped while both waited, once the first was sent", async () => {
+    // Merhautova on iDNES and ulovdomov, picked up 10 s apart: grouped at intake, both waiting for the AI.
+    const db = new Db(":memory:");
+    const now = new Date().toISOString();
+    const opts = { verdict: "maybe" as const, reasons: [], notifyStatus: "pending" as const, hasDetail: true, now, aiStatus: "pending" as const };
+    const a = db.insertListing(flat("ulovdomov", "1", { address: "Merhautova, Brno - Černá Pole" }), opts);
+    const b = db.insertListing(flat("idnes", "2", { address: "Merhautova, Brno - Černá Pole" }), { ...opts, groupId: a });
+    const calls = { n: 0 };
+    // The first one judged goes ahead: its copy hasn't been sent and is still waiting.
+    expect(await settleCopies({ db, provider: provider(true, calls), log }, db.getPending(b)!)).toBe(false);
+    db.saveAi(b, { status: "done" });
+    db.setNotifyStatus(b, "sent", now);
+    // The other one is now a duplicate, though findCopies skips copies already in its own group.
+    expect(await settleCopies({ db, provider: provider(true, calls), log }, db.getPending(a)!)).toBe(true);
+    expect(db.getListing("ulovdomov", "1")!.notify_status).toBe("duplicate");
+    expect(calls.n).toBe(0);
+  });
+
   it("does not hold back a listing because of a copy still waiting for the AI", async () => {
     const db = new Db(":memory:");
     const first = store(db, flat("sreality", "1", { address: "Skácelova, Brno - Královo Pole" }), "pending");
